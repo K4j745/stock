@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.147087,
     "entry_date": "2024-04-26",
     "entry_price": 412.1700134277344,
-    "last_signal_id": "S-MSFT-logistic_regression-20240425-93c0f4"
+    "last_signal_id": "S-MSFT-logistic_regression-20240425-2303c2"
   },
   {
     "ticker": "XOM",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.452574,
     "entry_date": "2025-07-03",
     "entry_price": 110.86000061035156,
-    "last_signal_id": "S-XOM-logistic_regression-20250702-fc1135"
+    "last_signal_id": "S-XOM-logistic_regression-20250702-842b4f"
   },
   {
     "ticker": "JNJ",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": 0.705652,
     "entry_date": "2025-07-17",
     "entry_price": 163.17999267578125,
-    "last_signal_id": "S-JNJ-logistic_regression-20250716-971e55"
+    "last_signal_id": "S-JNJ-logistic_regression-20250716-6b59e6"
   },
   {
     "ticker": "UNH",
@@ -45,7 +45,7 @@
     "unrealised_pnl_pct": -0.269971,
     "entry_date": "2024-04-26",
     "entry_price": 492.0,
-    "last_signal_id": "S-UNH-logistic_regression-20240425-2c73d0"
+    "last_signal_id": "S-UNH-logistic_regression-20240425-15f19f"
   },
   {
     "ticker": "PG",
@@ -57,7 +57,7 @@
     "unrealised_pnl_pct": 0.105123,
     "entry_date": "2026-03-10",
     "entry_price": 155.49000549316406,
-    "last_signal_id": "S-PG-logistic_regression-20260309-19bce8"
+    "last_signal_id": "S-PG-logistic_regression-20260309-10c762"
   },
   {
     "ticker": "KO",
@@ -69,7 +69,7 @@
     "unrealised_pnl_pct": 0.525901,
     "entry_date": "2026-02-25",
     "entry_price": 80.4000015258789,
-    "last_signal_id": "S-KO-logistic_regression-20260224-aea34a"
+    "last_signal_id": "S-KO-logistic_regression-20260224-4a5516"
   },
   {
     "ticker": "WMT",
@@ -81,7 +81,7 @@
     "unrealised_pnl_pct": 1.157509,
     "entry_date": "2024-05-02",
     "entry_price": 58.939998626708984,
-    "last_signal_id": "S-WMT-logistic_regression-20240501-812a6d"
+    "last_signal_id": "S-WMT-logistic_regression-20240501-d5fd89"
   },
   {
     "ticker": "NEE",
@@ -93,6 +93,6 @@
     "unrealised_pnl_pct": 0.426284,
     "entry_date": "2025-05-27",
     "entry_price": 67.75,
-    "last_signal_id": "S-NEE-logistic_regression-20250523-e3b42a"
+    "last_signal_id": "S-NEE-logistic_regression-20250523-75bdbd"
   }
 ]

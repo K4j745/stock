@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.114477,
     "entry_date": "2026-12-03",
     "entry_price": 161.07000732421875,
-    "last_signal_id": "S-XOM-random_forest-20261202-17358c"
+    "last_signal_id": "S-XOM-random_forest-20261202-67c62a"
   },
   {
     "ticker": "JNJ",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.230403,
     "entry_date": "2026-12-01",
     "entry_price": 271.6000061035156,
-    "last_signal_id": "S-JNJ-random_forest-20261130-23f02c"
+    "last_signal_id": "S-JNJ-random_forest-20261130-ddbbc2"
   },
   {
     "ticker": "PG",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": 0.075244,
     "entry_date": "2026-11-17",
     "entry_price": 171.33999633789062,
-    "last_signal_id": "S-PG-random_forest-20261116-e75054"
+    "last_signal_id": "S-PG-random_forest-20261116-89a2ab"
   },
   {
     "ticker": "KO",
@@ -41,23 +41,23 @@
     "avg_cost": 73.7462,
     "last_price": 94.85,
     "market_value": 41449.45,
-    "unrealised_pnl_abs": 9222.36,
+    "unrealised_pnl_abs": 9222.35,
     "unrealised_pnl_pct": 0.286168,
     "entry_date": "2026-12-03",
-    "entry_price": 93.82499694824219,
-    "last_signal_id": "S-KO-random_forest-20261202-e4a551"
+    "entry_price": 93.83000183105469,
+    "last_signal_id": "S-KO-random_forest-20261202-3620bc"
   },
   {
     "ticker": "WMT",
     "shares": 216.0,
-    "avg_cost": 102.4675,
+    "avg_cost": 102.4674,
     "last_price": 126.04,
     "market_value": 27224.64,
     "unrealised_pnl_abs": 5091.67,
     "unrealised_pnl_pct": 0.230049,
     "entry_date": "2026-12-03",
-    "entry_price": 125.2074966430664,
-    "last_signal_id": "S-WMT-random_forest-20261202-ad1a0f"
+    "entry_price": 125.19999694824219,
+    "last_signal_id": "S-WMT-random_forest-20261202-6ecfcf"
   },
   {
     "ticker": "NEE",
@@ -69,6 +69,6 @@
     "unrealised_pnl_pct": 0.04882,
     "entry_date": "2026-11-27",
     "entry_price": 84.33000183105469,
-    "last_signal_id": "S-NEE-random_forest-20261125-08e188"
+    "last_signal_id": "S-NEE-random_forest-20261125-21d820"
   }
 ]

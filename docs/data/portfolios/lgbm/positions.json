@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.143959,
     "entry_date": "2026-12-03",
     "entry_price": 161.07000732421875,
-    "last_signal_id": "S-XOM-lightgbm-20261202-6efeca"
+    "last_signal_id": "S-XOM-lightgbm-20261202-7b4452"
   },
   {
     "ticker": "JNJ",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.378609,
     "entry_date": "2026-12-03",
     "entry_price": 266.739990234375,
-    "last_signal_id": "S-JNJ-lightgbm-20261202-f1aadb"
+    "last_signal_id": "S-JNJ-lightgbm-20261202-1d4b64"
   },
   {
     "ticker": "UNH",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": -0.047685,
     "entry_date": "2026-11-25",
     "entry_price": 338.5,
-    "last_signal_id": "S-UNH-lightgbm-20261124-54c0c0"
+    "last_signal_id": "S-UNH-lightgbm-20261124-023743"
   },
   {
     "ticker": "PG",
@@ -45,19 +45,19 @@
     "unrealised_pnl_pct": 0.13864,
     "entry_date": "2026-12-03",
     "entry_price": 173.52999877929688,
-    "last_signal_id": "S-PG-lightgbm-20261202-cd0344"
+    "last_signal_id": "S-PG-lightgbm-20261202-11b835"
   },
   {
     "ticker": "KO",
     "shares": 177.0,
-    "avg_cost": 76.1427,
+    "avg_cost": 76.1428,
     "last_price": 94.85,
     "market_value": 16788.45,
-    "unrealised_pnl_abs": 3311.19,
-    "unrealised_pnl_pct": 0.245687,
+    "unrealised_pnl_abs": 3311.18,
+    "unrealised_pnl_pct": 0.245686,
     "entry_date": "2026-12-03",
-    "entry_price": 93.82499694824219,
-    "last_signal_id": "S-KO-lightgbm-20261202-347777"
+    "entry_price": 93.83000183105469,
+    "last_signal_id": "S-KO-lightgbm-20261202-a052cc"
   },
   {
     "ticker": "WMT",
@@ -69,7 +69,7 @@
     "unrealised_pnl_pct": 0.206969,
     "entry_date": "2026-11-27",
     "entry_price": 131.8800048828125,
-    "last_signal_id": "S-WMT-lightgbm-20261125-dad925"
+    "last_signal_id": "S-WMT-lightgbm-20261125-b905bf"
   },
   {
     "ticker": "NEE",
@@ -81,6 +81,6 @@
     "unrealised_pnl_pct": 0.096032,
     "entry_date": "2026-12-03",
     "entry_price": 86.87999725341797,
-    "last_signal_id": "S-NEE-lightgbm-20261202-756977"
+    "last_signal_id": "S-NEE-lightgbm-20261202-7932fc"
   }
 ]
