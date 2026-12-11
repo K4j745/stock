@@ -1,0 +1,6026 @@
+[
+  {
+    "date": "2023-12-11",
+    "portfolio_value": 100002.13,
+    "cash": 81632.9,
+    "invested": 18369.23,
+    "peak": 100002.13,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2023-12-12",
+    "portfolio_value": 100064.72,
+    "cash": 83470.67,
+    "invested": 16594.05,
+    "peak": 100064.72,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2023-12-13",
+    "portfolio_value": 100189.26,
+    "cash": 85313.42,
+    "invested": 14875.84,
+    "peak": 100189.26,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2023-12-14",
+    "portfolio_value": 100035.92,
+    "cash": 87170.46,
+    "invested": 12865.46,
+    "peak": 100189.26,
+    "drawdown": -0.001531
+  },
+  {
+    "date": "2023-12-15",
+    "portfolio_value": 100012.8,
+    "cash": 88998.7,
+    "invested": 11014.1,
+    "peak": 100189.26,
+    "drawdown": -0.001761
+  },
+  {
+    "date": "2023-12-18",
+    "portfolio_value": 100013.58,
+    "cash": 90832.3,
+    "invested": 9181.28,
+    "peak": 100189.26,
+    "drawdown": -0.001753
+  },
+  {
+    "date": "2023-12-19",
+    "portfolio_value": 100027.69,
+    "cash": 92665.48,
+    "invested": 7362.21,
+    "peak": 100189.26,
+    "drawdown": -0.001613
+  },
+  {
+    "date": "2023-12-20",
+    "portfolio_value": 99951.89,
+    "cash": 94506.69,
+    "invested": 5445.2,
+    "peak": 100189.26,
+    "drawdown": -0.002369
+  },
+  {
+    "date": "2023-12-21",
+    "portfolio_value": 99981.3,
+    "cash": 96330.06,
+    "invested": 3651.24,
+    "peak": 100189.26,
+    "drawdown": -0.002076
+  },
+  {
+    "date": "2023-12-22",
+    "portfolio_value": 99987.08,
+    "cash": 98158.26,
+    "invested": 1828.83,
+    "peak": 100189.26,
+    "drawdown": -0.002018
+  },
+  {
+    "date": "2023-12-26",
+    "portfolio_value": 99986.99,
+    "cash": 99986.99,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2023-12-27",
+    "portfolio_value": 99986.99,
+    "cash": 99986.99,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2023-12-28",
+    "portfolio_value": 99986.99,
+    "cash": 99986.99,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2023-12-29",
+    "portfolio_value": 99986.99,
+    "cash": 99986.99,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2024-01-02",
+    "portfolio_value": 99986.99,
+    "cash": 99986.99,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2024-01-03",
+    "portfolio_value": 99987.02,
+    "cash": 99802.77,
+    "invested": 184.25,
+    "peak": 100189.26,
+    "drawdown": -0.002019
+  },
+  {
+    "date": "2024-01-04",
+    "portfolio_value": 99984.44,
+    "cash": 99620.62,
+    "invested": 363.82,
+    "peak": 100189.26,
+    "drawdown": -0.002044
+  },
+  {
+    "date": "2024-01-05",
+    "portfolio_value": 99982.17,
+    "cash": 99438.63,
+    "invested": 543.54,
+    "peak": 100189.26,
+    "drawdown": -0.002067
+  },
+  {
+    "date": "2024-01-08",
+    "portfolio_value": 99998.78,
+    "cash": 99256.54,
+    "invested": 742.24,
+    "peak": 100189.26,
+    "drawdown": -0.001901
+  },
+  {
+    "date": "2024-01-09",
+    "portfolio_value": 99998.32,
+    "cash": 99072.62,
+    "invested": 925.7,
+    "peak": 100189.26,
+    "drawdown": -0.001906
+  },
+  {
+    "date": "2024-01-10",
+    "portfolio_value": 100005.41,
+    "cash": 98888.27,
+    "invested": 1117.14,
+    "peak": 100189.26,
+    "drawdown": -0.001835
+  },
+  {
+    "date": "2024-01-11",
+    "portfolio_value": 100002.76,
+    "cash": 99074.81,
+    "invested": 927.95,
+    "peak": 100189.26,
+    "drawdown": -0.001861
+  },
+  {
+    "date": "2024-01-12",
+    "portfolio_value": 100004.55,
+    "cash": 99260.87,
+    "invested": 743.68,
+    "peak": 100189.26,
+    "drawdown": -0.001844
+  },
+  {
+    "date": "2024-01-16",
+    "portfolio_value": 99993.92,
+    "cash": 99443.03,
+    "invested": 550.89,
+    "peak": 100189.26,
+    "drawdown": -0.00195
+  },
+  {
+    "date": "2024-01-17",
+    "portfolio_value": 99992.86,
+    "cash": 99165.16,
+    "invested": 827.7,
+    "peak": 100189.26,
+    "drawdown": -0.00196
+  },
+  {
+    "date": "2024-01-18",
+    "portfolio_value": 100018.51,
+    "cash": 98824.11,
+    "invested": 1194.4,
+    "peak": 100189.26,
+    "drawdown": -0.001704
+  },
+  {
+    "date": "2024-01-19",
+    "portfolio_value": 100030.15,
+    "cash": 99052.44,
+    "invested": 977.71,
+    "peak": 100189.26,
+    "drawdown": -0.001588
+  },
+  {
+    "date": "2024-01-22",
+    "portfolio_value": 100045.34,
+    "cash": 98780.13,
+    "invested": 1265.21,
+    "peak": 100189.26,
+    "drawdown": -0.001436
+  },
+  {
+    "date": "2024-01-23",
+    "portfolio_value": 100050.25,
+    "cash": 99430.37,
+    "invested": 619.88,
+    "peak": 100189.26,
+    "drawdown": -0.001387
+  },
+  {
+    "date": "2024-01-24",
+    "portfolio_value": 100047.24,
+    "cash": 99567.69,
+    "invested": 479.55,
+    "peak": 100189.26,
+    "drawdown": -0.001418
+  },
+  {
+    "date": "2024-01-25",
+    "portfolio_value": 100051.84,
+    "cash": 99703.96,
+    "invested": 347.88,
+    "peak": 100189.26,
+    "drawdown": -0.001372
+  },
+  {
+    "date": "2024-01-26",
+    "portfolio_value": 100064.61,
+    "cash": 99269.01,
+    "invested": 795.6,
+    "peak": 100189.26,
+    "drawdown": -0.001244
+  },
+  {
+    "date": "2024-01-29",
+    "portfolio_value": 100068.87,
+    "cash": 99830.59,
+    "invested": 238.28,
+    "peak": 100189.26,
+    "drawdown": -0.001202
+  },
+  {
+    "date": "2024-01-30",
+    "portfolio_value": 100067.93,
+    "cash": 99890.09,
+    "invested": 177.84,
+    "peak": 100189.26,
+    "drawdown": -0.001211
+  },
+  {
+    "date": "2024-01-31",
+    "portfolio_value": 100067.05,
+    "cash": 99949.79,
+    "invested": 117.26,
+    "peak": 100189.26,
+    "drawdown": -0.00122
+  },
+  {
+    "date": "2024-02-01",
+    "portfolio_value": 100067.93,
+    "cash": 100008.18,
+    "invested": 59.75,
+    "peak": 100189.26,
+    "drawdown": -0.001211
+  },
+  {
+    "date": "2024-02-02",
+    "portfolio_value": 100067.07,
+    "cash": 100067.07,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.00122
+  },
+  {
+    "date": "2024-02-05",
+    "portfolio_value": 100059.26,
+    "cash": 99400.5,
+    "invested": 658.76,
+    "peak": 100189.26,
+    "drawdown": -0.001298
+  },
+  {
+    "date": "2024-02-06",
+    "portfolio_value": 100064.73,
+    "cash": 99748.61,
+    "invested": 316.12,
+    "peak": 100189.26,
+    "drawdown": -0.001243
+  },
+  {
+    "date": "2024-02-07",
+    "portfolio_value": 100069.77,
+    "cash": 99392.4,
+    "invested": 677.37,
+    "peak": 100189.26,
+    "drawdown": -0.001193
+  },
+  {
+    "date": "2024-02-08",
+    "portfolio_value": 100070.37,
+    "cash": 100070.37,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.001187
+  },
+  {
+    "date": "2024-02-09",
+    "portfolio_value": 100070.37,
+    "cash": 100070.37,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.001187
+  },
+  {
+    "date": "2024-02-12",
+    "portfolio_value": 100069.1,
+    "cash": 99881.95,
+    "invested": 187.15,
+    "peak": 100189.26,
+    "drawdown": -0.001199
+  },
+  {
+    "date": "2024-02-13",
+    "portfolio_value": 100067.72,
+    "cash": 100067.72,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.001213
+  },
+  {
+    "date": "2024-02-14",
+    "portfolio_value": 100067.72,
+    "cash": 100067.72,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.001213
+  },
+  {
+    "date": "2024-02-15",
+    "portfolio_value": 100067.72,
+    "cash": 100067.72,
+    "invested": 0.0,
+    "peak": 100189.26,
+    "drawdown": -0.001213
+  },
+  {
+    "date": "2024-02-16",
+    "portfolio_value": 100067.44,
+    "cash": 99963.71,
+    "invested": 103.73,
+    "peak": 100189.26,
+    "drawdown": -0.001216
+  },
+  {
+    "date": "2024-02-20",
+    "portfolio_value": 100067.42,
+    "cash": 100010.81,
+    "invested": 56.61,
+    "peak": 100189.26,
+    "drawdown": -0.001216
+  },
+  {
+    "date": "2024-02-21",
+    "portfolio_value": 100068.21,
+    "cash": 99885.89,
+    "invested": 182.32,
+    "peak": 100189.26,
+    "drawdown": -0.001208
+  },
+  {
+    "date": "2024-02-22",
+    "portfolio_value": 100070.84,
+    "cash": 99910.39,
+    "invested": 160.45,
+    "peak": 100189.26,
+    "drawdown": -0.001182
+  },
+  {
+    "date": "2024-02-23",
+    "portfolio_value": 100068.68,
+    "cash": 98422.83,
+    "invested": 1645.85,
+    "peak": 100189.26,
+    "drawdown": -0.001204
+  },
+  {
+    "date": "2024-02-26",
+    "portfolio_value": 100053.79,
+    "cash": 96936.14,
+    "invested": 3117.65,
+    "peak": 100189.26,
+    "drawdown": -0.001352
+  },
+  {
+    "date": "2024-02-27",
+    "portfolio_value": 100015.64,
+    "cash": 95713.57,
+    "invested": 4302.07,
+    "peak": 100189.26,
+    "drawdown": -0.001733
+  },
+  {
+    "date": "2024-02-28",
+    "portfolio_value": 99974.97,
+    "cash": 95192.04,
+    "invested": 4782.93,
+    "peak": 100189.26,
+    "drawdown": -0.002139
+  },
+  {
+    "date": "2024-02-29",
+    "portfolio_value": 99996.22,
+    "cash": 94549.83,
+    "invested": 5446.39,
+    "peak": 100189.26,
+    "drawdown": -0.001927
+  },
+  {
+    "date": "2024-03-01",
+    "portfolio_value": 100012.34,
+    "cash": 92919.14,
+    "invested": 7093.2,
+    "peak": 100189.26,
+    "drawdown": -0.001766
+  },
+  {
+    "date": "2024-03-04",
+    "portfolio_value": 99981.2,
+    "cash": 91413.76,
+    "invested": 8567.44,
+    "peak": 100189.26,
+    "drawdown": -0.002077
+  },
+  {
+    "date": "2024-03-05",
+    "portfolio_value": 99869.17,
+    "cash": 89615.9,
+    "invested": 10253.27,
+    "peak": 100189.26,
+    "drawdown": -0.003195
+  },
+  {
+    "date": "2024-03-06",
+    "portfolio_value": 99870.5,
+    "cash": 87951.82,
+    "invested": 11918.68,
+    "peak": 100189.26,
+    "drawdown": -0.003182
+  },
+  {
+    "date": "2024-03-07",
+    "portfolio_value": 99964.97,
+    "cash": 86284.78,
+    "invested": 13680.19,
+    "peak": 100189.26,
+    "drawdown": -0.002239
+  },
+  {
+    "date": "2024-03-08",
+    "portfolio_value": 99946.9,
+    "cash": 85888.8,
+    "invested": 14058.1,
+    "peak": 100189.26,
+    "drawdown": -0.002419
+  },
+  {
+    "date": "2024-03-11",
+    "portfolio_value": 100031.78,
+    "cash": 85734.8,
+    "invested": 14296.98,
+    "peak": 100189.26,
+    "drawdown": -0.001572
+  },
+  {
+    "date": "2024-03-12",
+    "portfolio_value": 100208.47,
+    "cash": 85463.9,
+    "invested": 14744.57,
+    "peak": 100208.47,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-13",
+    "portfolio_value": 100215.11,
+    "cash": 84965.54,
+    "invested": 15249.57,
+    "peak": 100215.11,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-14",
+    "portfolio_value": 100300.61,
+    "cash": 84401.83,
+    "invested": 15898.78,
+    "peak": 100300.61,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-15",
+    "portfolio_value": 100174.7,
+    "cash": 84211.82,
+    "invested": 15962.88,
+    "peak": 100300.61,
+    "drawdown": -0.001255
+  },
+  {
+    "date": "2024-03-18",
+    "portfolio_value": 100222.09,
+    "cash": 83672.9,
+    "invested": 16549.19,
+    "peak": 100300.61,
+    "drawdown": -0.000783
+  },
+  {
+    "date": "2024-03-19",
+    "portfolio_value": 100326.72,
+    "cash": 82987.85,
+    "invested": 17338.87,
+    "peak": 100326.72,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-20",
+    "portfolio_value": 100448.06,
+    "cash": 82193.06,
+    "invested": 18255.0,
+    "peak": 100448.06,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-21",
+    "portfolio_value": 100574.22,
+    "cash": 81780.69,
+    "invested": 18793.53,
+    "peak": 100574.22,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-03-22",
+    "portfolio_value": 100508.7,
+    "cash": 82105.35,
+    "invested": 18403.35,
+    "peak": 100574.22,
+    "drawdown": -0.000651
+  },
+  {
+    "date": "2024-03-25",
+    "portfolio_value": 100348.66,
+    "cash": 81180.56,
+    "invested": 19168.1,
+    "peak": 100574.22,
+    "drawdown": -0.002243
+  },
+  {
+    "date": "2024-03-26",
+    "portfolio_value": 100331.35,
+    "cash": 80257.37,
+    "invested": 20073.98,
+    "peak": 100574.22,
+    "drawdown": -0.002415
+  },
+  {
+    "date": "2024-03-27",
+    "portfolio_value": 100483.8,
+    "cash": 79333.76,
+    "invested": 21150.04,
+    "peak": 100574.22,
+    "drawdown": -0.000899
+  },
+  {
+    "date": "2024-03-28",
+    "portfolio_value": 100488.66,
+    "cash": 78407.69,
+    "invested": 22080.97,
+    "peak": 100574.22,
+    "drawdown": -0.000851
+  },
+  {
+    "date": "2024-04-01",
+    "portfolio_value": 100509.24,
+    "cash": 77477.88,
+    "invested": 23031.36,
+    "peak": 100574.22,
+    "drawdown": -0.000646
+  },
+  {
+    "date": "2024-04-02",
+    "portfolio_value": 100447.63,
+    "cash": 76554.77,
+    "invested": 23892.86,
+    "peak": 100574.22,
+    "drawdown": -0.001259
+  },
+  {
+    "date": "2024-04-03",
+    "portfolio_value": 100291.52,
+    "cash": 75870.52,
+    "invested": 24421.0,
+    "peak": 100574.22,
+    "drawdown": -0.002811
+  },
+  {
+    "date": "2024-04-04",
+    "portfolio_value": 100150.63,
+    "cash": 75000.44,
+    "invested": 25150.19,
+    "peak": 100574.22,
+    "drawdown": -0.004212
+  },
+  {
+    "date": "2024-04-05",
+    "portfolio_value": 100474.8,
+    "cash": 73442.93,
+    "invested": 27031.87,
+    "peak": 100574.22,
+    "drawdown": -0.000989
+  },
+  {
+    "date": "2024-04-08",
+    "portfolio_value": 100455.95,
+    "cash": 72486.7,
+    "invested": 27969.25,
+    "peak": 100574.22,
+    "drawdown": -0.001176
+  },
+  {
+    "date": "2024-04-09",
+    "portfolio_value": 100520.5,
+    "cash": 72286.2,
+    "invested": 28234.3,
+    "peak": 100574.22,
+    "drawdown": -0.000534
+  },
+  {
+    "date": "2024-04-10",
+    "portfolio_value": 100411.03,
+    "cash": 72094.58,
+    "invested": 28316.45,
+    "peak": 100574.22,
+    "drawdown": -0.001623
+  },
+  {
+    "date": "2024-04-11",
+    "portfolio_value": 100496.01,
+    "cash": 71740.98,
+    "invested": 28755.03,
+    "peak": 100574.22,
+    "drawdown": -0.000778
+  },
+  {
+    "date": "2024-04-12",
+    "portfolio_value": 99897.34,
+    "cash": 70947.65,
+    "invested": 28949.69,
+    "peak": 100574.22,
+    "drawdown": -0.00673
+  },
+  {
+    "date": "2024-04-15",
+    "portfolio_value": 99583.19,
+    "cash": 70040.86,
+    "invested": 29542.33,
+    "peak": 100574.22,
+    "drawdown": -0.009854
+  },
+  {
+    "date": "2024-04-16",
+    "portfolio_value": 99510.22,
+    "cash": 70512.18,
+    "invested": 28998.04,
+    "peak": 100574.22,
+    "drawdown": -0.010579
+  },
+  {
+    "date": "2024-04-17",
+    "portfolio_value": 99457.99,
+    "cash": 70576.7,
+    "invested": 28881.29,
+    "peak": 100574.22,
+    "drawdown": -0.011099
+  },
+  {
+    "date": "2024-04-18",
+    "portfolio_value": 99263.65,
+    "cash": 70437.36,
+    "invested": 28826.29,
+    "peak": 100574.22,
+    "drawdown": -0.013031
+  },
+  {
+    "date": "2024-04-19",
+    "portfolio_value": 99336.34,
+    "cash": 70763.09,
+    "invested": 28573.25,
+    "peak": 100574.22,
+    "drawdown": -0.012308
+  },
+  {
+    "date": "2024-04-22",
+    "portfolio_value": 99581.67,
+    "cash": 69737.75,
+    "invested": 29843.92,
+    "peak": 100574.22,
+    "drawdown": -0.009869
+  },
+  {
+    "date": "2024-04-23",
+    "portfolio_value": 99860.94,
+    "cash": 68992.16,
+    "invested": 30868.78,
+    "peak": 100574.22,
+    "drawdown": -0.007092
+  },
+  {
+    "date": "2024-04-24",
+    "portfolio_value": 100007.13,
+    "cash": 69346.22,
+    "invested": 30660.91,
+    "peak": 100574.22,
+    "drawdown": -0.005639
+  },
+  {
+    "date": "2024-04-25",
+    "portfolio_value": 99774.0,
+    "cash": 68719.12,
+    "invested": 31054.88,
+    "peak": 100574.22,
+    "drawdown": -0.007957
+  },
+  {
+    "date": "2024-04-26",
+    "portfolio_value": 99838.12,
+    "cash": 67939.9,
+    "invested": 31898.22,
+    "peak": 100574.22,
+    "drawdown": -0.007319
+  },
+  {
+    "date": "2024-04-29",
+    "portfolio_value": 99793.52,
+    "cash": 67361.28,
+    "invested": 32432.24,
+    "peak": 100574.22,
+    "drawdown": -0.007762
+  },
+  {
+    "date": "2024-04-30",
+    "portfolio_value": 99320.12,
+    "cash": 66437.48,
+    "invested": 32882.64,
+    "peak": 100574.22,
+    "drawdown": -0.012469
+  },
+  {
+    "date": "2024-05-01",
+    "portfolio_value": 99412.18,
+    "cash": 66150.52,
+    "invested": 33261.66,
+    "peak": 100574.22,
+    "drawdown": -0.011554
+  },
+  {
+    "date": "2024-05-02",
+    "portfolio_value": 99579.29,
+    "cash": 66625.23,
+    "invested": 32954.06,
+    "peak": 100574.22,
+    "drawdown": -0.009892
+  },
+  {
+    "date": "2024-05-03",
+    "portfolio_value": 99792.68,
+    "cash": 65806.2,
+    "invested": 33986.48,
+    "peak": 100574.22,
+    "drawdown": -0.007771
+  },
+  {
+    "date": "2024-05-06",
+    "portfolio_value": 100080.37,
+    "cash": 65883.17,
+    "invested": 34197.2,
+    "peak": 100574.22,
+    "drawdown": -0.00491
+  },
+  {
+    "date": "2024-05-07",
+    "portfolio_value": 100079.68,
+    "cash": 64384.2,
+    "invested": 35695.48,
+    "peak": 100574.22,
+    "drawdown": -0.004917
+  },
+  {
+    "date": "2024-05-08",
+    "portfolio_value": 100266.94,
+    "cash": 63580.88,
+    "invested": 36686.06,
+    "peak": 100574.22,
+    "drawdown": -0.003055
+  },
+  {
+    "date": "2024-05-09",
+    "portfolio_value": 100593.05,
+    "cash": 62780.32,
+    "invested": 37812.73,
+    "peak": 100593.05,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-10",
+    "portfolio_value": 100752.07,
+    "cash": 61967.73,
+    "invested": 38784.34,
+    "peak": 100752.07,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-13",
+    "portfolio_value": 100710.84,
+    "cash": 60170.16,
+    "invested": 40540.68,
+    "peak": 100752.07,
+    "drawdown": -0.000409
+  },
+  {
+    "date": "2024-05-14",
+    "portfolio_value": 100899.41,
+    "cash": 58375.69,
+    "invested": 42523.72,
+    "peak": 100899.41,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-15",
+    "portfolio_value": 101250.82,
+    "cash": 56690.92,
+    "invested": 44559.9,
+    "peak": 101250.82,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-16",
+    "portfolio_value": 101427.96,
+    "cash": 54841.88,
+    "invested": 46586.08,
+    "peak": 101427.96,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-17",
+    "portfolio_value": 101646.93,
+    "cash": 52986.8,
+    "invested": 48660.13,
+    "peak": 101646.93,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-05-20",
+    "portfolio_value": 101153.68,
+    "cash": 51542.14,
+    "invested": 49611.54,
+    "peak": 101646.93,
+    "drawdown": -0.004853
+  },
+  {
+    "date": "2024-05-21",
+    "portfolio_value": 101632.93,
+    "cash": 50000.36,
+    "invested": 51632.57,
+    "peak": 101646.93,
+    "drawdown": -0.000138
+  },
+  {
+    "date": "2024-05-22",
+    "portfolio_value": 101413.05,
+    "cash": 48682.33,
+    "invested": 52730.72,
+    "peak": 101646.93,
+    "drawdown": -0.002301
+  },
+  {
+    "date": "2024-05-23",
+    "portfolio_value": 100831.57,
+    "cash": 46934.19,
+    "invested": 53897.38,
+    "peak": 101646.93,
+    "drawdown": -0.008021
+  },
+  {
+    "date": "2024-05-24",
+    "portfolio_value": 101010.86,
+    "cash": 45650.91,
+    "invested": 55359.95,
+    "peak": 101646.93,
+    "drawdown": -0.006258
+  },
+  {
+    "date": "2024-05-28",
+    "portfolio_value": 100835.98,
+    "cash": 44215.45,
+    "invested": 56620.53,
+    "peak": 101646.93,
+    "drawdown": -0.007978
+  },
+  {
+    "date": "2024-05-29",
+    "portfolio_value": 100161.14,
+    "cash": 42658.7,
+    "invested": 57502.44,
+    "peak": 101646.93,
+    "drawdown": -0.014617
+  },
+  {
+    "date": "2024-05-30",
+    "portfolio_value": 99792.58,
+    "cash": 42398.67,
+    "invested": 57393.91,
+    "peak": 101646.93,
+    "drawdown": -0.018243
+  },
+  {
+    "date": "2024-05-31",
+    "portfolio_value": 100644.4,
+    "cash": 42653.82,
+    "invested": 57990.58,
+    "peak": 101646.93,
+    "drawdown": -0.009863
+  },
+  {
+    "date": "2024-06-03",
+    "portfolio_value": 100445.85,
+    "cash": 41924.66,
+    "invested": 58521.19,
+    "peak": 101646.93,
+    "drawdown": -0.011816
+  },
+  {
+    "date": "2024-06-04",
+    "portfolio_value": 100656.33,
+    "cash": 41185.14,
+    "invested": 59471.19,
+    "peak": 101646.93,
+    "drawdown": -0.009745
+  },
+  {
+    "date": "2024-06-05",
+    "portfolio_value": 100760.07,
+    "cash": 39601.74,
+    "invested": 61158.33,
+    "peak": 101646.93,
+    "drawdown": -0.008725
+  },
+  {
+    "date": "2024-06-06",
+    "portfolio_value": 100847.38,
+    "cash": 38020.13,
+    "invested": 62827.25,
+    "peak": 101646.93,
+    "drawdown": -0.007866
+  },
+  {
+    "date": "2024-06-07",
+    "portfolio_value": 100530.8,
+    "cash": 36827.45,
+    "invested": 63703.35,
+    "peak": 101646.93,
+    "drawdown": -0.01098
+  },
+  {
+    "date": "2024-06-10",
+    "portfolio_value": 100801.72,
+    "cash": 35255.29,
+    "invested": 65546.43,
+    "peak": 101646.93,
+    "drawdown": -0.008315
+  },
+  {
+    "date": "2024-06-11",
+    "portfolio_value": 100827.28,
+    "cash": 33687.07,
+    "invested": 67140.21,
+    "peak": 101646.93,
+    "drawdown": -0.008064
+  },
+  {
+    "date": "2024-06-12",
+    "portfolio_value": 100782.83,
+    "cash": 32481.85,
+    "invested": 68300.98,
+    "peak": 101646.93,
+    "drawdown": -0.008501
+  },
+  {
+    "date": "2024-06-13",
+    "portfolio_value": 101176.11,
+    "cash": 33038.79,
+    "invested": 68137.32,
+    "peak": 101646.93,
+    "drawdown": -0.004632
+  },
+  {
+    "date": "2024-06-14",
+    "portfolio_value": 101149.45,
+    "cash": 33127.89,
+    "invested": 68021.56,
+    "peak": 101646.93,
+    "drawdown": -0.004894
+  },
+  {
+    "date": "2024-06-17",
+    "portfolio_value": 101280.57,
+    "cash": 31915.38,
+    "invested": 69365.19,
+    "peak": 101646.93,
+    "drawdown": -0.003604
+  },
+  {
+    "date": "2024-06-18",
+    "portfolio_value": 101045.87,
+    "cash": 32621.53,
+    "invested": 68424.34,
+    "peak": 101646.93,
+    "drawdown": -0.005913
+  },
+  {
+    "date": "2024-06-20",
+    "portfolio_value": 101224.22,
+    "cash": 32127.74,
+    "invested": 69096.48,
+    "peak": 101646.93,
+    "drawdown": -0.004159
+  },
+  {
+    "date": "2024-06-21",
+    "portfolio_value": 101170.44,
+    "cash": 31350.43,
+    "invested": 69820.01,
+    "peak": 101646.93,
+    "drawdown": -0.004688
+  },
+  {
+    "date": "2024-06-24",
+    "portfolio_value": 101733.94,
+    "cash": 30574.3,
+    "invested": 71159.64,
+    "peak": 101733.94,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-06-25",
+    "portfolio_value": 101475.14,
+    "cash": 29572.85,
+    "invested": 71902.29,
+    "peak": 101733.94,
+    "drawdown": -0.002544
+  },
+  {
+    "date": "2024-06-26",
+    "portfolio_value": 101697.59,
+    "cash": 29090.34,
+    "invested": 72607.25,
+    "peak": 101733.94,
+    "drawdown": -0.000357
+  },
+  {
+    "date": "2024-06-27",
+    "portfolio_value": 101867.17,
+    "cash": 28599.42,
+    "invested": 73267.75,
+    "peak": 101867.17,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-06-28",
+    "portfolio_value": 102010.52,
+    "cash": 28117.86,
+    "invested": 73892.66,
+    "peak": 102010.52,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-01",
+    "portfolio_value": 102242.73,
+    "cash": 26968.36,
+    "invested": 75274.37,
+    "peak": 102242.73,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-02",
+    "portfolio_value": 102883.39,
+    "cash": 26805.76,
+    "invested": 76077.63,
+    "peak": 102883.39,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-03",
+    "portfolio_value": 102881.7,
+    "cash": 27178.02,
+    "invested": 75703.68,
+    "peak": 102883.39,
+    "drawdown": -1.6e-05
+  },
+  {
+    "date": "2024-07-05",
+    "portfolio_value": 103252.88,
+    "cash": 27411.88,
+    "invested": 75841.0,
+    "peak": 103252.88,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-08",
+    "portfolio_value": 103278.53,
+    "cash": 27359.19,
+    "invested": 75919.34,
+    "peak": 103278.53,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-09",
+    "portfolio_value": 103124.18,
+    "cash": 26830.54,
+    "invested": 76293.64,
+    "peak": 103278.53,
+    "drawdown": -0.001495
+  },
+  {
+    "date": "2024-07-10",
+    "portfolio_value": 103941.79,
+    "cash": 26619.26,
+    "invested": 77322.53,
+    "peak": 103941.79,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-11",
+    "portfolio_value": 103228.2,
+    "cash": 25685.63,
+    "invested": 77542.57,
+    "peak": 103941.79,
+    "drawdown": -0.006865
+  },
+  {
+    "date": "2024-07-12",
+    "portfolio_value": 103367.89,
+    "cash": 23985.33,
+    "invested": 79382.56,
+    "peak": 103941.79,
+    "drawdown": -0.005521
+  },
+  {
+    "date": "2024-07-15",
+    "portfolio_value": 103665.66,
+    "cash": 22154.58,
+    "invested": 81511.08,
+    "peak": 103941.79,
+    "drawdown": -0.002657
+  },
+  {
+    "date": "2024-07-16",
+    "portfolio_value": 104724.53,
+    "cash": 20560.62,
+    "invested": 84163.91,
+    "peak": 104724.53,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-17",
+    "portfolio_value": 105247.36,
+    "cash": 19729.84,
+    "invested": 85517.52,
+    "peak": 105247.36,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-07-18",
+    "portfolio_value": 104171.09,
+    "cash": 19769.32,
+    "invested": 84401.77,
+    "peak": 105247.36,
+    "drawdown": -0.010226
+  },
+  {
+    "date": "2024-07-19",
+    "portfolio_value": 103936.52,
+    "cash": 19640.81,
+    "invested": 84295.71,
+    "peak": 105247.36,
+    "drawdown": -0.012455
+  },
+  {
+    "date": "2024-07-22",
+    "portfolio_value": 104118.9,
+    "cash": 18711.54,
+    "invested": 85407.36,
+    "peak": 105247.36,
+    "drawdown": -0.010722
+  },
+  {
+    "date": "2024-07-23",
+    "portfolio_value": 104035.37,
+    "cash": 16628.9,
+    "invested": 87406.47,
+    "peak": 105247.36,
+    "drawdown": -0.011516
+  },
+  {
+    "date": "2024-07-24",
+    "portfolio_value": 103145.8,
+    "cash": 14926.71,
+    "invested": 88219.09,
+    "peak": 105247.36,
+    "drawdown": -0.019968
+  },
+  {
+    "date": "2024-07-25",
+    "portfolio_value": 102421.26,
+    "cash": 13846.21,
+    "invested": 88575.05,
+    "peak": 105247.36,
+    "drawdown": -0.026852
+  },
+  {
+    "date": "2024-07-26",
+    "portfolio_value": 103578.93,
+    "cash": 12253.73,
+    "invested": 91325.2,
+    "peak": 105247.36,
+    "drawdown": -0.015852
+  },
+  {
+    "date": "2024-07-29",
+    "portfolio_value": 103489.16,
+    "cash": 11486.36,
+    "invested": 92002.8,
+    "peak": 105247.36,
+    "drawdown": -0.016705
+  },
+  {
+    "date": "2024-07-30",
+    "portfolio_value": 103449.8,
+    "cash": 10267.51,
+    "invested": 93182.29,
+    "peak": 105247.36,
+    "drawdown": -0.017079
+  },
+  {
+    "date": "2024-07-31",
+    "portfolio_value": 103082.6,
+    "cash": 9491.12,
+    "invested": 93591.48,
+    "peak": 105247.36,
+    "drawdown": -0.020568
+  },
+  {
+    "date": "2024-08-01",
+    "portfolio_value": 102881.1,
+    "cash": 8568.96,
+    "invested": 94312.14,
+    "peak": 105247.36,
+    "drawdown": -0.022483
+  },
+  {
+    "date": "2024-08-02",
+    "portfolio_value": 102615.21,
+    "cash": 7648.17,
+    "invested": 94967.04,
+    "peak": 105247.36,
+    "drawdown": -0.025009
+  },
+  {
+    "date": "2024-08-05",
+    "portfolio_value": 99961.95,
+    "cash": 7079.41,
+    "invested": 92882.54,
+    "peak": 105247.36,
+    "drawdown": -0.050219
+  },
+  {
+    "date": "2024-08-06",
+    "portfolio_value": 100455.0,
+    "cash": 5829.44,
+    "invested": 94625.57,
+    "peak": 105247.36,
+    "drawdown": -0.045534
+  },
+  {
+    "date": "2024-08-07",
+    "portfolio_value": 100626.21,
+    "cash": 5561.09,
+    "invested": 95065.12,
+    "peak": 105247.36,
+    "drawdown": -0.043908
+  },
+  {
+    "date": "2024-08-08",
+    "portfolio_value": 101534.84,
+    "cash": 5292.39,
+    "invested": 96242.45,
+    "peak": 105247.36,
+    "drawdown": -0.035274
+  },
+  {
+    "date": "2024-08-09",
+    "portfolio_value": 101748.73,
+    "cash": 4614.03,
+    "invested": 97134.7,
+    "peak": 105247.36,
+    "drawdown": -0.033242
+  },
+  {
+    "date": "2024-08-12",
+    "portfolio_value": 101873.54,
+    "cash": 3508.93,
+    "invested": 98364.61,
+    "peak": 105247.36,
+    "drawdown": -0.032056
+  },
+  {
+    "date": "2024-08-13",
+    "portfolio_value": 102843.64,
+    "cash": 2595.72,
+    "invested": 100247.92,
+    "peak": 105247.36,
+    "drawdown": -0.022839
+  },
+  {
+    "date": "2024-08-14",
+    "portfolio_value": 103584.35,
+    "cash": 1486.23,
+    "invested": 102098.12,
+    "peak": 105247.36,
+    "drawdown": -0.015801
+  },
+  {
+    "date": "2024-08-15",
+    "portfolio_value": 104276.09,
+    "cash": 222.4,
+    "invested": 104053.69,
+    "peak": 105247.36,
+    "drawdown": -0.009228
+  },
+  {
+    "date": "2024-08-16",
+    "portfolio_value": 104462.44,
+    "cash": 12.64,
+    "invested": 104449.8,
+    "peak": 105247.36,
+    "drawdown": -0.007458
+  },
+  {
+    "date": "2024-08-19",
+    "portfolio_value": 104858.02,
+    "cash": 24.67,
+    "invested": 104833.35,
+    "peak": 105247.36,
+    "drawdown": -0.003699
+  },
+  {
+    "date": "2024-08-20",
+    "portfolio_value": 105089.17,
+    "cash": 38.13,
+    "invested": 105051.04,
+    "peak": 105247.36,
+    "drawdown": -0.001503
+  },
+  {
+    "date": "2024-08-21",
+    "portfolio_value": 105042.22,
+    "cash": 28.33,
+    "invested": 105013.89,
+    "peak": 105247.36,
+    "drawdown": -0.001949
+  },
+  {
+    "date": "2024-08-22",
+    "portfolio_value": 104828.42,
+    "cash": 14.7,
+    "invested": 104813.73,
+    "peak": 105247.36,
+    "drawdown": -0.003981
+  },
+  {
+    "date": "2024-08-23",
+    "portfolio_value": 105481.57,
+    "cash": 21.61,
+    "invested": 105459.96,
+    "peak": 105481.57,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-08-26",
+    "portfolio_value": 105891.55,
+    "cash": 26.85,
+    "invested": 105864.7,
+    "peak": 105891.55,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-08-27",
+    "portfolio_value": 105890.56,
+    "cash": 29.92,
+    "invested": 105860.65,
+    "peak": 105891.55,
+    "drawdown": -9e-06
+  },
+  {
+    "date": "2024-08-28",
+    "portfolio_value": 105813.89,
+    "cash": 24.15,
+    "invested": 105789.74,
+    "peak": 105891.55,
+    "drawdown": -0.000733
+  },
+  {
+    "date": "2024-08-29",
+    "portfolio_value": 106503.79,
+    "cash": 16.12,
+    "invested": 106487.67,
+    "peak": 106503.79,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-08-30",
+    "portfolio_value": 107054.92,
+    "cash": 8.6,
+    "invested": 107046.32,
+    "peak": 107054.92,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-09-03",
+    "portfolio_value": 106526.02,
+    "cash": 77.69,
+    "invested": 106448.33,
+    "peak": 107054.92,
+    "drawdown": -0.00494
+  },
+  {
+    "date": "2024-09-04",
+    "portfolio_value": 106613.29,
+    "cash": 634.85,
+    "invested": 105978.44,
+    "peak": 107054.92,
+    "drawdown": -0.004125
+  },
+  {
+    "date": "2024-09-05",
+    "portfolio_value": 105881.75,
+    "cash": 331.79,
+    "invested": 105549.96,
+    "peak": 107054.92,
+    "drawdown": -0.010959
+  },
+  {
+    "date": "2024-09-06",
+    "portfolio_value": 105072.53,
+    "cash": 46.75,
+    "invested": 105025.78,
+    "peak": 107054.92,
+    "drawdown": -0.018518
+  },
+  {
+    "date": "2024-09-09",
+    "portfolio_value": 105873.67,
+    "cash": 1032.62,
+    "invested": 104841.05,
+    "peak": 107054.92,
+    "drawdown": -0.011034
+  },
+  {
+    "date": "2024-09-10",
+    "portfolio_value": 105305.74,
+    "cash": 386.83,
+    "invested": 104918.91,
+    "peak": 107054.92,
+    "drawdown": -0.016339
+  },
+  {
+    "date": "2024-09-11",
+    "portfolio_value": 105104.82,
+    "cash": 528.05,
+    "invested": 104576.77,
+    "peak": 107054.92,
+    "drawdown": -0.018216
+  },
+  {
+    "date": "2024-09-12",
+    "portfolio_value": 105189.94,
+    "cash": 498.22,
+    "invested": 104691.72,
+    "peak": 107054.92,
+    "drawdown": -0.017421
+  },
+  {
+    "date": "2024-09-13",
+    "portfolio_value": 105540.2,
+    "cash": 209.43,
+    "invested": 105330.77,
+    "peak": 107054.92,
+    "drawdown": -0.014149
+  },
+  {
+    "date": "2024-09-16",
+    "portfolio_value": 105780.74,
+    "cash": 496.94,
+    "invested": 105283.8,
+    "peak": 107054.92,
+    "drawdown": -0.011902
+  },
+  {
+    "date": "2024-09-17",
+    "portfolio_value": 105328.0,
+    "cash": 182.77,
+    "invested": 105145.23,
+    "peak": 107054.92,
+    "drawdown": -0.016131
+  },
+  {
+    "date": "2024-09-18",
+    "portfolio_value": 105149.37,
+    "cash": 146.74,
+    "invested": 105002.63,
+    "peak": 107054.92,
+    "drawdown": -0.0178
+  },
+  {
+    "date": "2024-09-19",
+    "portfolio_value": 105356.84,
+    "cash": 282.42,
+    "invested": 105074.42,
+    "peak": 107054.92,
+    "drawdown": -0.015862
+  },
+  {
+    "date": "2024-09-20",
+    "portfolio_value": 105562.97,
+    "cash": 76.51,
+    "invested": 105486.46,
+    "peak": 107054.92,
+    "drawdown": -0.013936
+  },
+  {
+    "date": "2024-09-23",
+    "portfolio_value": 105640.87,
+    "cash": 406.64,
+    "invested": 105234.23,
+    "peak": 107054.92,
+    "drawdown": -0.013209
+  },
+  {
+    "date": "2024-09-24",
+    "portfolio_value": 105538.23,
+    "cash": 222.19,
+    "invested": 105316.04,
+    "peak": 107054.92,
+    "drawdown": -0.014167
+  },
+  {
+    "date": "2024-09-25",
+    "portfolio_value": 105369.4,
+    "cash": 177.1,
+    "invested": 105192.3,
+    "peak": 107054.92,
+    "drawdown": -0.015744
+  },
+  {
+    "date": "2024-09-26",
+    "portfolio_value": 105137.37,
+    "cash": 826.96,
+    "invested": 104310.41,
+    "peak": 107054.92,
+    "drawdown": -0.017912
+  },
+  {
+    "date": "2024-09-27",
+    "portfolio_value": 105594.53,
+    "cash": 822.85,
+    "invested": 104771.69,
+    "peak": 107054.92,
+    "drawdown": -0.013642
+  },
+  {
+    "date": "2024-09-30",
+    "portfolio_value": 106152.09,
+    "cash": 6.9,
+    "invested": 106145.19,
+    "peak": 107054.92,
+    "drawdown": -0.008433
+  },
+  {
+    "date": "2024-10-01",
+    "portfolio_value": 105316.59,
+    "cash": 16.85,
+    "invested": 105299.75,
+    "peak": 107054.92,
+    "drawdown": -0.016238
+  },
+  {
+    "date": "2024-10-02",
+    "portfolio_value": 105395.99,
+    "cash": 10.44,
+    "invested": 105385.55,
+    "peak": 107054.92,
+    "drawdown": -0.015496
+  },
+  {
+    "date": "2024-10-03",
+    "portfolio_value": 104963.43,
+    "cash": 11.65,
+    "invested": 104951.78,
+    "peak": 107054.92,
+    "drawdown": -0.019537
+  },
+  {
+    "date": "2024-10-04",
+    "portfolio_value": 105347.39,
+    "cash": 265.24,
+    "invested": 105082.15,
+    "peak": 107054.92,
+    "drawdown": -0.01595
+  },
+  {
+    "date": "2024-10-07",
+    "portfolio_value": 103945.51,
+    "cash": 606.18,
+    "invested": 103339.33,
+    "peak": 107054.92,
+    "drawdown": -0.029045
+  },
+  {
+    "date": "2024-10-08",
+    "portfolio_value": 104239.04,
+    "cash": 491.38,
+    "invested": 103747.66,
+    "peak": 107054.92,
+    "drawdown": -0.026303
+  },
+  {
+    "date": "2024-10-09",
+    "portfolio_value": 105325.2,
+    "cash": 1750.3,
+    "invested": 103574.91,
+    "peak": 107054.92,
+    "drawdown": -0.016157
+  },
+  {
+    "date": "2024-10-10",
+    "portfolio_value": 105404.3,
+    "cash": 1405.28,
+    "invested": 103999.02,
+    "peak": 107054.92,
+    "drawdown": -0.015418
+  },
+  {
+    "date": "2024-10-11",
+    "portfolio_value": 106533.58,
+    "cash": 1059.24,
+    "invested": 105474.34,
+    "peak": 107054.92,
+    "drawdown": -0.00487
+  },
+  {
+    "date": "2024-10-14",
+    "portfolio_value": 107315.78,
+    "cash": 989.2,
+    "invested": 106326.58,
+    "peak": 107315.78,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-10-15",
+    "portfolio_value": 105474.49,
+    "cash": 882.17,
+    "invested": 104592.32,
+    "peak": 107315.78,
+    "drawdown": -0.017158
+  },
+  {
+    "date": "2024-10-16",
+    "portfolio_value": 106054.2,
+    "cash": 463.45,
+    "invested": 105590.75,
+    "peak": 107315.78,
+    "drawdown": -0.011756
+  },
+  {
+    "date": "2024-10-17",
+    "portfolio_value": 105782.15,
+    "cash": 743.83,
+    "invested": 105038.32,
+    "peak": 107315.78,
+    "drawdown": -0.014291
+  },
+  {
+    "date": "2024-10-18",
+    "portfolio_value": 106230.17,
+    "cash": 716.09,
+    "invested": 105514.08,
+    "peak": 107315.78,
+    "drawdown": -0.010116
+  },
+  {
+    "date": "2024-10-21",
+    "portfolio_value": 105836.85,
+    "cash": 1031.09,
+    "invested": 104805.77,
+    "peak": 107315.78,
+    "drawdown": -0.013781
+  },
+  {
+    "date": "2024-10-22",
+    "portfolio_value": 106152.43,
+    "cash": 1675.84,
+    "invested": 104476.6,
+    "peak": 107315.78,
+    "drawdown": -0.01084
+  },
+  {
+    "date": "2024-10-23",
+    "portfolio_value": 105680.98,
+    "cash": 1146.64,
+    "invested": 104534.34,
+    "peak": 107315.78,
+    "drawdown": -0.015234
+  },
+  {
+    "date": "2024-10-24",
+    "portfolio_value": 105366.54,
+    "cash": 649.3,
+    "invested": 104717.24,
+    "peak": 107315.78,
+    "drawdown": -0.018164
+  },
+  {
+    "date": "2024-10-25",
+    "portfolio_value": 105018.91,
+    "cash": 742.07,
+    "invested": 104276.84,
+    "peak": 107315.78,
+    "drawdown": -0.021403
+  },
+  {
+    "date": "2024-10-28",
+    "portfolio_value": 105592.47,
+    "cash": 906.08,
+    "invested": 104686.39,
+    "peak": 107315.78,
+    "drawdown": -0.016058
+  },
+  {
+    "date": "2024-10-29",
+    "portfolio_value": 104682.88,
+    "cash": 684.0,
+    "invested": 103998.88,
+    "peak": 107315.78,
+    "drawdown": -0.024534
+  },
+  {
+    "date": "2024-10-30",
+    "portfolio_value": 104509.72,
+    "cash": 952.04,
+    "invested": 103557.68,
+    "peak": 107315.78,
+    "drawdown": -0.026148
+  },
+  {
+    "date": "2024-10-31",
+    "portfolio_value": 103364.4,
+    "cash": 1149.33,
+    "invested": 102215.07,
+    "peak": 107315.78,
+    "drawdown": -0.03682
+  },
+  {
+    "date": "2024-11-01",
+    "portfolio_value": 103261.86,
+    "cash": 2298.4,
+    "invested": 100963.46,
+    "peak": 107315.78,
+    "drawdown": -0.037776
+  },
+  {
+    "date": "2024-11-04",
+    "portfolio_value": 102797.21,
+    "cash": 3620.3,
+    "invested": 99176.91,
+    "peak": 107315.78,
+    "drawdown": -0.042105
+  },
+  {
+    "date": "2024-11-05",
+    "portfolio_value": 103611.47,
+    "cash": 4851.37,
+    "invested": 98760.1,
+    "peak": 107315.78,
+    "drawdown": -0.034518
+  },
+  {
+    "date": "2024-11-06",
+    "portfolio_value": 106306.97,
+    "cash": 6113.24,
+    "invested": 100193.73,
+    "peak": 107315.78,
+    "drawdown": -0.0094
+  },
+  {
+    "date": "2024-11-07",
+    "portfolio_value": 106115.42,
+    "cash": 5698.13,
+    "invested": 100417.29,
+    "peak": 107315.78,
+    "drawdown": -0.011185
+  },
+  {
+    "date": "2024-11-08",
+    "portfolio_value": 106963.75,
+    "cash": 5519.99,
+    "invested": 101443.76,
+    "peak": 107315.78,
+    "drawdown": -0.00328
+  },
+  {
+    "date": "2024-11-11",
+    "portfolio_value": 106833.4,
+    "cash": 5365.67,
+    "invested": 101467.73,
+    "peak": 107315.78,
+    "drawdown": -0.004495
+  },
+  {
+    "date": "2024-11-12",
+    "portfolio_value": 106611.04,
+    "cash": 6641.83,
+    "invested": 99969.21,
+    "peak": 107315.78,
+    "drawdown": -0.006567
+  },
+  {
+    "date": "2024-11-13",
+    "portfolio_value": 106797.85,
+    "cash": 5536.3,
+    "invested": 101261.55,
+    "peak": 107315.78,
+    "drawdown": -0.004826
+  },
+  {
+    "date": "2024-11-14",
+    "portfolio_value": 106631.71,
+    "cash": 4740.61,
+    "invested": 101891.1,
+    "peak": 107315.78,
+    "drawdown": -0.006374
+  },
+  {
+    "date": "2024-11-15",
+    "portfolio_value": 106620.07,
+    "cash": 3512.86,
+    "invested": 103107.21,
+    "peak": 107315.78,
+    "drawdown": -0.006483
+  },
+  {
+    "date": "2024-11-18",
+    "portfolio_value": 106829.43,
+    "cash": 3571.02,
+    "invested": 103258.41,
+    "peak": 107315.78,
+    "drawdown": -0.004532
+  },
+  {
+    "date": "2024-11-19",
+    "portfolio_value": 106612.29,
+    "cash": 2847.67,
+    "invested": 103764.62,
+    "peak": 107315.78,
+    "drawdown": -0.006555
+  },
+  {
+    "date": "2024-11-20",
+    "portfolio_value": 107224.91,
+    "cash": 3530.27,
+    "invested": 103694.64,
+    "peak": 107315.78,
+    "drawdown": -0.000847
+  },
+  {
+    "date": "2024-11-21",
+    "portfolio_value": 107937.31,
+    "cash": 2965.93,
+    "invested": 104971.38,
+    "peak": 107937.31,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-11-22",
+    "portfolio_value": 108718.97,
+    "cash": 2397.88,
+    "invested": 106321.09,
+    "peak": 108718.97,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-11-25",
+    "portfolio_value": 109544.52,
+    "cash": 2180.4,
+    "invested": 107364.12,
+    "peak": 109544.52,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-11-26",
+    "portfolio_value": 110131.88,
+    "cash": 1772.18,
+    "invested": 108359.7,
+    "peak": 110131.88,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-11-27",
+    "portfolio_value": 110178.6,
+    "cash": 940.03,
+    "invested": 109238.58,
+    "peak": 110178.6,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-11-29",
+    "portfolio_value": 110463.5,
+    "cash": 363.76,
+    "invested": 110099.74,
+    "peak": 110463.5,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2024-12-02",
+    "portfolio_value": 110238.86,
+    "cash": 323.29,
+    "invested": 109915.57,
+    "peak": 110463.5,
+    "drawdown": -0.002034
+  },
+  {
+    "date": "2024-12-03",
+    "portfolio_value": 109900.69,
+    "cash": 276.02,
+    "invested": 109624.67,
+    "peak": 110463.5,
+    "drawdown": -0.005095
+  },
+  {
+    "date": "2024-12-04",
+    "portfolio_value": 109907.95,
+    "cash": 168.47,
+    "invested": 109739.49,
+    "peak": 110463.5,
+    "drawdown": -0.005029
+  },
+  {
+    "date": "2024-12-05",
+    "portfolio_value": 109435.98,
+    "cash": 95.58,
+    "invested": 109340.41,
+    "peak": 110463.5,
+    "drawdown": -0.009302
+  },
+  {
+    "date": "2024-12-06",
+    "portfolio_value": 108447.94,
+    "cash": 707.55,
+    "invested": 107740.39,
+    "peak": 110463.5,
+    "drawdown": -0.018246
+  },
+  {
+    "date": "2024-12-09",
+    "portfolio_value": 108180.22,
+    "cash": 266.15,
+    "invested": 107914.07,
+    "peak": 110463.5,
+    "drawdown": -0.02067
+  },
+  {
+    "date": "2024-12-10",
+    "portfolio_value": 108404.59,
+    "cash": 1031.67,
+    "invested": 107372.92,
+    "peak": 110463.5,
+    "drawdown": -0.018639
+  },
+  {
+    "date": "2024-12-11",
+    "portfolio_value": 107388.55,
+    "cash": 781.47,
+    "invested": 106607.08,
+    "peak": 110463.5,
+    "drawdown": -0.027837
+  },
+  {
+    "date": "2024-12-12",
+    "portfolio_value": 106642.5,
+    "cash": 91.57,
+    "invested": 106550.93,
+    "peak": 110463.5,
+    "drawdown": -0.034591
+  },
+  {
+    "date": "2024-12-13",
+    "portfolio_value": 106537.05,
+    "cash": 27.58,
+    "invested": 106509.47,
+    "peak": 110463.5,
+    "drawdown": -0.035545
+  },
+  {
+    "date": "2024-12-16",
+    "portfolio_value": 105995.15,
+    "cash": 344.41,
+    "invested": 105650.74,
+    "peak": 110463.5,
+    "drawdown": -0.040451
+  },
+  {
+    "date": "2024-12-17",
+    "portfolio_value": 105680.26,
+    "cash": 133.95,
+    "invested": 105546.31,
+    "peak": 110463.5,
+    "drawdown": -0.043302
+  },
+  {
+    "date": "2024-12-18",
+    "portfolio_value": 103964.85,
+    "cash": 596.39,
+    "invested": 103368.46,
+    "peak": 110463.5,
+    "drawdown": -0.058831
+  },
+  {
+    "date": "2024-12-19",
+    "portfolio_value": 103958.2,
+    "cash": 790.86,
+    "invested": 103167.34,
+    "peak": 110463.5,
+    "drawdown": -0.058891
+  },
+  {
+    "date": "2024-12-20",
+    "portfolio_value": 105002.32,
+    "cash": 1005.12,
+    "invested": 103997.2,
+    "peak": 110463.5,
+    "drawdown": -0.049439
+  },
+  {
+    "date": "2024-12-23",
+    "portfolio_value": 105097.05,
+    "cash": 894.01,
+    "invested": 104203.04,
+    "peak": 110463.5,
+    "drawdown": -0.048581
+  },
+  {
+    "date": "2024-12-24",
+    "portfolio_value": 106259.84,
+    "cash": 1026.66,
+    "invested": 105233.18,
+    "peak": 110463.5,
+    "drawdown": -0.038055
+  },
+  {
+    "date": "2024-12-26",
+    "portfolio_value": 106584.0,
+    "cash": 911.0,
+    "invested": 105673.0,
+    "peak": 110463.5,
+    "drawdown": -0.03512
+  },
+  {
+    "date": "2024-12-27",
+    "portfolio_value": 105671.49,
+    "cash": 1045.93,
+    "invested": 104625.56,
+    "peak": 110463.5,
+    "drawdown": -0.043381
+  },
+  {
+    "date": "2024-12-30",
+    "portfolio_value": 104633.53,
+    "cash": 953.99,
+    "invested": 103679.54,
+    "peak": 110463.5,
+    "drawdown": -0.052777
+  },
+  {
+    "date": "2024-12-31",
+    "portfolio_value": 104502.5,
+    "cash": 1713.79,
+    "invested": 102788.71,
+    "peak": 110463.5,
+    "drawdown": -0.053964
+  },
+  {
+    "date": "2025-01-02",
+    "portfolio_value": 103767.8,
+    "cash": 2262.12,
+    "invested": 101505.68,
+    "peak": 110463.5,
+    "drawdown": -0.060615
+  },
+  {
+    "date": "2025-01-03",
+    "portfolio_value": 104511.45,
+    "cash": 3020.22,
+    "invested": 101491.23,
+    "peak": 110463.5,
+    "drawdown": -0.053883
+  },
+  {
+    "date": "2025-01-06",
+    "portfolio_value": 104181.81,
+    "cash": 3786.73,
+    "invested": 100395.08,
+    "peak": 110463.5,
+    "drawdown": -0.056867
+  },
+  {
+    "date": "2025-01-07",
+    "portfolio_value": 104120.25,
+    "cash": 4115.59,
+    "invested": 100004.66,
+    "peak": 110463.5,
+    "drawdown": -0.057424
+  },
+  {
+    "date": "2025-01-08",
+    "portfolio_value": 104561.14,
+    "cash": 4433.12,
+    "invested": 100128.02,
+    "peak": 110463.5,
+    "drawdown": -0.053433
+  },
+  {
+    "date": "2025-01-10",
+    "portfolio_value": 103299.13,
+    "cash": 5209.22,
+    "invested": 98089.91,
+    "peak": 110463.5,
+    "drawdown": -0.064857
+  },
+  {
+    "date": "2025-01-13",
+    "portfolio_value": 103861.24,
+    "cash": 6616.71,
+    "invested": 97244.53,
+    "peak": 110463.5,
+    "drawdown": -0.059769
+  },
+  {
+    "date": "2025-01-14",
+    "portfolio_value": 104213.78,
+    "cash": 7267.22,
+    "invested": 96946.56,
+    "peak": 110463.5,
+    "drawdown": -0.056577
+  },
+  {
+    "date": "2025-01-15",
+    "portfolio_value": 105528.62,
+    "cash": 8518.86,
+    "invested": 97009.76,
+    "peak": 110463.5,
+    "drawdown": -0.044674
+  },
+  {
+    "date": "2025-01-16",
+    "portfolio_value": 104694.51,
+    "cash": 10278.95,
+    "invested": 94415.56,
+    "peak": 110463.5,
+    "drawdown": -0.052225
+  },
+  {
+    "date": "2025-01-17",
+    "portfolio_value": 105657.06,
+    "cash": 11410.6,
+    "invested": 94246.46,
+    "peak": 110463.5,
+    "drawdown": -0.043512
+  },
+  {
+    "date": "2025-01-21",
+    "portfolio_value": 105906.45,
+    "cash": 12293.31,
+    "invested": 93613.14,
+    "peak": 110463.5,
+    "drawdown": -0.041254
+  },
+  {
+    "date": "2025-01-22",
+    "portfolio_value": 106277.41,
+    "cash": 12737.73,
+    "invested": 93539.68,
+    "peak": 110463.5,
+    "drawdown": -0.037896
+  },
+  {
+    "date": "2025-01-23",
+    "portfolio_value": 106964.89,
+    "cash": 13297.15,
+    "invested": 93667.74,
+    "peak": 110463.5,
+    "drawdown": -0.031672
+  },
+  {
+    "date": "2025-01-24",
+    "portfolio_value": 106835.79,
+    "cash": 14181.0,
+    "invested": 92654.79,
+    "peak": 110463.5,
+    "drawdown": -0.032841
+  },
+  {
+    "date": "2025-01-27",
+    "portfolio_value": 108259.87,
+    "cash": 14572.82,
+    "invested": 93687.05,
+    "peak": 110463.5,
+    "drawdown": -0.019949
+  },
+  {
+    "date": "2025-01-28",
+    "portfolio_value": 108886.8,
+    "cash": 14396.46,
+    "invested": 94490.34,
+    "peak": 110463.5,
+    "drawdown": -0.014273
+  },
+  {
+    "date": "2025-01-29",
+    "portfolio_value": 108836.86,
+    "cash": 14813.08,
+    "invested": 94023.79,
+    "peak": 110463.5,
+    "drawdown": -0.014726
+  },
+  {
+    "date": "2025-01-30",
+    "portfolio_value": 108651.98,
+    "cash": 14657.12,
+    "invested": 93994.86,
+    "peak": 110463.5,
+    "drawdown": -0.016399
+  },
+  {
+    "date": "2025-01-31",
+    "portfolio_value": 108201.8,
+    "cash": 14741.56,
+    "invested": 93460.24,
+    "peak": 110463.5,
+    "drawdown": -0.020475
+  },
+  {
+    "date": "2025-02-03",
+    "portfolio_value": 107852.64,
+    "cash": 14609.98,
+    "invested": 93242.66,
+    "peak": 110463.5,
+    "drawdown": -0.023635
+  },
+  {
+    "date": "2025-02-04",
+    "portfolio_value": 108498.38,
+    "cash": 14127.61,
+    "invested": 94370.77,
+    "peak": 110463.5,
+    "drawdown": -0.01779
+  },
+  {
+    "date": "2025-02-05",
+    "portfolio_value": 109091.13,
+    "cash": 13906.2,
+    "invested": 95184.94,
+    "peak": 110463.5,
+    "drawdown": -0.012424
+  },
+  {
+    "date": "2025-02-06",
+    "portfolio_value": 109975.94,
+    "cash": 13636.07,
+    "invested": 96339.87,
+    "peak": 110463.5,
+    "drawdown": -0.004414
+  },
+  {
+    "date": "2025-02-07",
+    "portfolio_value": 109014.32,
+    "cash": 14225.95,
+    "invested": 94788.37,
+    "peak": 110463.5,
+    "drawdown": -0.013119
+  },
+  {
+    "date": "2025-02-10",
+    "portfolio_value": 108810.12,
+    "cash": 15147.13,
+    "invested": 93662.99,
+    "peak": 110463.5,
+    "drawdown": -0.014968
+  },
+  {
+    "date": "2025-02-11",
+    "portfolio_value": 109856.34,
+    "cash": 15850.98,
+    "invested": 94005.37,
+    "peak": 110463.5,
+    "drawdown": -0.005496
+  },
+  {
+    "date": "2025-02-12",
+    "portfolio_value": 110258.54,
+    "cash": 16355.55,
+    "invested": 93902.99,
+    "peak": 110463.5,
+    "drawdown": -0.001855
+  },
+  {
+    "date": "2025-02-13",
+    "portfolio_value": 111071.48,
+    "cash": 17071.54,
+    "invested": 93999.94,
+    "peak": 111071.48,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-02-14",
+    "portfolio_value": 110562.8,
+    "cash": 16245.81,
+    "invested": 94316.99,
+    "peak": 111071.48,
+    "drawdown": -0.00458
+  },
+  {
+    "date": "2025-02-18",
+    "portfolio_value": 111051.75,
+    "cash": 17210.93,
+    "invested": 93840.82,
+    "peak": 111071.48,
+    "drawdown": -0.000178
+  },
+  {
+    "date": "2025-02-19",
+    "portfolio_value": 111274.57,
+    "cash": 16390.26,
+    "invested": 94884.31,
+    "peak": 111274.57,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-02-20",
+    "portfolio_value": 108633.91,
+    "cash": 16583.34,
+    "invested": 92050.57,
+    "peak": 111274.57,
+    "drawdown": -0.023731
+  },
+  {
+    "date": "2025-02-21",
+    "portfolio_value": 107920.92,
+    "cash": 16980.03,
+    "invested": 90940.9,
+    "peak": 111274.57,
+    "drawdown": -0.030139
+  },
+  {
+    "date": "2025-02-24",
+    "portfolio_value": 107416.21,
+    "cash": 16245.01,
+    "invested": 91171.2,
+    "peak": 111274.57,
+    "drawdown": -0.034674
+  },
+  {
+    "date": "2025-02-25",
+    "portfolio_value": 107670.59,
+    "cash": 15508.92,
+    "invested": 92161.68,
+    "peak": 111274.57,
+    "drawdown": -0.032388
+  },
+  {
+    "date": "2025-02-26",
+    "portfolio_value": 106965.23,
+    "cash": 15512.99,
+    "invested": 91452.24,
+    "peak": 111274.57,
+    "drawdown": -0.038727
+  },
+  {
+    "date": "2025-02-27",
+    "portfolio_value": 106905.45,
+    "cash": 15679.3,
+    "invested": 91226.15,
+    "peak": 111274.57,
+    "drawdown": -0.039264
+  },
+  {
+    "date": "2025-02-28",
+    "portfolio_value": 108525.25,
+    "cash": 15182.21,
+    "invested": 93343.04,
+    "peak": 111274.57,
+    "drawdown": -0.024708
+  },
+  {
+    "date": "2025-03-03",
+    "portfolio_value": 107624.37,
+    "cash": 15001.2,
+    "invested": 92623.18,
+    "peak": 111274.57,
+    "drawdown": -0.032804
+  },
+  {
+    "date": "2025-03-04",
+    "portfolio_value": 105276.43,
+    "cash": 14945.22,
+    "invested": 90331.21,
+    "peak": 111274.57,
+    "drawdown": -0.053904
+  },
+  {
+    "date": "2025-03-05",
+    "portfolio_value": 105710.94,
+    "cash": 14765.04,
+    "invested": 90945.9,
+    "peak": 111274.57,
+    "drawdown": -0.049999
+  },
+  {
+    "date": "2025-03-06",
+    "portfolio_value": 104798.33,
+    "cash": 15172.18,
+    "invested": 89626.15,
+    "peak": 111274.57,
+    "drawdown": -0.058201
+  },
+  {
+    "date": "2025-03-07",
+    "portfolio_value": 104193.12,
+    "cash": 15908.5,
+    "invested": 88284.62,
+    "peak": 111274.57,
+    "drawdown": -0.063639
+  },
+  {
+    "date": "2025-03-10",
+    "portfolio_value": 101479.24,
+    "cash": 15313.87,
+    "invested": 86165.37,
+    "peak": 111274.57,
+    "drawdown": -0.088028
+  },
+  {
+    "date": "2025-03-11",
+    "portfolio_value": 100166.27,
+    "cash": 14388.71,
+    "invested": 85777.56,
+    "peak": 111274.57,
+    "drawdown": -0.099828
+  },
+  {
+    "date": "2025-03-12",
+    "portfolio_value": 98907.63,
+    "cash": 13819.55,
+    "invested": 85088.09,
+    "peak": 111274.57,
+    "drawdown": -0.111139
+  },
+  {
+    "date": "2025-03-13",
+    "portfolio_value": 97884.83,
+    "cash": 13883.61,
+    "invested": 84001.22,
+    "peak": 111274.57,
+    "drawdown": -0.120331
+  },
+  {
+    "date": "2025-03-14",
+    "portfolio_value": 99343.68,
+    "cash": 14002.96,
+    "invested": 85340.72,
+    "peak": 111274.57,
+    "drawdown": -0.10722
+  },
+  {
+    "date": "2025-03-17",
+    "portfolio_value": 100104.2,
+    "cash": 14334.03,
+    "invested": 85770.17,
+    "peak": 111274.57,
+    "drawdown": -0.100386
+  },
+  {
+    "date": "2025-03-18",
+    "portfolio_value": 99688.22,
+    "cash": 14280.03,
+    "invested": 85408.19,
+    "peak": 111274.57,
+    "drawdown": -0.104124
+  },
+  {
+    "date": "2025-03-19",
+    "portfolio_value": 100607.1,
+    "cash": 14230.33,
+    "invested": 86376.77,
+    "peak": 111274.57,
+    "drawdown": -0.095866
+  },
+  {
+    "date": "2025-03-20",
+    "portfolio_value": 100414.59,
+    "cash": 14321.81,
+    "invested": 86092.78,
+    "peak": 111274.57,
+    "drawdown": -0.097596
+  },
+  {
+    "date": "2025-03-21",
+    "portfolio_value": 100950.81,
+    "cash": 14092.69,
+    "invested": 86858.12,
+    "peak": 111274.57,
+    "drawdown": -0.092777
+  },
+  {
+    "date": "2025-03-24",
+    "portfolio_value": 102141.44,
+    "cash": 13878.72,
+    "invested": 88262.73,
+    "peak": 111274.57,
+    "drawdown": -0.082077
+  },
+  {
+    "date": "2025-03-25",
+    "portfolio_value": 102030.24,
+    "cash": 13804.16,
+    "invested": 88226.08,
+    "peak": 111274.57,
+    "drawdown": -0.083077
+  },
+  {
+    "date": "2025-03-26",
+    "portfolio_value": 102400.73,
+    "cash": 13407.87,
+    "invested": 88992.86,
+    "peak": 111274.57,
+    "drawdown": -0.079747
+  },
+  {
+    "date": "2025-03-27",
+    "portfolio_value": 102444.95,
+    "cash": 13334.28,
+    "invested": 89110.67,
+    "peak": 111274.57,
+    "drawdown": -0.07935
+  },
+  {
+    "date": "2025-03-28",
+    "portfolio_value": 101271.15,
+    "cash": 12920.01,
+    "invested": 88351.14,
+    "peak": 111274.57,
+    "drawdown": -0.089899
+  },
+  {
+    "date": "2025-03-31",
+    "portfolio_value": 102650.66,
+    "cash": 12827.93,
+    "invested": 89822.73,
+    "peak": 111274.57,
+    "drawdown": -0.077501
+  },
+  {
+    "date": "2025-04-01",
+    "portfolio_value": 102182.8,
+    "cash": 12258.96,
+    "invested": 89923.84,
+    "peak": 111274.57,
+    "drawdown": -0.081706
+  },
+  {
+    "date": "2025-04-02",
+    "portfolio_value": 102582.8,
+    "cash": 11701.61,
+    "invested": 90881.19,
+    "peak": 111274.57,
+    "drawdown": -0.078111
+  },
+  {
+    "date": "2025-04-03",
+    "portfolio_value": 99332.32,
+    "cash": 11567.05,
+    "invested": 87765.27,
+    "peak": 111274.57,
+    "drawdown": -0.107322
+  },
+  {
+    "date": "2025-04-04",
+    "portfolio_value": 93927.35,
+    "cash": 12381.1,
+    "invested": 81546.25,
+    "peak": 111274.57,
+    "drawdown": -0.155896
+  },
+  {
+    "date": "2025-04-07",
+    "portfolio_value": 93626.8,
+    "cash": 11839.45,
+    "invested": 81787.35,
+    "peak": 111274.57,
+    "drawdown": -0.158597
+  },
+  {
+    "date": "2025-04-08",
+    "portfolio_value": 93123.13,
+    "cash": 11224.66,
+    "invested": 81898.47,
+    "peak": 111274.57,
+    "drawdown": -0.163123
+  },
+  {
+    "date": "2025-04-09",
+    "portfolio_value": 98965.59,
+    "cash": 11445.14,
+    "invested": 87520.45,
+    "peak": 111274.57,
+    "drawdown": -0.110618
+  },
+  {
+    "date": "2025-04-10",
+    "portfolio_value": 97670.75,
+    "cash": 13151.37,
+    "invested": 84519.38,
+    "peak": 111274.57,
+    "drawdown": -0.122255
+  },
+  {
+    "date": "2025-04-11",
+    "portfolio_value": 100042.08,
+    "cash": 14831.96,
+    "invested": 85210.12,
+    "peak": 111274.57,
+    "drawdown": -0.100944
+  },
+  {
+    "date": "2025-04-14",
+    "portfolio_value": 100662.99,
+    "cash": 16780.83,
+    "invested": 83882.16,
+    "peak": 111274.57,
+    "drawdown": -0.095364
+  },
+  {
+    "date": "2025-04-15",
+    "portfolio_value": 100191.31,
+    "cash": 16617.17,
+    "invested": 83574.14,
+    "peak": 111274.57,
+    "drawdown": -0.099603
+  },
+  {
+    "date": "2025-04-16",
+    "portfolio_value": 98826.43,
+    "cash": 16792.41,
+    "invested": 82034.02,
+    "peak": 111274.57,
+    "drawdown": -0.111869
+  },
+  {
+    "date": "2025-04-17",
+    "portfolio_value": 98925.99,
+    "cash": 17250.81,
+    "invested": 81675.18,
+    "peak": 111274.57,
+    "drawdown": -0.110974
+  },
+  {
+    "date": "2025-04-21",
+    "portfolio_value": 97551.67,
+    "cash": 17801.65,
+    "invested": 79750.02,
+    "peak": 111274.57,
+    "drawdown": -0.123325
+  },
+  {
+    "date": "2025-04-22",
+    "portfolio_value": 99395.67,
+    "cash": 18134.24,
+    "invested": 81261.43,
+    "peak": 111274.57,
+    "drawdown": -0.106753
+  },
+  {
+    "date": "2025-04-23",
+    "portfolio_value": 99996.76,
+    "cash": 18484.33,
+    "invested": 81512.43,
+    "peak": 111274.57,
+    "drawdown": -0.101351
+  },
+  {
+    "date": "2025-04-24",
+    "portfolio_value": 100233.09,
+    "cash": 19680.11,
+    "invested": 80552.99,
+    "peak": 111274.57,
+    "drawdown": -0.099227
+  },
+  {
+    "date": "2025-04-25",
+    "portfolio_value": 100027.57,
+    "cash": 19998.94,
+    "invested": 80028.63,
+    "peak": 111274.57,
+    "drawdown": -0.101074
+  },
+  {
+    "date": "2025-04-28",
+    "portfolio_value": 100128.88,
+    "cash": 20805.56,
+    "invested": 79323.32,
+    "peak": 111274.57,
+    "drawdown": -0.100164
+  },
+  {
+    "date": "2025-04-29",
+    "portfolio_value": 100475.85,
+    "cash": 21610.83,
+    "invested": 78865.02,
+    "peak": 111274.57,
+    "drawdown": -0.097046
+  },
+  {
+    "date": "2025-04-30",
+    "portfolio_value": 100709.11,
+    "cash": 21923.44,
+    "invested": 78785.67,
+    "peak": 111274.57,
+    "drawdown": -0.094949
+  },
+  {
+    "date": "2025-05-01",
+    "portfolio_value": 100777.44,
+    "cash": 22189.12,
+    "invested": 78588.32,
+    "peak": 111274.57,
+    "drawdown": -0.094335
+  },
+  {
+    "date": "2025-05-02",
+    "portfolio_value": 101447.55,
+    "cash": 23297.02,
+    "invested": 78150.53,
+    "peak": 111274.57,
+    "drawdown": -0.088313
+  },
+  {
+    "date": "2025-05-05",
+    "portfolio_value": 101097.62,
+    "cash": 24399.53,
+    "invested": 76698.09,
+    "peak": 111274.57,
+    "drawdown": -0.091458
+  },
+  {
+    "date": "2025-05-06",
+    "portfolio_value": 100590.2,
+    "cash": 25494.88,
+    "invested": 75095.32,
+    "peak": 111274.57,
+    "drawdown": -0.096018
+  },
+  {
+    "date": "2025-05-07",
+    "portfolio_value": 100677.28,
+    "cash": 25720.45,
+    "invested": 74956.83,
+    "peak": 111274.57,
+    "drawdown": -0.095236
+  },
+  {
+    "date": "2025-05-08",
+    "portfolio_value": 100866.47,
+    "cash": 25934.53,
+    "invested": 74931.94,
+    "peak": 111274.57,
+    "drawdown": -0.093535
+  },
+  {
+    "date": "2025-05-09",
+    "portfolio_value": 100639.65,
+    "cash": 25546.27,
+    "invested": 75093.38,
+    "peak": 111274.57,
+    "drawdown": -0.095574
+  },
+  {
+    "date": "2025-05-12",
+    "portfolio_value": 102113.98,
+    "cash": 25369.69,
+    "invested": 76744.3,
+    "peak": 111274.57,
+    "drawdown": -0.082324
+  },
+  {
+    "date": "2025-05-13",
+    "portfolio_value": 102177.3,
+    "cash": 24774.51,
+    "invested": 77402.79,
+    "peak": 111274.57,
+    "drawdown": -0.081755
+  },
+  {
+    "date": "2025-05-14",
+    "portfolio_value": 102593.59,
+    "cash": 23949.92,
+    "invested": 78643.67,
+    "peak": 111274.57,
+    "drawdown": -0.078014
+  },
+  {
+    "date": "2025-05-15",
+    "portfolio_value": 103215.98,
+    "cash": 23041.71,
+    "invested": 80174.27,
+    "peak": 111274.57,
+    "drawdown": -0.072421
+  },
+  {
+    "date": "2025-05-16",
+    "portfolio_value": 103643.44,
+    "cash": 21832.73,
+    "invested": 81810.71,
+    "peak": 111274.57,
+    "drawdown": -0.068579
+  },
+  {
+    "date": "2025-05-19",
+    "portfolio_value": 103309.33,
+    "cash": 21541.63,
+    "invested": 81767.7,
+    "peak": 111274.57,
+    "drawdown": -0.071582
+  },
+  {
+    "date": "2025-05-20",
+    "portfolio_value": 103294.53,
+    "cash": 20794.82,
+    "invested": 82499.71,
+    "peak": 111274.57,
+    "drawdown": -0.071715
+  },
+  {
+    "date": "2025-05-21",
+    "portfolio_value": 102170.8,
+    "cash": 20131.08,
+    "invested": 82039.72,
+    "peak": 111274.57,
+    "drawdown": -0.081814
+  },
+  {
+    "date": "2025-05-22",
+    "portfolio_value": 101912.37,
+    "cash": 19471.39,
+    "invested": 82440.98,
+    "peak": 111274.57,
+    "drawdown": -0.084136
+  },
+  {
+    "date": "2025-05-23",
+    "portfolio_value": 101788.7,
+    "cash": 18949.17,
+    "invested": 82839.54,
+    "peak": 111274.57,
+    "drawdown": -0.085247
+  },
+  {
+    "date": "2025-05-27",
+    "portfolio_value": 103054.75,
+    "cash": 19331.36,
+    "invested": 83723.39,
+    "peak": 111274.57,
+    "drawdown": -0.07387
+  },
+  {
+    "date": "2025-05-28",
+    "portfolio_value": 102612.24,
+    "cash": 18793.08,
+    "invested": 83819.17,
+    "peak": 111274.57,
+    "drawdown": -0.077846
+  },
+  {
+    "date": "2025-05-29",
+    "portfolio_value": 102826.74,
+    "cash": 17958.94,
+    "invested": 84867.8,
+    "peak": 111274.57,
+    "drawdown": -0.075919
+  },
+  {
+    "date": "2025-05-30",
+    "portfolio_value": 103255.95,
+    "cash": 17583.05,
+    "invested": 85672.9,
+    "peak": 111274.57,
+    "drawdown": -0.072062
+  },
+  {
+    "date": "2025-06-02",
+    "portfolio_value": 103460.02,
+    "cash": 16911.76,
+    "invested": 86548.26,
+    "peak": 111274.57,
+    "drawdown": -0.070228
+  },
+  {
+    "date": "2025-06-03",
+    "portfolio_value": 103658.09,
+    "cash": 15927.65,
+    "invested": 87730.44,
+    "peak": 111274.57,
+    "drawdown": -0.068448
+  },
+  {
+    "date": "2025-06-04",
+    "portfolio_value": 103215.23,
+    "cash": 15393.12,
+    "invested": 87822.11,
+    "peak": 111274.57,
+    "drawdown": -0.072428
+  },
+  {
+    "date": "2025-06-05",
+    "portfolio_value": 102448.23,
+    "cash": 14717.17,
+    "invested": 87731.06,
+    "peak": 111274.57,
+    "drawdown": -0.07932
+  },
+  {
+    "date": "2025-06-06",
+    "portfolio_value": 103181.62,
+    "cash": 14506.89,
+    "invested": 88674.73,
+    "peak": 111274.57,
+    "drawdown": -0.07273
+  },
+  {
+    "date": "2025-06-09",
+    "portfolio_value": 103250.95,
+    "cash": 13581.39,
+    "invested": 89669.57,
+    "peak": 111274.57,
+    "drawdown": -0.072107
+  },
+  {
+    "date": "2025-06-10",
+    "portfolio_value": 103577.36,
+    "cash": 13859.15,
+    "invested": 89718.21,
+    "peak": 111274.57,
+    "drawdown": -0.069173
+  },
+  {
+    "date": "2025-06-11",
+    "portfolio_value": 103110.11,
+    "cash": 12677.45,
+    "invested": 90432.66,
+    "peak": 111274.57,
+    "drawdown": -0.073372
+  },
+  {
+    "date": "2025-06-12",
+    "portfolio_value": 103210.16,
+    "cash": 12102.3,
+    "invested": 91107.87,
+    "peak": 111274.57,
+    "drawdown": -0.072473
+  },
+  {
+    "date": "2025-06-13",
+    "portfolio_value": 102246.18,
+    "cash": 12356.76,
+    "invested": 89889.42,
+    "peak": 111274.57,
+    "drawdown": -0.081136
+  },
+  {
+    "date": "2025-06-16",
+    "portfolio_value": 103113.83,
+    "cash": 12018.88,
+    "invested": 91094.96,
+    "peak": 111274.57,
+    "drawdown": -0.073339
+  },
+  {
+    "date": "2025-06-17",
+    "portfolio_value": 102624.38,
+    "cash": 11682.55,
+    "invested": 90941.83,
+    "peak": 111274.57,
+    "drawdown": -0.077737
+  },
+  {
+    "date": "2025-06-18",
+    "portfolio_value": 103423.15,
+    "cash": 11648.82,
+    "invested": 91774.34,
+    "peak": 111274.57,
+    "drawdown": -0.070559
+  },
+  {
+    "date": "2025-06-20",
+    "portfolio_value": 103794.56,
+    "cash": 11928.7,
+    "invested": 91865.86,
+    "peak": 111274.57,
+    "drawdown": -0.067221
+  },
+  {
+    "date": "2025-06-23",
+    "portfolio_value": 104997.89,
+    "cash": 11524.16,
+    "invested": 93473.73,
+    "peak": 111274.57,
+    "drawdown": -0.056407
+  },
+  {
+    "date": "2025-06-24",
+    "portfolio_value": 105568.64,
+    "cash": 11217.45,
+    "invested": 94351.19,
+    "peak": 111274.57,
+    "drawdown": -0.051278
+  },
+  {
+    "date": "2025-06-25",
+    "portfolio_value": 105796.93,
+    "cash": 12296.51,
+    "invested": 93500.42,
+    "peak": 111274.57,
+    "drawdown": -0.049226
+  },
+  {
+    "date": "2025-06-26",
+    "portfolio_value": 106391.28,
+    "cash": 12395.37,
+    "invested": 93995.91,
+    "peak": 111274.57,
+    "drawdown": -0.043885
+  },
+  {
+    "date": "2025-06-27",
+    "portfolio_value": 106456.23,
+    "cash": 12680.67,
+    "invested": 93775.57,
+    "peak": 111274.57,
+    "drawdown": -0.043301
+  },
+  {
+    "date": "2025-06-30",
+    "portfolio_value": 107040.36,
+    "cash": 12203.09,
+    "invested": 94837.27,
+    "peak": 111274.57,
+    "drawdown": -0.038052
+  },
+  {
+    "date": "2025-07-01",
+    "portfolio_value": 107340.64,
+    "cash": 11456.77,
+    "invested": 95883.87,
+    "peak": 111274.57,
+    "drawdown": -0.035353
+  },
+  {
+    "date": "2025-07-02",
+    "portfolio_value": 107471.94,
+    "cash": 11098.34,
+    "invested": 96373.6,
+    "peak": 111274.57,
+    "drawdown": -0.034173
+  },
+  {
+    "date": "2025-07-03",
+    "portfolio_value": 108522.65,
+    "cash": 9996.79,
+    "invested": 98525.86,
+    "peak": 111274.57,
+    "drawdown": -0.024731
+  },
+  {
+    "date": "2025-07-07",
+    "portfolio_value": 107958.16,
+    "cash": 9066.87,
+    "invested": 98891.29,
+    "peak": 111274.57,
+    "drawdown": -0.029804
+  },
+  {
+    "date": "2025-07-08",
+    "portfolio_value": 105944.47,
+    "cash": 7863.41,
+    "invested": 98081.06,
+    "peak": 111274.57,
+    "drawdown": -0.0479
+  },
+  {
+    "date": "2025-07-09",
+    "portfolio_value": 106157.81,
+    "cash": 6849.23,
+    "invested": 99308.58,
+    "peak": 111274.57,
+    "drawdown": -0.045983
+  },
+  {
+    "date": "2025-07-10",
+    "portfolio_value": 106651.46,
+    "cash": 5833.27,
+    "invested": 100818.19,
+    "peak": 111274.57,
+    "drawdown": -0.041547
+  },
+  {
+    "date": "2025-07-11",
+    "portfolio_value": 106361.3,
+    "cash": 4815.55,
+    "invested": 101545.75,
+    "peak": 111274.57,
+    "drawdown": -0.044154
+  },
+  {
+    "date": "2025-07-14",
+    "portfolio_value": 106651.23,
+    "cash": 3790.42,
+    "invested": 102860.81,
+    "peak": 111274.57,
+    "drawdown": -0.041549
+  },
+  {
+    "date": "2025-07-15",
+    "portfolio_value": 106274.83,
+    "cash": 2456.37,
+    "invested": 103818.47,
+    "peak": 111274.57,
+    "drawdown": -0.044932
+  },
+  {
+    "date": "2025-07-16",
+    "portfolio_value": 106260.23,
+    "cash": 1116.28,
+    "invested": 105143.95,
+    "peak": 111274.57,
+    "drawdown": -0.045063
+  },
+  {
+    "date": "2025-07-17",
+    "portfolio_value": 107304.49,
+    "cash": 412.7,
+    "invested": 106891.79,
+    "peak": 111274.57,
+    "drawdown": -0.035678
+  },
+  {
+    "date": "2025-07-18",
+    "portfolio_value": 107354.83,
+    "cash": 720.93,
+    "invested": 106633.91,
+    "peak": 111274.57,
+    "drawdown": -0.035226
+  },
+  {
+    "date": "2025-07-21",
+    "portfolio_value": 107488.17,
+    "cash": 353.9,
+    "invested": 107134.27,
+    "peak": 111274.57,
+    "drawdown": -0.034028
+  },
+  {
+    "date": "2025-07-22",
+    "portfolio_value": 107626.07,
+    "cash": 327.6,
+    "invested": 107298.47,
+    "peak": 111274.57,
+    "drawdown": -0.032788
+  },
+  {
+    "date": "2025-07-23",
+    "portfolio_value": 108265.29,
+    "cash": 320.08,
+    "invested": 107945.21,
+    "peak": 111274.57,
+    "drawdown": -0.027044
+  },
+  {
+    "date": "2025-07-24",
+    "portfolio_value": 108586.68,
+    "cash": 714.21,
+    "invested": 107872.48,
+    "peak": 111274.57,
+    "drawdown": -0.024155
+  },
+  {
+    "date": "2025-07-25",
+    "portfolio_value": 109144.76,
+    "cash": 293.81,
+    "invested": 108850.95,
+    "peak": 111274.57,
+    "drawdown": -0.01914
+  },
+  {
+    "date": "2025-07-28",
+    "portfolio_value": 108930.88,
+    "cash": 280.77,
+    "invested": 108650.11,
+    "peak": 111274.57,
+    "drawdown": -0.021062
+  },
+  {
+    "date": "2025-07-29",
+    "portfolio_value": 108908.71,
+    "cash": 267.44,
+    "invested": 108641.27,
+    "peak": 111274.57,
+    "drawdown": -0.021261
+  },
+  {
+    "date": "2025-07-30",
+    "portfolio_value": 108919.45,
+    "cash": 268.91,
+    "invested": 108650.54,
+    "peak": 111274.57,
+    "drawdown": -0.021165
+  },
+  {
+    "date": "2025-07-31",
+    "portfolio_value": 109089.52,
+    "cash": 253.34,
+    "invested": 108836.18,
+    "peak": 111274.57,
+    "drawdown": -0.019637
+  },
+  {
+    "date": "2025-08-01",
+    "portfolio_value": 107545.85,
+    "cash": 236.28,
+    "invested": 107309.58,
+    "peak": 111274.57,
+    "drawdown": -0.033509
+  },
+  {
+    "date": "2025-08-04",
+    "portfolio_value": 109034.22,
+    "cash": 232.58,
+    "invested": 108801.64,
+    "peak": 111274.57,
+    "drawdown": -0.020134
+  },
+  {
+    "date": "2025-08-05",
+    "portfolio_value": 108210.11,
+    "cash": 564.79,
+    "invested": 107645.32,
+    "peak": 111274.57,
+    "drawdown": -0.02754
+  },
+  {
+    "date": "2025-08-06",
+    "portfolio_value": 109209.15,
+    "cash": 620.52,
+    "invested": 108588.63,
+    "peak": 111274.57,
+    "drawdown": -0.018561
+  },
+  {
+    "date": "2025-08-07",
+    "portfolio_value": 108648.43,
+    "cash": 302.46,
+    "invested": 108345.97,
+    "peak": 111274.57,
+    "drawdown": -0.023601
+  },
+  {
+    "date": "2025-08-08",
+    "portfolio_value": 109448.88,
+    "cash": 130.23,
+    "invested": 109318.65,
+    "peak": 111274.57,
+    "drawdown": -0.016407
+  },
+  {
+    "date": "2025-08-11",
+    "portfolio_value": 109584.33,
+    "cash": 262.4,
+    "invested": 109321.93,
+    "peak": 111274.57,
+    "drawdown": -0.01519
+  },
+  {
+    "date": "2025-08-12",
+    "portfolio_value": 110434.18,
+    "cash": 133.12,
+    "invested": 110301.06,
+    "peak": 111274.57,
+    "drawdown": -0.007552
+  },
+  {
+    "date": "2025-08-13",
+    "portfolio_value": 109394.97,
+    "cash": 159.66,
+    "invested": 109235.31,
+    "peak": 111274.57,
+    "drawdown": -0.016892
+  },
+  {
+    "date": "2025-08-14",
+    "portfolio_value": 109928.01,
+    "cash": 91.22,
+    "invested": 109836.79,
+    "peak": 111274.57,
+    "drawdown": -0.012101
+  },
+  {
+    "date": "2025-08-15",
+    "portfolio_value": 109180.17,
+    "cash": 217.66,
+    "invested": 108962.52,
+    "peak": 111274.57,
+    "drawdown": -0.018822
+  },
+  {
+    "date": "2025-08-18",
+    "portfolio_value": 109297.86,
+    "cash": 195.55,
+    "invested": 109102.32,
+    "peak": 111274.57,
+    "drawdown": -0.017764
+  },
+  {
+    "date": "2025-08-19",
+    "portfolio_value": 109119.78,
+    "cash": 173.98,
+    "invested": 108945.8,
+    "peak": 111274.57,
+    "drawdown": -0.019365
+  },
+  {
+    "date": "2025-08-20",
+    "portfolio_value": 109379.75,
+    "cash": 109.34,
+    "invested": 109270.42,
+    "peak": 111274.57,
+    "drawdown": -0.017028
+  },
+  {
+    "date": "2025-08-21",
+    "portfolio_value": 108323.47,
+    "cash": 0.92,
+    "invested": 108322.55,
+    "peak": 111274.57,
+    "drawdown": -0.026521
+  },
+  {
+    "date": "2025-08-22",
+    "portfolio_value": 109113.01,
+    "cash": 70.57,
+    "invested": 109042.44,
+    "peak": 111274.57,
+    "drawdown": -0.019425
+  },
+  {
+    "date": "2025-08-25",
+    "portfolio_value": 108437.9,
+    "cash": 21.65,
+    "invested": 108416.25,
+    "peak": 111274.57,
+    "drawdown": -0.025493
+  },
+  {
+    "date": "2025-08-26",
+    "portfolio_value": 108952.45,
+    "cash": 366.28,
+    "invested": 108586.17,
+    "peak": 111274.57,
+    "drawdown": -0.020868
+  },
+  {
+    "date": "2025-08-27",
+    "portfolio_value": 109315.34,
+    "cash": 299.99,
+    "invested": 109015.35,
+    "peak": 111274.57,
+    "drawdown": -0.017607
+  },
+  {
+    "date": "2025-08-28",
+    "portfolio_value": 109667.47,
+    "cash": 97.99,
+    "invested": 109569.48,
+    "peak": 111274.57,
+    "drawdown": -0.014443
+  },
+  {
+    "date": "2025-08-29",
+    "portfolio_value": 109867.6,
+    "cash": 429.0,
+    "invested": 109438.6,
+    "peak": 111274.57,
+    "drawdown": -0.012644
+  },
+  {
+    "date": "2025-09-02",
+    "portfolio_value": 109645.56,
+    "cash": 266.82,
+    "invested": 109378.74,
+    "peak": 111274.57,
+    "drawdown": -0.01464
+  },
+  {
+    "date": "2025-09-03",
+    "portfolio_value": 110130.19,
+    "cash": 357.49,
+    "invested": 109772.7,
+    "peak": 111274.57,
+    "drawdown": -0.010284
+  },
+  {
+    "date": "2025-09-04",
+    "portfolio_value": 111239.89,
+    "cash": 74.48,
+    "invested": 111165.41,
+    "peak": 111274.57,
+    "drawdown": -0.000312
+  },
+  {
+    "date": "2025-09-05",
+    "portfolio_value": 109048.6,
+    "cash": 109.93,
+    "invested": 108938.67,
+    "peak": 111274.57,
+    "drawdown": -0.020004
+  },
+  {
+    "date": "2025-09-08",
+    "portfolio_value": 109070.47,
+    "cash": 144.19,
+    "invested": 108926.28,
+    "peak": 111274.57,
+    "drawdown": -0.019808
+  },
+  {
+    "date": "2025-09-09",
+    "portfolio_value": 109907.1,
+    "cash": 414.58,
+    "invested": 109492.52,
+    "peak": 111274.57,
+    "drawdown": -0.012289
+  },
+  {
+    "date": "2025-09-10",
+    "portfolio_value": 109807.7,
+    "cash": 324.01,
+    "invested": 109483.69,
+    "peak": 111274.57,
+    "drawdown": -0.013182
+  },
+  {
+    "date": "2025-09-11",
+    "portfolio_value": 111318.96,
+    "cash": 693.93,
+    "invested": 110625.03,
+    "peak": 111318.96,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-12",
+    "portfolio_value": 112053.46,
+    "cash": 609.97,
+    "invested": 111443.49,
+    "peak": 112053.46,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-15",
+    "portfolio_value": 112589.5,
+    "cash": 161.38,
+    "invested": 112428.12,
+    "peak": 112589.5,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-16",
+    "portfolio_value": 112471.33,
+    "cash": 239.08,
+    "invested": 112232.25,
+    "peak": 112589.5,
+    "drawdown": -0.00105
+  },
+  {
+    "date": "2025-09-17",
+    "portfolio_value": 113277.79,
+    "cash": 118.77,
+    "invested": 113159.02,
+    "peak": 113277.79,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-18",
+    "portfolio_value": 113118.09,
+    "cash": 163.5,
+    "invested": 112954.59,
+    "peak": 113277.79,
+    "drawdown": -0.00141
+  },
+  {
+    "date": "2025-09-19",
+    "portfolio_value": 113711.67,
+    "cash": 263.14,
+    "invested": 113448.53,
+    "peak": 113711.67,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-22",
+    "portfolio_value": 113553.37,
+    "cash": 206.03,
+    "invested": 113347.34,
+    "peak": 113711.67,
+    "drawdown": -0.001392
+  },
+  {
+    "date": "2025-09-23",
+    "portfolio_value": 113497.33,
+    "cash": 82.41,
+    "invested": 113414.93,
+    "peak": 113711.67,
+    "drawdown": -0.001885
+  },
+  {
+    "date": "2025-09-24",
+    "portfolio_value": 113625.35,
+    "cash": 430.86,
+    "invested": 113194.49,
+    "peak": 113711.67,
+    "drawdown": -0.000759
+  },
+  {
+    "date": "2025-09-25",
+    "portfolio_value": 113825.49,
+    "cash": 122.69,
+    "invested": 113702.8,
+    "peak": 113825.49,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-26",
+    "portfolio_value": 114489.29,
+    "cash": 63.98,
+    "invested": 114425.31,
+    "peak": 114489.29,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-09-29",
+    "portfolio_value": 114484.31,
+    "cash": 385.37,
+    "invested": 114098.94,
+    "peak": 114489.29,
+    "drawdown": -4.3e-05
+  },
+  {
+    "date": "2025-09-30",
+    "portfolio_value": 114633.24,
+    "cash": 210.15,
+    "invested": 114423.1,
+    "peak": 114633.24,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-10-01",
+    "portfolio_value": 113701.77,
+    "cash": 206.13,
+    "invested": 113495.65,
+    "peak": 114633.24,
+    "drawdown": -0.008126
+  },
+  {
+    "date": "2025-10-02",
+    "portfolio_value": 112981.89,
+    "cash": 474.79,
+    "invested": 112507.11,
+    "peak": 114633.24,
+    "drawdown": -0.014406
+  },
+  {
+    "date": "2025-10-03",
+    "portfolio_value": 113785.05,
+    "cash": 333.47,
+    "invested": 113451.58,
+    "peak": 114633.24,
+    "drawdown": -0.007399
+  },
+  {
+    "date": "2025-10-06",
+    "portfolio_value": 113916.54,
+    "cash": 459.74,
+    "invested": 113456.81,
+    "peak": 114633.24,
+    "drawdown": -0.006252
+  },
+  {
+    "date": "2025-10-07",
+    "portfolio_value": 113742.65,
+    "cash": 286.59,
+    "invested": 113456.06,
+    "peak": 114633.24,
+    "drawdown": -0.007769
+  },
+  {
+    "date": "2025-10-08",
+    "portfolio_value": 113075.84,
+    "cash": 586.9,
+    "invested": 112488.94,
+    "peak": 114633.24,
+    "drawdown": -0.013586
+  },
+  {
+    "date": "2025-10-09",
+    "portfolio_value": 112942.41,
+    "cash": 222.4,
+    "invested": 112720.01,
+    "peak": 114633.24,
+    "drawdown": -0.01475
+  },
+  {
+    "date": "2025-10-10",
+    "portfolio_value": 111438.33,
+    "cash": 141.65,
+    "invested": 111296.68,
+    "peak": 114633.24,
+    "drawdown": -0.027871
+  },
+  {
+    "date": "2025-10-13",
+    "portfolio_value": 113005.85,
+    "cash": 561.36,
+    "invested": 112444.49,
+    "peak": 114633.24,
+    "drawdown": -0.014196
+  },
+  {
+    "date": "2025-10-14",
+    "portfolio_value": 112959.1,
+    "cash": 241.69,
+    "invested": 112717.42,
+    "peak": 114633.24,
+    "drawdown": -0.014604
+  },
+  {
+    "date": "2025-10-15",
+    "portfolio_value": 114038.83,
+    "cash": 152.3,
+    "invested": 113886.53,
+    "peak": 114633.24,
+    "drawdown": -0.005185
+  },
+  {
+    "date": "2025-10-16",
+    "portfolio_value": 112112.65,
+    "cash": 278.59,
+    "invested": 111834.06,
+    "peak": 114633.24,
+    "drawdown": -0.021988
+  },
+  {
+    "date": "2025-10-17",
+    "portfolio_value": 112542.98,
+    "cash": 432.85,
+    "invested": 112110.13,
+    "peak": 114633.24,
+    "drawdown": -0.018234
+  },
+  {
+    "date": "2025-10-20",
+    "portfolio_value": 113833.44,
+    "cash": 60.08,
+    "invested": 113773.37,
+    "peak": 114633.24,
+    "drawdown": -0.006977
+  },
+  {
+    "date": "2025-10-21",
+    "portfolio_value": 112770.48,
+    "cash": 55.84,
+    "invested": 112714.64,
+    "peak": 114633.24,
+    "drawdown": -0.01625
+  },
+  {
+    "date": "2025-10-22",
+    "portfolio_value": 112336.15,
+    "cash": 80.2,
+    "invested": 112255.96,
+    "peak": 114633.24,
+    "drawdown": -0.020039
+  },
+  {
+    "date": "2025-10-23",
+    "portfolio_value": 112397.5,
+    "cash": 28.85,
+    "invested": 112368.65,
+    "peak": 114633.24,
+    "drawdown": -0.019503
+  },
+  {
+    "date": "2025-10-24",
+    "portfolio_value": 113431.23,
+    "cash": 39.41,
+    "invested": 113391.82,
+    "peak": 114633.24,
+    "drawdown": -0.010486
+  },
+  {
+    "date": "2025-10-27",
+    "portfolio_value": 114231.45,
+    "cash": 35.88,
+    "invested": 114195.57,
+    "peak": 114633.24,
+    "drawdown": -0.003505
+  },
+  {
+    "date": "2025-10-28",
+    "portfolio_value": 114187.59,
+    "cash": 191.75,
+    "invested": 113995.85,
+    "peak": 114633.24,
+    "drawdown": -0.003888
+  },
+  {
+    "date": "2025-10-29",
+    "portfolio_value": 113987.68,
+    "cash": 61.64,
+    "invested": 113926.04,
+    "peak": 114633.24,
+    "drawdown": -0.005632
+  },
+  {
+    "date": "2025-10-30",
+    "portfolio_value": 114499.1,
+    "cash": 19.63,
+    "invested": 114479.47,
+    "peak": 114633.24,
+    "drawdown": -0.00117
+  },
+  {
+    "date": "2025-10-31",
+    "portfolio_value": 114383.94,
+    "cash": 39.99,
+    "invested": 114343.95,
+    "peak": 114633.24,
+    "drawdown": -0.002175
+  },
+  {
+    "date": "2025-11-03",
+    "portfolio_value": 113892.56,
+    "cash": 329.84,
+    "invested": 113562.72,
+    "peak": 114633.24,
+    "drawdown": -0.006461
+  },
+  {
+    "date": "2025-11-04",
+    "portfolio_value": 114067.97,
+    "cash": 569.63,
+    "invested": 113498.34,
+    "peak": 114633.24,
+    "drawdown": -0.004931
+  },
+  {
+    "date": "2025-11-05",
+    "portfolio_value": 114197.46,
+    "cash": 20.61,
+    "invested": 114176.85,
+    "peak": 114633.24,
+    "drawdown": -0.003802
+  },
+  {
+    "date": "2025-11-06",
+    "portfolio_value": 114486.42,
+    "cash": 52.56,
+    "invested": 114433.86,
+    "peak": 114633.24,
+    "drawdown": -0.001281
+  },
+  {
+    "date": "2025-11-07",
+    "portfolio_value": 114947.76,
+    "cash": 72.78,
+    "invested": 114874.99,
+    "peak": 114947.76,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-11-10",
+    "portfolio_value": 115712.35,
+    "cash": 408.33,
+    "invested": 115304.02,
+    "peak": 115712.35,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-11-11",
+    "portfolio_value": 116356.73,
+    "cash": 35.41,
+    "invested": 116321.32,
+    "peak": 116356.73,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-11-12",
+    "portfolio_value": 117153.85,
+    "cash": 82.76,
+    "invested": 117071.09,
+    "peak": 117153.85,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-11-13",
+    "portfolio_value": 114826.51,
+    "cash": 83.79,
+    "invested": 114742.72,
+    "peak": 117153.85,
+    "drawdown": -0.019866
+  },
+  {
+    "date": "2025-11-14",
+    "portfolio_value": 113796.85,
+    "cash": 101.34,
+    "invested": 113695.52,
+    "peak": 117153.85,
+    "drawdown": -0.028655
+  },
+  {
+    "date": "2025-11-17",
+    "portfolio_value": 113173.19,
+    "cash": 545.55,
+    "invested": 112627.65,
+    "peak": 117153.85,
+    "drawdown": -0.033978
+  },
+  {
+    "date": "2025-11-18",
+    "portfolio_value": 112652.73,
+    "cash": 1098.05,
+    "invested": 111554.68,
+    "peak": 117153.85,
+    "drawdown": -0.038421
+  },
+  {
+    "date": "2025-11-19",
+    "portfolio_value": 113257.65,
+    "cash": 1650.77,
+    "invested": 111606.89,
+    "peak": 117153.85,
+    "drawdown": -0.033257
+  },
+  {
+    "date": "2025-11-20",
+    "portfolio_value": 113447.75,
+    "cash": 2211.21,
+    "invested": 111236.54,
+    "peak": 117153.85,
+    "drawdown": -0.031634
+  },
+  {
+    "date": "2025-11-21",
+    "portfolio_value": 113367.99,
+    "cash": 1183.26,
+    "invested": 112184.74,
+    "peak": 117153.85,
+    "drawdown": -0.032315
+  },
+  {
+    "date": "2025-11-24",
+    "portfolio_value": 113417.05,
+    "cash": 148.62,
+    "invested": 113268.43,
+    "peak": 117153.85,
+    "drawdown": -0.031897
+  },
+  {
+    "date": "2025-11-25",
+    "portfolio_value": 114939.16,
+    "cash": 762.87,
+    "invested": 114176.29,
+    "peak": 117153.85,
+    "drawdown": -0.018904
+  },
+  {
+    "date": "2025-11-26",
+    "portfolio_value": 116355.89,
+    "cash": 1474.01,
+    "invested": 114881.88,
+    "peak": 117153.85,
+    "drawdown": -0.006811
+  },
+  {
+    "date": "2025-11-28",
+    "portfolio_value": 117767.81,
+    "cash": 453.89,
+    "invested": 117313.93,
+    "peak": 117767.81,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-01",
+    "portfolio_value": 117230.33,
+    "cash": 308.25,
+    "invested": 116922.08,
+    "peak": 117767.81,
+    "drawdown": -0.004564
+  },
+  {
+    "date": "2025-12-02",
+    "portfolio_value": 117238.96,
+    "cash": 402.31,
+    "invested": 116836.65,
+    "peak": 117767.81,
+    "drawdown": -0.004491
+  },
+  {
+    "date": "2025-12-03",
+    "portfolio_value": 118416.52,
+    "cash": 634.5,
+    "invested": 117782.02,
+    "peak": 118416.52,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-04",
+    "portfolio_value": 118786.61,
+    "cash": 153.08,
+    "invested": 118633.53,
+    "peak": 118786.61,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-05",
+    "portfolio_value": 118448.95,
+    "cash": 36.33,
+    "invested": 118412.62,
+    "peak": 118786.61,
+    "drawdown": -0.002843
+  },
+  {
+    "date": "2025-12-08",
+    "portfolio_value": 118001.68,
+    "cash": 119.47,
+    "invested": 117882.21,
+    "peak": 118786.61,
+    "drawdown": -0.006608
+  },
+  {
+    "date": "2025-12-09",
+    "portfolio_value": 115516.5,
+    "cash": 83.37,
+    "invested": 115433.13,
+    "peak": 118786.61,
+    "drawdown": -0.027529
+  },
+  {
+    "date": "2025-12-10",
+    "portfolio_value": 117512.61,
+    "cash": 64.55,
+    "invested": 117448.07,
+    "peak": 118786.61,
+    "drawdown": -0.010725
+  },
+  {
+    "date": "2025-12-11",
+    "portfolio_value": 119384.09,
+    "cash": 145.8,
+    "invested": 119238.29,
+    "peak": 119384.09,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-12",
+    "portfolio_value": 119968.01,
+    "cash": 177.31,
+    "invested": 119790.71,
+    "peak": 119968.01,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-15",
+    "portfolio_value": 120158.57,
+    "cash": 140.31,
+    "invested": 120018.27,
+    "peak": 120158.57,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-16",
+    "portfolio_value": 118615.25,
+    "cash": 131.3,
+    "invested": 118483.96,
+    "peak": 120158.57,
+    "drawdown": -0.012844
+  },
+  {
+    "date": "2025-12-17",
+    "portfolio_value": 118608.95,
+    "cash": 118.09,
+    "invested": 118490.86,
+    "peak": 120158.57,
+    "drawdown": -0.012896
+  },
+  {
+    "date": "2025-12-18",
+    "portfolio_value": 117946.26,
+    "cash": 81.5,
+    "invested": 117864.76,
+    "peak": 120158.57,
+    "drawdown": -0.018412
+  },
+  {
+    "date": "2025-12-19",
+    "portfolio_value": 118546.58,
+    "cash": 92.01,
+    "invested": 118454.57,
+    "peak": 120158.57,
+    "drawdown": -0.013416
+  },
+  {
+    "date": "2025-12-22",
+    "portfolio_value": 119318.57,
+    "cash": 126.95,
+    "invested": 119191.62,
+    "peak": 120158.57,
+    "drawdown": -0.006991
+  },
+  {
+    "date": "2025-12-23",
+    "portfolio_value": 119549.46,
+    "cash": 88.51,
+    "invested": 119460.96,
+    "peak": 120158.57,
+    "drawdown": -0.005069
+  },
+  {
+    "date": "2025-12-24",
+    "portfolio_value": 120486.21,
+    "cash": 127.65,
+    "invested": 120358.56,
+    "peak": 120486.21,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2025-12-26",
+    "portfolio_value": 120231.82,
+    "cash": 169.05,
+    "invested": 120062.77,
+    "peak": 120486.21,
+    "drawdown": -0.002111
+  },
+  {
+    "date": "2025-12-29",
+    "portfolio_value": 119734.48,
+    "cash": 87.73,
+    "invested": 119646.75,
+    "peak": 120486.21,
+    "drawdown": -0.006239
+  },
+  {
+    "date": "2025-12-30",
+    "portfolio_value": 119515.99,
+    "cash": 126.04,
+    "invested": 119389.95,
+    "peak": 120486.21,
+    "drawdown": -0.008053
+  },
+  {
+    "date": "2025-12-31",
+    "portfolio_value": 119083.26,
+    "cash": 155.62,
+    "invested": 118927.64,
+    "peak": 120486.21,
+    "drawdown": -0.011644
+  },
+  {
+    "date": "2026-01-02",
+    "portfolio_value": 120050.86,
+    "cash": 144.25,
+    "invested": 119906.61,
+    "peak": 120486.21,
+    "drawdown": -0.003613
+  },
+  {
+    "date": "2026-01-05",
+    "portfolio_value": 121394.82,
+    "cash": 77.65,
+    "invested": 121317.17,
+    "peak": 121394.82,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-01-06",
+    "portfolio_value": 121348.23,
+    "cash": 150.62,
+    "invested": 121197.62,
+    "peak": 121394.82,
+    "drawdown": -0.000384
+  },
+  {
+    "date": "2026-01-07",
+    "portfolio_value": 119437.87,
+    "cash": 111.49,
+    "invested": 119326.39,
+    "peak": 121394.82,
+    "drawdown": -0.016121
+  },
+  {
+    "date": "2026-01-08",
+    "portfolio_value": 120252.6,
+    "cash": 122.4,
+    "invested": 120130.2,
+    "peak": 121394.82,
+    "drawdown": -0.009409
+  },
+  {
+    "date": "2026-01-09",
+    "portfolio_value": 120535.41,
+    "cash": 159.77,
+    "invested": 120375.64,
+    "peak": 121394.82,
+    "drawdown": -0.007079
+  },
+  {
+    "date": "2026-01-12",
+    "portfolio_value": 120675.1,
+    "cash": 106.0,
+    "invested": 120569.11,
+    "peak": 121394.82,
+    "drawdown": -0.005929
+  },
+  {
+    "date": "2026-01-13",
+    "portfolio_value": 119049.97,
+    "cash": 40.42,
+    "invested": 119009.56,
+    "peak": 121394.82,
+    "drawdown": -0.019316
+  },
+  {
+    "date": "2026-01-14",
+    "portfolio_value": 118893.66,
+    "cash": 395.99,
+    "invested": 118497.67,
+    "peak": 121394.82,
+    "drawdown": -0.020604
+  },
+  {
+    "date": "2026-01-15",
+    "portfolio_value": 118855.99,
+    "cash": 497.84,
+    "invested": 118358.15,
+    "peak": 121394.82,
+    "drawdown": -0.020914
+  },
+  {
+    "date": "2026-01-16",
+    "portfolio_value": 119449.86,
+    "cash": 401.33,
+    "invested": 119048.53,
+    "peak": 121394.82,
+    "drawdown": -0.016022
+  },
+  {
+    "date": "2026-01-20",
+    "portfolio_value": 117176.78,
+    "cash": 1035.77,
+    "invested": 116141.01,
+    "peak": 121394.82,
+    "drawdown": -0.034746
+  },
+  {
+    "date": "2026-01-21",
+    "portfolio_value": 117439.29,
+    "cash": 75.95,
+    "invested": 117363.34,
+    "peak": 121394.82,
+    "drawdown": -0.032584
+  },
+  {
+    "date": "2026-01-22",
+    "portfolio_value": 117551.39,
+    "cash": 49.03,
+    "invested": 117502.36,
+    "peak": 121394.82,
+    "drawdown": -0.031661
+  },
+  {
+    "date": "2026-01-23",
+    "portfolio_value": 116697.85,
+    "cash": 85.27,
+    "invested": 116612.58,
+    "peak": 121394.82,
+    "drawdown": -0.038692
+  },
+  {
+    "date": "2026-01-26",
+    "portfolio_value": 117603.55,
+    "cash": 47.99,
+    "invested": 117555.56,
+    "peak": 121394.82,
+    "drawdown": -0.031231
+  },
+  {
+    "date": "2026-01-27",
+    "portfolio_value": 117420.57,
+    "cash": 30.73,
+    "invested": 117389.84,
+    "peak": 121394.82,
+    "drawdown": -0.032738
+  },
+  {
+    "date": "2026-01-28",
+    "portfolio_value": 117640.45,
+    "cash": 258.15,
+    "invested": 117382.31,
+    "peak": 121394.82,
+    "drawdown": -0.030927
+  },
+  {
+    "date": "2026-01-29",
+    "portfolio_value": 119078.4,
+    "cash": 98.01,
+    "invested": 118980.39,
+    "peak": 121394.82,
+    "drawdown": -0.019082
+  },
+  {
+    "date": "2026-01-30",
+    "portfolio_value": 119490.92,
+    "cash": 9.55,
+    "invested": 119481.37,
+    "peak": 121394.82,
+    "drawdown": -0.015684
+  },
+  {
+    "date": "2026-02-02",
+    "portfolio_value": 121254.35,
+    "cash": 56.84,
+    "invested": 121197.51,
+    "peak": 121394.82,
+    "drawdown": -0.001157
+  },
+  {
+    "date": "2026-02-03",
+    "portfolio_value": 123827.71,
+    "cash": 74.44,
+    "invested": 123753.27,
+    "peak": 123827.71,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-02-04",
+    "portfolio_value": 124944.75,
+    "cash": 315.99,
+    "invested": 124628.77,
+    "peak": 124944.75,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-02-05",
+    "portfolio_value": 123629.43,
+    "cash": 682.07,
+    "invested": 122947.36,
+    "peak": 124944.75,
+    "drawdown": -0.010527
+  },
+  {
+    "date": "2026-02-06",
+    "portfolio_value": 127096.09,
+    "cash": 775.13,
+    "invested": 126320.97,
+    "peak": 127096.09,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-02-09",
+    "portfolio_value": 126492.48,
+    "cash": 427.36,
+    "invested": 126065.12,
+    "peak": 127096.09,
+    "drawdown": -0.004749
+  },
+  {
+    "date": "2026-02-10",
+    "portfolio_value": 125317.65,
+    "cash": 1.12,
+    "invested": 125316.53,
+    "peak": 127096.09,
+    "drawdown": -0.013993
+  },
+  {
+    "date": "2026-02-11",
+    "portfolio_value": 125072.43,
+    "cash": 1.12,
+    "invested": 125071.31,
+    "peak": 127096.09,
+    "drawdown": -0.015922
+  },
+  {
+    "date": "2026-02-12",
+    "portfolio_value": 124024.61,
+    "cash": 80.53,
+    "invested": 123944.08,
+    "peak": 127096.09,
+    "drawdown": -0.024167
+  },
+  {
+    "date": "2026-02-13",
+    "portfolio_value": 123684.16,
+    "cash": 5.73,
+    "invested": 123678.44,
+    "peak": 127096.09,
+    "drawdown": -0.026845
+  },
+  {
+    "date": "2026-02-17",
+    "portfolio_value": 123557.39,
+    "cash": 109.17,
+    "invested": 123448.22,
+    "peak": 127096.09,
+    "drawdown": -0.027843
+  },
+  {
+    "date": "2026-02-18",
+    "portfolio_value": 123805.82,
+    "cash": 51.36,
+    "invested": 123754.46,
+    "peak": 127096.09,
+    "drawdown": -0.025888
+  },
+  {
+    "date": "2026-02-19",
+    "portfolio_value": 123367.68,
+    "cash": 67.48,
+    "invested": 123300.21,
+    "peak": 127096.09,
+    "drawdown": -0.029335
+  },
+  {
+    "date": "2026-02-20",
+    "portfolio_value": 123052.15,
+    "cash": 78.76,
+    "invested": 122973.39,
+    "peak": 127096.09,
+    "drawdown": -0.031818
+  },
+  {
+    "date": "2026-02-23",
+    "portfolio_value": 122131.55,
+    "cash": 19.43,
+    "invested": 122112.12,
+    "peak": 127096.09,
+    "drawdown": -0.039061
+  },
+  {
+    "date": "2026-02-24",
+    "portfolio_value": 122379.45,
+    "cash": 39.84,
+    "invested": 122339.62,
+    "peak": 127096.09,
+    "drawdown": -0.037111
+  },
+  {
+    "date": "2026-02-25",
+    "portfolio_value": 123078.71,
+    "cash": 119.73,
+    "invested": 122958.99,
+    "peak": 127096.09,
+    "drawdown": -0.031609
+  },
+  {
+    "date": "2026-02-26",
+    "portfolio_value": 123019.56,
+    "cash": 31.39,
+    "invested": 122988.17,
+    "peak": 127096.09,
+    "drawdown": -0.032074
+  },
+  {
+    "date": "2026-02-27",
+    "portfolio_value": 123385.06,
+    "cash": 6.39,
+    "invested": 123378.68,
+    "peak": 127096.09,
+    "drawdown": -0.029199
+  },
+  {
+    "date": "2026-03-02",
+    "portfolio_value": 122755.76,
+    "cash": 73.82,
+    "invested": 122681.94,
+    "peak": 127096.09,
+    "drawdown": -0.03415
+  },
+  {
+    "date": "2026-03-03",
+    "portfolio_value": 122855.55,
+    "cash": 65.51,
+    "invested": 122790.04,
+    "peak": 127096.09,
+    "drawdown": -0.033365
+  },
+  {
+    "date": "2026-03-04",
+    "portfolio_value": 122279.16,
+    "cash": 94.16,
+    "invested": 122185.0,
+    "peak": 127096.09,
+    "drawdown": -0.0379
+  },
+  {
+    "date": "2026-03-05",
+    "portfolio_value": 119849.5,
+    "cash": 24.68,
+    "invested": 119824.83,
+    "peak": 127096.09,
+    "drawdown": -0.057017
+  },
+  {
+    "date": "2026-03-06",
+    "portfolio_value": 119318.47,
+    "cash": 24.72,
+    "invested": 119293.75,
+    "peak": 127096.09,
+    "drawdown": -0.061195
+  },
+  {
+    "date": "2026-03-09",
+    "portfolio_value": 119747.56,
+    "cash": 19.87,
+    "invested": 119727.69,
+    "peak": 127096.09,
+    "drawdown": -0.057819
+  },
+  {
+    "date": "2026-03-10",
+    "portfolio_value": 119622.55,
+    "cash": 19.77,
+    "invested": 119602.78,
+    "peak": 127096.09,
+    "drawdown": -0.058802
+  },
+  {
+    "date": "2026-03-11",
+    "portfolio_value": 119296.68,
+    "cash": 23.58,
+    "invested": 119273.11,
+    "peak": 127096.09,
+    "drawdown": -0.061366
+  },
+  {
+    "date": "2026-03-12",
+    "portfolio_value": 118892.71,
+    "cash": 19.13,
+    "invested": 118873.58,
+    "peak": 127096.09,
+    "drawdown": -0.064545
+  },
+  {
+    "date": "2026-03-13",
+    "portfolio_value": 119336.21,
+    "cash": 68.82,
+    "invested": 119267.39,
+    "peak": 127096.09,
+    "drawdown": -0.061055
+  },
+  {
+    "date": "2026-03-16",
+    "portfolio_value": 120004.21,
+    "cash": 52.36,
+    "invested": 119951.85,
+    "peak": 127096.09,
+    "drawdown": -0.055799
+  },
+  {
+    "date": "2026-03-17",
+    "portfolio_value": 119654.14,
+    "cash": 363.77,
+    "invested": 119290.37,
+    "peak": 127096.09,
+    "drawdown": -0.058554
+  },
+  {
+    "date": "2026-03-18",
+    "portfolio_value": 118640.37,
+    "cash": 361.34,
+    "invested": 118279.03,
+    "peak": 127096.09,
+    "drawdown": -0.06653
+  },
+  {
+    "date": "2026-03-19",
+    "portfolio_value": 118532.36,
+    "cash": 602.99,
+    "invested": 117929.37,
+    "peak": 127096.09,
+    "drawdown": -0.06738
+  },
+  {
+    "date": "2026-03-20",
+    "portfolio_value": 117696.59,
+    "cash": 991.32,
+    "invested": 116705.28,
+    "peak": 127096.09,
+    "drawdown": -0.073956
+  },
+  {
+    "date": "2026-03-23",
+    "portfolio_value": 118795.62,
+    "cash": 1397.01,
+    "invested": 117398.61,
+    "peak": 127096.09,
+    "drawdown": -0.065309
+  },
+  {
+    "date": "2026-03-24",
+    "portfolio_value": 119847.15,
+    "cash": 1786.21,
+    "invested": 118060.94,
+    "peak": 127096.09,
+    "drawdown": -0.057035
+  },
+  {
+    "date": "2026-03-25",
+    "portfolio_value": 120727.15,
+    "cash": 2606.94,
+    "invested": 118120.21,
+    "peak": 127096.09,
+    "drawdown": -0.050111
+  },
+  {
+    "date": "2026-03-26",
+    "portfolio_value": 120092.99,
+    "cash": 2627.52,
+    "invested": 117465.47,
+    "peak": 127096.09,
+    "drawdown": -0.055101
+  },
+  {
+    "date": "2026-03-27",
+    "portfolio_value": 119639.87,
+    "cash": 2650.24,
+    "invested": 116989.63,
+    "peak": 127096.09,
+    "drawdown": -0.058666
+  },
+  {
+    "date": "2026-03-30",
+    "portfolio_value": 120194.63,
+    "cash": 2741.96,
+    "invested": 117452.67,
+    "peak": 127096.09,
+    "drawdown": -0.054301
+  },
+  {
+    "date": "2026-03-31",
+    "portfolio_value": 121939.62,
+    "cash": 4088.07,
+    "invested": 117851.55,
+    "peak": 127096.09,
+    "drawdown": -0.040571
+  },
+  {
+    "date": "2026-04-01",
+    "portfolio_value": 121292.78,
+    "cash": 4603.2,
+    "invested": 116689.58,
+    "peak": 127096.09,
+    "drawdown": -0.045661
+  },
+  {
+    "date": "2026-04-02",
+    "portfolio_value": 121316.79,
+    "cash": 5109.4,
+    "invested": 116207.39,
+    "peak": 127096.09,
+    "drawdown": -0.045472
+  },
+  {
+    "date": "2026-04-06",
+    "portfolio_value": 121746.56,
+    "cash": 5199.99,
+    "invested": 116546.57,
+    "peak": 127096.09,
+    "drawdown": -0.04209
+  },
+  {
+    "date": "2026-04-07",
+    "portfolio_value": 120919.58,
+    "cash": 5499.4,
+    "invested": 115420.18,
+    "peak": 127096.09,
+    "drawdown": -0.048597
+  },
+  {
+    "date": "2026-04-08",
+    "portfolio_value": 122957.04,
+    "cash": 6397.1,
+    "invested": 116559.94,
+    "peak": 127096.09,
+    "drawdown": -0.032566
+  },
+  {
+    "date": "2026-04-09",
+    "portfolio_value": 123612.17,
+    "cash": 5950.94,
+    "invested": 117661.24,
+    "peak": 127096.09,
+    "drawdown": -0.027412
+  },
+  {
+    "date": "2026-04-10",
+    "portfolio_value": 122464.62,
+    "cash": 5970.72,
+    "invested": 116493.9,
+    "peak": 127096.09,
+    "drawdown": -0.036441
+  },
+  {
+    "date": "2026-04-13",
+    "portfolio_value": 122371.63,
+    "cash": 6369.1,
+    "invested": 116002.53,
+    "peak": 127096.09,
+    "drawdown": -0.037172
+  },
+  {
+    "date": "2026-04-14",
+    "portfolio_value": 121884.31,
+    "cash": 7002.16,
+    "invested": 114882.15,
+    "peak": 127096.09,
+    "drawdown": -0.041007
+  },
+  {
+    "date": "2026-04-15",
+    "portfolio_value": 120928.37,
+    "cash": 6797.65,
+    "invested": 114130.73,
+    "peak": 127096.09,
+    "drawdown": -0.048528
+  },
+  {
+    "date": "2026-04-16",
+    "portfolio_value": 121455.25,
+    "cash": 7150.67,
+    "invested": 114304.58,
+    "peak": 127096.09,
+    "drawdown": -0.044382
+  },
+  {
+    "date": "2026-04-17",
+    "portfolio_value": 121513.39,
+    "cash": 6920.99,
+    "invested": 114592.4,
+    "peak": 127096.09,
+    "drawdown": -0.043925
+  },
+  {
+    "date": "2026-04-20",
+    "portfolio_value": 122340.83,
+    "cash": 6437.84,
+    "invested": 115903.0,
+    "peak": 127096.09,
+    "drawdown": -0.037415
+  },
+  {
+    "date": "2026-04-21",
+    "portfolio_value": 121801.04,
+    "cash": 5576.77,
+    "invested": 116224.27,
+    "peak": 127096.09,
+    "drawdown": -0.041662
+  },
+  {
+    "date": "2026-04-22",
+    "portfolio_value": 122046.58,
+    "cash": 4878.24,
+    "invested": 117168.35,
+    "peak": 127096.09,
+    "drawdown": -0.03973
+  },
+  {
+    "date": "2026-04-23",
+    "portfolio_value": 123074.56,
+    "cash": 3475.17,
+    "invested": 119599.39,
+    "peak": 127096.09,
+    "drawdown": -0.031642
+  },
+  {
+    "date": "2026-04-24",
+    "portfolio_value": 121712.75,
+    "cash": 2607.88,
+    "invested": 119104.87,
+    "peak": 127096.09,
+    "drawdown": -0.042356
+  },
+  {
+    "date": "2026-04-27",
+    "portfolio_value": 121369.81,
+    "cash": 1331.36,
+    "invested": 120038.45,
+    "peak": 127096.09,
+    "drawdown": -0.045055
+  },
+  {
+    "date": "2026-04-28",
+    "portfolio_value": 122159.51,
+    "cash": 195.98,
+    "invested": 121963.53,
+    "peak": 127096.09,
+    "drawdown": -0.038841
+  },
+  {
+    "date": "2026-04-29",
+    "portfolio_value": 122216.33,
+    "cash": 2.47,
+    "invested": 122213.86,
+    "peak": 127096.09,
+    "drawdown": -0.038394
+  },
+  {
+    "date": "2026-04-30",
+    "portfolio_value": 123839.47,
+    "cash": 14.34,
+    "invested": 123825.13,
+    "peak": 127096.09,
+    "drawdown": -0.025623
+  },
+  {
+    "date": "2026-05-01",
+    "portfolio_value": 123318.08,
+    "cash": 32.19,
+    "invested": 123285.89,
+    "peak": 127096.09,
+    "drawdown": -0.029726
+  },
+  {
+    "date": "2026-05-04",
+    "portfolio_value": 122102.55,
+    "cash": 10.86,
+    "invested": 122091.69,
+    "peak": 127096.09,
+    "drawdown": -0.039289
+  },
+  {
+    "date": "2026-05-05",
+    "portfolio_value": 122657.21,
+    "cash": 18.87,
+    "invested": 122638.35,
+    "peak": 127096.09,
+    "drawdown": -0.034925
+  },
+  {
+    "date": "2026-05-06",
+    "portfolio_value": 122760.97,
+    "cash": 6.24,
+    "invested": 122754.73,
+    "peak": 127096.09,
+    "drawdown": -0.034109
+  },
+  {
+    "date": "2026-05-07",
+    "portfolio_value": 121111.38,
+    "cash": 91.76,
+    "invested": 121019.63,
+    "peak": 127096.09,
+    "drawdown": -0.047088
+  },
+  {
+    "date": "2026-05-08",
+    "portfolio_value": 120425.44,
+    "cash": 103.87,
+    "invested": 120321.57,
+    "peak": 127096.09,
+    "drawdown": -0.052485
+  },
+  {
+    "date": "2026-05-11",
+    "portfolio_value": 120120.5,
+    "cash": 2.48,
+    "invested": 120118.03,
+    "peak": 127096.09,
+    "drawdown": -0.054884
+  },
+  {
+    "date": "2026-05-12",
+    "portfolio_value": 121996.08,
+    "cash": 86.82,
+    "invested": 121909.26,
+    "peak": 127096.09,
+    "drawdown": -0.040127
+  },
+  {
+    "date": "2026-05-13",
+    "portfolio_value": 122227.23,
+    "cash": 66.2,
+    "invested": 122161.03,
+    "peak": 127096.09,
+    "drawdown": -0.038308
+  },
+  {
+    "date": "2026-05-14",
+    "portfolio_value": 122543.23,
+    "cash": 66.2,
+    "invested": 122477.03,
+    "peak": 127096.09,
+    "drawdown": -0.035822
+  },
+  {
+    "date": "2026-05-15",
+    "portfolio_value": 122041.82,
+    "cash": 46.92,
+    "invested": 121994.9,
+    "peak": 127096.09,
+    "drawdown": -0.039767
+  },
+  {
+    "date": "2026-05-18",
+    "portfolio_value": 123041.93,
+    "cash": 24.31,
+    "invested": 123017.62,
+    "peak": 127096.09,
+    "drawdown": -0.031898
+  },
+  {
+    "date": "2026-05-19",
+    "portfolio_value": 122758.05,
+    "cash": 127.85,
+    "invested": 122630.2,
+    "peak": 127096.09,
+    "drawdown": -0.034132
+  },
+  {
+    "date": "2026-05-20",
+    "portfolio_value": 122179.89,
+    "cash": 759.12,
+    "invested": 121420.77,
+    "peak": 127096.09,
+    "drawdown": -0.038681
+  },
+  {
+    "date": "2026-05-21",
+    "portfolio_value": 120398.3,
+    "cash": 145.4,
+    "invested": 120252.91,
+    "peak": 127096.09,
+    "drawdown": -0.052699
+  },
+  {
+    "date": "2026-05-22",
+    "portfolio_value": 120934.05,
+    "cash": 280.38,
+    "invested": 120653.67,
+    "peak": 127096.09,
+    "drawdown": -0.048483
+  },
+  {
+    "date": "2026-05-26",
+    "portfolio_value": 119522.22,
+    "cash": 209.17,
+    "invested": 119313.06,
+    "peak": 127096.09,
+    "drawdown": -0.059592
+  },
+  {
+    "date": "2026-05-27",
+    "portfolio_value": 118581.02,
+    "cash": 96.05,
+    "invested": 118484.97,
+    "peak": 127096.09,
+    "drawdown": -0.066997
+  },
+  {
+    "date": "2026-05-28",
+    "portfolio_value": 118160.1,
+    "cash": 128.76,
+    "invested": 118031.34,
+    "peak": 127096.09,
+    "drawdown": -0.070309
+  },
+  {
+    "date": "2026-05-29",
+    "portfolio_value": 117332.81,
+    "cash": 398.37,
+    "invested": 116934.44,
+    "peak": 127096.09,
+    "drawdown": -0.076818
+  },
+  {
+    "date": "2026-06-01",
+    "portfolio_value": 116804.55,
+    "cash": 414.64,
+    "invested": 116389.92,
+    "peak": 127096.09,
+    "drawdown": -0.080974
+  },
+  {
+    "date": "2026-06-02",
+    "portfolio_value": 116981.4,
+    "cash": 935.01,
+    "invested": 116046.4,
+    "peak": 127096.09,
+    "drawdown": -0.079583
+  },
+  {
+    "date": "2026-06-03",
+    "portfolio_value": 117868.65,
+    "cash": 595.83,
+    "invested": 117272.82,
+    "peak": 127096.09,
+    "drawdown": -0.072602
+  },
+  {
+    "date": "2026-06-04",
+    "portfolio_value": 120192.54,
+    "cash": 893.29,
+    "invested": 119299.25,
+    "peak": 127096.09,
+    "drawdown": -0.054318
+  },
+  {
+    "date": "2026-06-05",
+    "portfolio_value": 120916.08,
+    "cash": 415.5,
+    "invested": 120500.58,
+    "peak": 127096.09,
+    "drawdown": -0.048625
+  },
+  {
+    "date": "2026-06-08",
+    "portfolio_value": 121111.44,
+    "cash": 250.69,
+    "invested": 120860.75,
+    "peak": 127096.09,
+    "drawdown": -0.047088
+  },
+  {
+    "date": "2026-06-09",
+    "portfolio_value": 121434.09,
+    "cash": 559.48,
+    "invested": 120874.61,
+    "peak": 127096.09,
+    "drawdown": -0.044549
+  },
+  {
+    "date": "2026-06-10",
+    "portfolio_value": 121484.14,
+    "cash": 239.52,
+    "invested": 121244.62,
+    "peak": 127096.09,
+    "drawdown": -0.044155
+  },
+  {
+    "date": "2026-06-11",
+    "portfolio_value": 121630.39,
+    "cash": 210.69,
+    "invested": 121419.71,
+    "peak": 127096.09,
+    "drawdown": -0.043004
+  },
+  {
+    "date": "2026-06-12",
+    "portfolio_value": 123058.43,
+    "cash": 248.18,
+    "invested": 122810.25,
+    "peak": 127096.09,
+    "drawdown": -0.031769
+  },
+  {
+    "date": "2026-06-15",
+    "portfolio_value": 122067.64,
+    "cash": 278.31,
+    "invested": 121789.33,
+    "peak": 127096.09,
+    "drawdown": -0.039564
+  },
+  {
+    "date": "2026-06-16",
+    "portfolio_value": 123698.82,
+    "cash": 228.35,
+    "invested": 123470.47,
+    "peak": 127096.09,
+    "drawdown": -0.02673
+  },
+  {
+    "date": "2026-06-17",
+    "portfolio_value": 122936.58,
+    "cash": 422.36,
+    "invested": 122514.23,
+    "peak": 127096.09,
+    "drawdown": -0.032727
+  },
+  {
+    "date": "2026-06-18",
+    "portfolio_value": 120991.62,
+    "cash": 475.76,
+    "invested": 120515.86,
+    "peak": 127096.09,
+    "drawdown": -0.04803
+  },
+  {
+    "date": "2026-06-22",
+    "portfolio_value": 122274.94,
+    "cash": 289.39,
+    "invested": 121985.55,
+    "peak": 127096.09,
+    "drawdown": -0.037933
+  },
+  {
+    "date": "2026-06-23",
+    "portfolio_value": 123898.39,
+    "cash": 229.69,
+    "invested": 123668.7,
+    "peak": 127096.09,
+    "drawdown": -0.02516
+  },
+  {
+    "date": "2026-06-24",
+    "portfolio_value": 123597.12,
+    "cash": 252.33,
+    "invested": 123344.79,
+    "peak": 127096.09,
+    "drawdown": -0.02753
+  },
+  {
+    "date": "2026-06-25",
+    "portfolio_value": 123591.23,
+    "cash": 271.33,
+    "invested": 123319.9,
+    "peak": 127096.09,
+    "drawdown": -0.027576
+  },
+  {
+    "date": "2026-06-26",
+    "portfolio_value": 124048.17,
+    "cash": 214.91,
+    "invested": 123833.26,
+    "peak": 127096.09,
+    "drawdown": -0.023981
+  },
+  {
+    "date": "2026-06-29",
+    "portfolio_value": 123852.88,
+    "cash": 259.24,
+    "invested": 123593.64,
+    "peak": 127096.09,
+    "drawdown": -0.025518
+  },
+  {
+    "date": "2026-06-30",
+    "portfolio_value": 122785.9,
+    "cash": 239.0,
+    "invested": 122546.91,
+    "peak": 127096.09,
+    "drawdown": -0.033913
+  },
+  {
+    "date": "2026-07-01",
+    "portfolio_value": 123286.72,
+    "cash": 203.83,
+    "invested": 123082.89,
+    "peak": 127096.09,
+    "drawdown": -0.029972
+  },
+  {
+    "date": "2026-07-02",
+    "portfolio_value": 125028.58,
+    "cash": 90.26,
+    "invested": 124938.32,
+    "peak": 127096.09,
+    "drawdown": -0.016267
+  },
+  {
+    "date": "2026-07-06",
+    "portfolio_value": 124604.41,
+    "cash": 263.13,
+    "invested": 124341.28,
+    "peak": 127096.09,
+    "drawdown": -0.019605
+  },
+  {
+    "date": "2026-07-07",
+    "portfolio_value": 126369.73,
+    "cash": 253.28,
+    "invested": 126116.45,
+    "peak": 127096.09,
+    "drawdown": -0.005715
+  },
+  {
+    "date": "2026-07-08",
+    "portfolio_value": 124910.18,
+    "cash": 344.61,
+    "invested": 124565.57,
+    "peak": 127096.09,
+    "drawdown": -0.017199
+  },
+  {
+    "date": "2026-07-09",
+    "portfolio_value": 125071.99,
+    "cash": 437.95,
+    "invested": 124634.04,
+    "peak": 127096.09,
+    "drawdown": -0.015926
+  },
+  {
+    "date": "2026-07-10",
+    "portfolio_value": 125282.68,
+    "cash": 200.02,
+    "invested": 125082.66,
+    "peak": 127096.09,
+    "drawdown": -0.014268
+  },
+  {
+    "date": "2026-07-13",
+    "portfolio_value": 125799.03,
+    "cash": 285.47,
+    "invested": 125513.57,
+    "peak": 127096.09,
+    "drawdown": -0.010205
+  },
+  {
+    "date": "2026-07-14",
+    "portfolio_value": 126271.19,
+    "cash": 231.4,
+    "invested": 126039.79,
+    "peak": 127096.09,
+    "drawdown": -0.00649
+  },
+  {
+    "date": "2026-07-15",
+    "portfolio_value": 125940.41,
+    "cash": 212.12,
+    "invested": 125728.29,
+    "peak": 127096.09,
+    "drawdown": -0.009093
+  },
+  {
+    "date": "2026-07-16",
+    "portfolio_value": 126625.81,
+    "cash": 49.56,
+    "invested": 126576.26,
+    "peak": 127096.09,
+    "drawdown": -0.0037
+  },
+  {
+    "date": "2026-07-17",
+    "portfolio_value": 126307.83,
+    "cash": 72.46,
+    "invested": 126235.37,
+    "peak": 127096.09,
+    "drawdown": -0.006202
+  },
+  {
+    "date": "2026-07-20",
+    "portfolio_value": 125124.91,
+    "cash": 178.99,
+    "invested": 124945.92,
+    "peak": 127096.09,
+    "drawdown": -0.015509
+  },
+  {
+    "date": "2026-07-21",
+    "portfolio_value": 126544.45,
+    "cash": 229.17,
+    "invested": 126315.28,
+    "peak": 127096.09,
+    "drawdown": -0.00434
+  },
+  {
+    "date": "2026-07-22",
+    "portfolio_value": 127178.84,
+    "cash": 245.54,
+    "invested": 126933.3,
+    "peak": 127178.84,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-07-23",
+    "portfolio_value": 127254.49,
+    "cash": 19.46,
+    "invested": 127235.04,
+    "peak": 127254.49,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-07-24",
+    "portfolio_value": 128376.98,
+    "cash": 128.78,
+    "invested": 128248.21,
+    "peak": 128376.98,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-07-27",
+    "portfolio_value": 129407.46,
+    "cash": 65.96,
+    "invested": 129341.5,
+    "peak": 129407.46,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-07-28",
+    "portfolio_value": 130568.24,
+    "cash": 53.86,
+    "invested": 130514.38,
+    "peak": 130568.24,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-07-29",
+    "portfolio_value": 128737.69,
+    "cash": 77.07,
+    "invested": 128660.62,
+    "peak": 130568.24,
+    "drawdown": -0.01402
+  },
+  {
+    "date": "2026-07-30",
+    "portfolio_value": 128195.21,
+    "cash": 331.17,
+    "invested": 127864.04,
+    "peak": 130568.24,
+    "drawdown": -0.018175
+  },
+  {
+    "date": "2026-07-31",
+    "portfolio_value": 127743.55,
+    "cash": 711.88,
+    "invested": 127031.67,
+    "peak": 130568.24,
+    "drawdown": -0.021634
+  },
+  {
+    "date": "2026-08-03",
+    "portfolio_value": 127529.8,
+    "cash": 516.5,
+    "invested": 127013.3,
+    "peak": 130568.24,
+    "drawdown": -0.023271
+  },
+  {
+    "date": "2026-08-04",
+    "portfolio_value": 128172.15,
+    "cash": 311.59,
+    "invested": 127860.57,
+    "peak": 130568.24,
+    "drawdown": -0.018351
+  },
+  {
+    "date": "2026-08-05",
+    "portfolio_value": 128833.1,
+    "cash": 474.58,
+    "invested": 128358.53,
+    "peak": 130568.24,
+    "drawdown": -0.013289
+  },
+  {
+    "date": "2026-08-06",
+    "portfolio_value": 128182.68,
+    "cash": 266.76,
+    "invested": 127915.92,
+    "peak": 130568.24,
+    "drawdown": -0.018271
+  },
+  {
+    "date": "2026-08-07",
+    "portfolio_value": 128523.89,
+    "cash": 600.82,
+    "invested": 127923.08,
+    "peak": 130568.24,
+    "drawdown": -0.015657
+  },
+  {
+    "date": "2026-08-10",
+    "portfolio_value": 129589.97,
+    "cash": 632.61,
+    "invested": 128957.36,
+    "peak": 130568.24,
+    "drawdown": -0.007492
+  },
+  {
+    "date": "2026-08-11",
+    "portfolio_value": 129588.92,
+    "cash": 740.7,
+    "invested": 128848.22,
+    "peak": 130568.24,
+    "drawdown": -0.0075
+  },
+  {
+    "date": "2026-08-12",
+    "portfolio_value": 130672.12,
+    "cash": 681.4,
+    "invested": 129990.73,
+    "peak": 130672.12,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-08-13",
+    "portfolio_value": 130257.97,
+    "cash": 558.46,
+    "invested": 129699.52,
+    "peak": 130672.12,
+    "drawdown": -0.003169
+  },
+  {
+    "date": "2026-08-14",
+    "portfolio_value": 130189.12,
+    "cash": 430.49,
+    "invested": 129758.63,
+    "peak": 130672.12,
+    "drawdown": -0.003696
+  },
+  {
+    "date": "2026-08-17",
+    "portfolio_value": 129675.32,
+    "cash": 512.89,
+    "invested": 129162.43,
+    "peak": 130672.12,
+    "drawdown": -0.007628
+  },
+  {
+    "date": "2026-08-18",
+    "portfolio_value": 131291.11,
+    "cash": 830.24,
+    "invested": 130460.88,
+    "peak": 131291.11,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-08-19",
+    "portfolio_value": 130443.04,
+    "cash": 627.73,
+    "invested": 129815.31,
+    "peak": 131291.11,
+    "drawdown": -0.006459
+  },
+  {
+    "date": "2026-08-20",
+    "portfolio_value": 127259.3,
+    "cash": 838.19,
+    "invested": 126421.12,
+    "peak": 131291.11,
+    "drawdown": -0.030709
+  },
+  {
+    "date": "2026-08-21",
+    "portfolio_value": 127594.84,
+    "cash": 673.32,
+    "invested": 126921.53,
+    "peak": 131291.11,
+    "drawdown": -0.028153
+  },
+  {
+    "date": "2026-08-24",
+    "portfolio_value": 129290.28,
+    "cash": 756.49,
+    "invested": 128533.79,
+    "peak": 131291.11,
+    "drawdown": -0.01524
+  },
+  {
+    "date": "2026-08-25",
+    "portfolio_value": 128913.3,
+    "cash": 512.61,
+    "invested": 128400.69,
+    "peak": 131291.11,
+    "drawdown": -0.018111
+  },
+  {
+    "date": "2026-08-26",
+    "portfolio_value": 128311.7,
+    "cash": 731.97,
+    "invested": 127579.73,
+    "peak": 131291.11,
+    "drawdown": -0.022693
+  },
+  {
+    "date": "2026-08-27",
+    "portfolio_value": 127110.15,
+    "cash": 477.81,
+    "invested": 126632.35,
+    "peak": 131291.11,
+    "drawdown": -0.031845
+  },
+  {
+    "date": "2026-08-28",
+    "portfolio_value": 128059.14,
+    "cash": 414.66,
+    "invested": 127644.48,
+    "peak": 131291.11,
+    "drawdown": -0.024617
+  },
+  {
+    "date": "2026-08-31",
+    "portfolio_value": 127953.09,
+    "cash": 415.61,
+    "invested": 127537.48,
+    "peak": 131291.11,
+    "drawdown": -0.025425
+  },
+  {
+    "date": "2026-09-01",
+    "portfolio_value": 128669.64,
+    "cash": 588.93,
+    "invested": 128080.71,
+    "peak": 131291.11,
+    "drawdown": -0.019967
+  },
+  {
+    "date": "2026-09-02",
+    "portfolio_value": 129228.43,
+    "cash": 515.47,
+    "invested": 128712.97,
+    "peak": 131291.11,
+    "drawdown": -0.015711
+  },
+  {
+    "date": "2026-09-03",
+    "portfolio_value": 130891.72,
+    "cash": 296.82,
+    "invested": 130594.9,
+    "peak": 131291.11,
+    "drawdown": -0.003042
+  },
+  {
+    "date": "2026-09-04",
+    "portfolio_value": 129393.17,
+    "cash": 405.99,
+    "invested": 128987.18,
+    "peak": 131291.11,
+    "drawdown": -0.014456
+  },
+  {
+    "date": "2026-09-08",
+    "portfolio_value": 127976.0,
+    "cash": 646.12,
+    "invested": 127329.88,
+    "peak": 131291.11,
+    "drawdown": -0.02525
+  },
+  {
+    "date": "2026-09-09",
+    "portfolio_value": 128001.84,
+    "cash": 734.46,
+    "invested": 127267.39,
+    "peak": 131291.11,
+    "drawdown": -0.025053
+  },
+  {
+    "date": "2026-09-10",
+    "portfolio_value": 127935.09,
+    "cash": 455.89,
+    "invested": 127479.2,
+    "peak": 131291.11,
+    "drawdown": -0.025562
+  },
+  {
+    "date": "2026-09-11",
+    "portfolio_value": 128638.87,
+    "cash": 536.62,
+    "invested": 128102.25,
+    "peak": 131291.11,
+    "drawdown": -0.020201
+  },
+  {
+    "date": "2026-09-14",
+    "portfolio_value": 128244.16,
+    "cash": 432.65,
+    "invested": 127811.51,
+    "peak": 131291.11,
+    "drawdown": -0.023208
+  },
+  {
+    "date": "2026-09-15",
+    "portfolio_value": 128599.06,
+    "cash": 281.19,
+    "invested": 128317.87,
+    "peak": 131291.11,
+    "drawdown": -0.020504
+  },
+  {
+    "date": "2026-09-16",
+    "portfolio_value": 127371.6,
+    "cash": 362.87,
+    "invested": 127008.73,
+    "peak": 131291.11,
+    "drawdown": -0.029854
+  },
+  {
+    "date": "2026-09-17",
+    "portfolio_value": 127737.89,
+    "cash": 386.27,
+    "invested": 127351.62,
+    "peak": 131291.11,
+    "drawdown": -0.027064
+  },
+  {
+    "date": "2026-09-18",
+    "portfolio_value": 127750.06,
+    "cash": 561.71,
+    "invested": 127188.35,
+    "peak": 131291.11,
+    "drawdown": -0.026971
+  },
+  {
+    "date": "2026-09-21",
+    "portfolio_value": 127795.82,
+    "cash": 396.62,
+    "invested": 127399.2,
+    "peak": 131291.11,
+    "drawdown": -0.026622
+  },
+  {
+    "date": "2026-09-22",
+    "portfolio_value": 126523.31,
+    "cash": 896.11,
+    "invested": 125627.2,
+    "peak": 131291.11,
+    "drawdown": -0.036315
+  },
+  {
+    "date": "2026-09-23",
+    "portfolio_value": 126304.95,
+    "cash": 177.07,
+    "invested": 126127.88,
+    "peak": 131291.11,
+    "drawdown": -0.037978
+  },
+  {
+    "date": "2026-09-24",
+    "portfolio_value": 126142.25,
+    "cash": 38.2,
+    "invested": 126104.06,
+    "peak": 131291.11,
+    "drawdown": -0.039217
+  },
+  {
+    "date": "2026-09-25",
+    "portfolio_value": 127089.43,
+    "cash": 307.86,
+    "invested": 126781.57,
+    "peak": 131291.11,
+    "drawdown": -0.032003
+  },
+  {
+    "date": "2026-09-28",
+    "portfolio_value": 126258.8,
+    "cash": 102.73,
+    "invested": 126156.07,
+    "peak": 131291.11,
+    "drawdown": -0.038329
+  },
+  {
+    "date": "2026-09-29",
+    "portfolio_value": 125053.15,
+    "cash": 279.8,
+    "invested": 124773.35,
+    "peak": 131291.11,
+    "drawdown": -0.047512
+  },
+  {
+    "date": "2026-09-30",
+    "portfolio_value": 123898.03,
+    "cash": 274.39,
+    "invested": 123623.65,
+    "peak": 131291.11,
+    "drawdown": -0.056311
+  },
+  {
+    "date": "2026-10-01",
+    "portfolio_value": 123807.2,
+    "cash": 1115.98,
+    "invested": 122691.22,
+    "peak": 131291.11,
+    "drawdown": -0.057002
+  },
+  {
+    "date": "2026-10-02",
+    "portfolio_value": 123565.86,
+    "cash": 1107.47,
+    "invested": 122458.39,
+    "peak": 131291.11,
+    "drawdown": -0.058841
+  },
+  {
+    "date": "2026-10-05",
+    "portfolio_value": 123614.14,
+    "cash": 501.29,
+    "invested": 123112.85,
+    "peak": 131291.11,
+    "drawdown": -0.058473
+  },
+  {
+    "date": "2026-10-06",
+    "portfolio_value": 124011.54,
+    "cash": 280.26,
+    "invested": 123731.29,
+    "peak": 131291.11,
+    "drawdown": -0.055446
+  },
+  {
+    "date": "2026-10-07",
+    "portfolio_value": 124213.06,
+    "cash": 1137.89,
+    "invested": 123075.17,
+    "peak": 131291.11,
+    "drawdown": -0.053911
+  },
+  {
+    "date": "2026-10-08",
+    "portfolio_value": 125242.16,
+    "cash": 517.54,
+    "invested": 124724.62,
+    "peak": 131291.11,
+    "drawdown": -0.046073
+  },
+  {
+    "date": "2026-10-09",
+    "portfolio_value": 126167.36,
+    "cash": 431.29,
+    "invested": 125736.07,
+    "peak": 131291.11,
+    "drawdown": -0.039026
+  },
+  {
+    "date": "2026-10-12",
+    "portfolio_value": 127473.29,
+    "cash": 166.79,
+    "invested": 127306.5,
+    "peak": 131291.11,
+    "drawdown": -0.029079
+  },
+  {
+    "date": "2026-10-13",
+    "portfolio_value": 125948.0,
+    "cash": 1429.15,
+    "invested": 124518.85,
+    "peak": 131291.11,
+    "drawdown": -0.040697
+  },
+  {
+    "date": "2026-10-14",
+    "portfolio_value": 127853.41,
+    "cash": 742.41,
+    "invested": 127111.0,
+    "peak": 131291.11,
+    "drawdown": -0.026184
+  },
+  {
+    "date": "2026-10-15",
+    "portfolio_value": 127981.29,
+    "cash": 1138.69,
+    "invested": 126842.6,
+    "peak": 131291.11,
+    "drawdown": -0.02521
+  },
+  {
+    "date": "2026-10-16",
+    "portfolio_value": 129351.32,
+    "cash": 1448.93,
+    "invested": 127902.39,
+    "peak": 131291.11,
+    "drawdown": -0.014775
+  },
+  {
+    "date": "2026-10-19",
+    "portfolio_value": 128307.1,
+    "cash": 1320.7,
+    "invested": 126986.4,
+    "peak": 131291.11,
+    "drawdown": -0.022728
+  },
+  {
+    "date": "2026-10-20",
+    "portfolio_value": 128713.46,
+    "cash": 895.81,
+    "invested": 127817.65,
+    "peak": 131291.11,
+    "drawdown": -0.019633
+  },
+  {
+    "date": "2026-10-21",
+    "portfolio_value": 128651.16,
+    "cash": 75.73,
+    "invested": 128575.43,
+    "peak": 131291.11,
+    "drawdown": -0.020108
+  },
+  {
+    "date": "2026-10-22",
+    "portfolio_value": 130346.97,
+    "cash": 70.28,
+    "invested": 130276.69,
+    "peak": 131291.11,
+    "drawdown": -0.007191
+  },
+  {
+    "date": "2026-10-23",
+    "portfolio_value": 129409.59,
+    "cash": 513.82,
+    "invested": 128895.77,
+    "peak": 131291.11,
+    "drawdown": -0.014331
+  },
+  {
+    "date": "2026-10-26",
+    "portfolio_value": 130123.24,
+    "cash": 9.03,
+    "invested": 130114.21,
+    "peak": 131291.11,
+    "drawdown": -0.008895
+  },
+  {
+    "date": "2026-10-27",
+    "portfolio_value": 129870.08,
+    "cash": 3.73,
+    "invested": 129866.35,
+    "peak": 131291.11,
+    "drawdown": -0.010824
+  },
+  {
+    "date": "2026-10-28",
+    "portfolio_value": 130554.7,
+    "cash": 2.53,
+    "invested": 130552.17,
+    "peak": 131291.11,
+    "drawdown": -0.005609
+  },
+  {
+    "date": "2026-10-29",
+    "portfolio_value": 132188.91,
+    "cash": 3.18,
+    "invested": 132185.73,
+    "peak": 132188.91,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-10-30",
+    "portfolio_value": 131784.8,
+    "cash": 3.18,
+    "invested": 131781.62,
+    "peak": 132188.91,
+    "drawdown": -0.003057
+  },
+  {
+    "date": "2026-11-02",
+    "portfolio_value": 131665.07,
+    "cash": 65.86,
+    "invested": 131599.22,
+    "peak": 132188.91,
+    "drawdown": -0.003963
+  },
+  {
+    "date": "2026-11-03",
+    "portfolio_value": 130293.19,
+    "cash": 280.48,
+    "invested": 130012.71,
+    "peak": 132188.91,
+    "drawdown": -0.014341
+  },
+  {
+    "date": "2026-11-04",
+    "portfolio_value": 133972.52,
+    "cash": 85.44,
+    "invested": 133887.08,
+    "peak": 133972.52,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-11-05",
+    "portfolio_value": 130689.85,
+    "cash": 216.34,
+    "invested": 130473.51,
+    "peak": 133972.52,
+    "drawdown": -0.024503
+  },
+  {
+    "date": "2026-11-06",
+    "portfolio_value": 130214.75,
+    "cash": 57.79,
+    "invested": 130156.97,
+    "peak": 133972.52,
+    "drawdown": -0.028049
+  },
+  {
+    "date": "2026-11-09",
+    "portfolio_value": 132106.99,
+    "cash": 20.72,
+    "invested": 132086.28,
+    "peak": 133972.52,
+    "drawdown": -0.013925
+  },
+  {
+    "date": "2026-11-10",
+    "portfolio_value": 131797.94,
+    "cash": 13.4,
+    "invested": 131784.54,
+    "peak": 133972.52,
+    "drawdown": -0.016232
+  },
+  {
+    "date": "2026-11-11",
+    "portfolio_value": 132211.84,
+    "cash": 12.35,
+    "invested": 132199.49,
+    "peak": 133972.52,
+    "drawdown": -0.013142
+  },
+  {
+    "date": "2026-11-12",
+    "portfolio_value": 132761.12,
+    "cash": 11.56,
+    "invested": 132749.56,
+    "peak": 133972.52,
+    "drawdown": -0.009042
+  },
+  {
+    "date": "2026-11-13",
+    "portfolio_value": 133990.28,
+    "cash": 11.56,
+    "invested": 133978.72,
+    "peak": 133990.28,
+    "drawdown": 0.0
+  },
+  {
+    "date": "2026-11-16",
+    "portfolio_value": 132340.31,
+    "cash": 25.98,
+    "invested": 132314.34,
+    "peak": 133990.28,
+    "drawdown": -0.012314
+  },
+  {
+    "date": "2026-11-17",
+    "portfolio_value": 130538.45,
+    "cash": 223.73,
+    "invested": 130314.72,
+    "peak": 133990.28,
+    "drawdown": -0.025762
+  },
+  {
+    "date": "2026-11-18",
+    "portfolio_value": 128556.34,
+    "cash": 855.64,
+    "invested": 127700.7,
+    "peak": 133990.28,
+    "drawdown": -0.040555
+  },
+  {
+    "date": "2026-11-19",
+    "portfolio_value": 126725.75,
+    "cash": 956.54,
+    "invested": 125769.21,
+    "peak": 133990.28,
+    "drawdown": -0.054217
+  },
+  {
+    "date": "2026-11-20",
+    "portfolio_value": 125983.95,
+    "cash": 1026.63,
+    "invested": 124957.32,
+    "peak": 133990.28,
+    "drawdown": -0.059753
+  },
+  {
+    "date": "2026-11-23",
+    "portfolio_value": 126805.84,
+    "cash": 60.79,
+    "invested": 126745.06,
+    "peak": 133990.28,
+    "drawdown": -0.053619
+  },
+  {
+    "date": "2026-11-24",
+    "portfolio_value": 128407.93,
+    "cash": 22.04,
+    "invested": 128385.89,
+    "peak": 133990.28,
+    "drawdown": -0.041662
+  },
+  {
+    "date": "2026-11-25",
+    "portfolio_value": 128069.89,
+    "cash": 812.32,
+    "invested": 127257.58,
+    "peak": 133990.28,
+    "drawdown": -0.044185
+  },
+  {
+    "date": "2026-11-27",
+    "portfolio_value": 129416.2,
+    "cash": 1028.46,
+    "invested": 128387.74,
+    "peak": 133990.28,
+    "drawdown": -0.034137
+  },
+  {
+    "date": "2026-11-30",
+    "portfolio_value": 128225.12,
+    "cash": 1504.3,
+    "invested": 126720.82,
+    "peak": 133990.28,
+    "drawdown": -0.043027
+  },
+  {
+    "date": "2026-12-01",
+    "portfolio_value": 127162.82,
+    "cash": 1729.66,
+    "invested": 125433.17,
+    "peak": 133990.28,
+    "drawdown": -0.050955
+  },
+  {
+    "date": "2026-12-02",
+    "portfolio_value": 127545.08,
+    "cash": 2485.87,
+    "invested": 125059.21,
+    "peak": 133990.28,
+    "drawdown": -0.048102
+  },
+  {
+    "date": "2026-12-03",
+    "portfolio_value": 126399.98,
+    "cash": 3232.85,
+    "invested": 123167.13,
+    "peak": 133990.28,
+    "drawdown": -0.056648
+  },
+  {
+    "date": "2026-12-04",
+    "portfolio_value": 126530.86,
+    "cash": 3605.09,
+    "invested": 122925.77,
+    "peak": 133990.28,
+    "drawdown": -0.055671
+  },
+  {
+    "date": "2026-12-07",
+    "portfolio_value": 126282.81,
+    "cash": 2518.69,
+    "invested": 123764.12,
+    "peak": 133990.28,
+    "drawdown": -0.057523
+  },
+  {
+    "date": "2026-12-08",
+    "portfolio_value": 126464.78,
+    "cash": 2358.67,
+    "invested": 124106.11,
+    "peak": 133990.28,
+    "drawdown": -0.056165
+  },
+  {
+    "date": "2026-12-09",
+    "portfolio_value": 126167.75,
+    "cash": 2362.95,
+    "invested": 123804.8,
+    "peak": 133990.28,
+    "drawdown": -0.058381
+  },
+  {
+    "date": "2026-12-10",
+    "portfolio_value": 123171.94,
+    "cash": 3075.55,
+    "invested": 120096.39,
+    "peak": 133990.28,
+    "drawdown": -0.08074
+  }
+]

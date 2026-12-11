@@ -1,0 +1,86 @@
+[
+  {
+    "ticker": "XOM",
+    "shares": 4.0,
+    "avg_cost": 162.7006,
+    "last_price": 161.01,
+    "market_value": 644.04,
+    "unrealised_pnl_abs": -6.76,
+    "unrealised_pnl_pct": -0.010391,
+    "entry_date": "2026-12-09",
+    "entry_price": 162.88999938964844,
+    "last_signal_id": "S-XOM-xgboost-20261208-8a5098"
+  },
+  {
+    "ticker": "JNJ",
+    "shares": 169.0,
+    "avg_cost": 195.2862,
+    "last_price": 257.19,
+    "market_value": 43465.11,
+    "unrealised_pnl_abs": 10461.74,
+    "unrealised_pnl_pct": 0.31699,
+    "entry_date": "2026-12-03",
+    "entry_price": 266.739990234375,
+    "last_signal_id": "S-JNJ-xgboost-20261202-924577"
+  },
+  {
+    "ticker": "UNH",
+    "shares": 120.0,
+    "avg_cost": 406.3407,
+    "last_price": 346.02,
+    "market_value": 41522.4,
+    "unrealised_pnl_abs": -7238.48,
+    "unrealised_pnl_pct": -0.148449,
+    "entry_date": "2026-12-03",
+    "entry_price": 360.2699890136719,
+    "last_signal_id": "S-UNH-xgboost-20261202-027c3b"
+  },
+  {
+    "ticker": "PG",
+    "shares": 15.0,
+    "avg_cost": 169.9453,
+    "last_price": 173.73,
+    "market_value": 2605.95,
+    "unrealised_pnl_abs": 56.77,
+    "unrealised_pnl_pct": 0.02227,
+    "entry_date": "2026-12-10",
+    "entry_price": 175.6699981689453,
+    "last_signal_id": "S-PG-xgboost-20261209-dfa2ed"
+  },
+  {
+    "ticker": "KO",
+    "shares": 77.0,
+    "avg_cost": 81.196,
+    "last_price": 95.18,
+    "market_value": 7328.86,
+    "unrealised_pnl_abs": 1076.77,
+    "unrealised_pnl_pct": 0.172226,
+    "entry_date": "2026-12-07",
+    "entry_price": 96.68000030517578,
+    "last_signal_id": "S-KO-xgboost-20261204-fa621b"
+  },
+  {
+    "ticker": "WMT",
+    "shares": 167.0,
+    "avg_cost": 104.9147,
+    "last_price": 124.62,
+    "market_value": 20811.54,
+    "unrealised_pnl_abs": 3290.78,
+    "unrealised_pnl_pct": 0.187822,
+    "entry_date": "2026-12-10",
+    "entry_price": 124.83000183105469,
+    "last_signal_id": "S-WMT-xgboost-20261209-c688c0"
+  },
+  {
+    "ticker": "NEE",
+    "shares": 2.0,
+    "avg_cost": 82.9032,
+    "last_price": 82.43,
+    "market_value": 164.86,
+    "unrealised_pnl_abs": -0.95,
+    "unrealised_pnl_pct": -0.005708,
+    "entry_date": "2026-12-10",
+    "entry_price": 84.01000213623047,
+    "last_signal_id": "S-NEE-xgboost-20261209-da0e72"
+  }
+]
