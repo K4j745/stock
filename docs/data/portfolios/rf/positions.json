@@ -1,0 +1,62 @@
+[
+  {
+    "ticker": "XOM",
+    "shares": 82.0,
+    "avg_cost": 143.3533,
+    "last_price": 152.54,
+    "market_value": 12508.28,
+    "unrealised_pnl_abs": 753.31,
+    "unrealised_pnl_pct": 0.064085,
+    "entry_date": "2026-12-03",
+    "entry_price": 161.07000732421875,
+    "last_signal_id": "S-XOM-random_forest-20261202-282700"
+  },
+  {
+    "ticker": "JNJ",
+    "shares": 236.0,
+    "avg_cost": 215.3356,
+    "last_price": 258.48,
+    "market_value": 61001.28,
+    "unrealised_pnl_abs": 10182.08,
+    "unrealised_pnl_pct": 0.200359,
+    "entry_date": "2026-12-03",
+    "entry_price": 266.739990234375,
+    "last_signal_id": "S-JNJ-random_forest-20261202-d8a715"
+  },
+  {
+    "ticker": "KO",
+    "shares": 439.0,
+    "avg_cost": 74.0918,
+    "last_price": 94.18,
+    "market_value": 41345.02,
+    "unrealised_pnl_abs": 8818.72,
+    "unrealised_pnl_pct": 0.271126,
+    "entry_date": "2026-12-09",
+    "entry_price": 97.1500015258789,
+    "last_signal_id": "S-KO-random_forest-20261208-93f0d6"
+  },
+  {
+    "ticker": "WMT",
+    "shares": 220.0,
+    "avg_cost": 102.4921,
+    "last_price": 124.17,
+    "market_value": 27317.4,
+    "unrealised_pnl_abs": 4769.13,
+    "unrealised_pnl_pct": 0.211508,
+    "entry_date": "2026-12-03",
+    "entry_price": 125.19999694824219,
+    "last_signal_id": "S-WMT-random_forest-20261202-883dd6"
+  },
+  {
+    "ticker": "NEE",
+    "shares": 174.0,
+    "avg_cost": 83.7647,
+    "last_price": 80.04,
+    "market_value": 13926.96,
+    "unrealised_pnl_abs": -648.1,
+    "unrealised_pnl_pct": -0.044466,
+    "entry_date": "2026-12-04",
+    "entry_price": 88.54000091552734,
+    "last_signal_id": "S-NEE-random_forest-20261203-e48e50"
+  }
+]

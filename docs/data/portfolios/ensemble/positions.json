@@ -1,0 +1,86 @@
+[
+  {
+    "ticker": "XOM",
+    "shares": 67.0,
+    "avg_cost": 146.0812,
+    "last_price": 152.54,
+    "market_value": 10220.18,
+    "unrealised_pnl_abs": 432.74,
+    "unrealised_pnl_pct": 0.044214,
+    "entry_date": "2026-12-03",
+    "entry_price": 161.07000732421875,
+    "last_signal_id": "S-XOM-ensemble_majority-20261202-deace4"
+  },
+  {
+    "ticker": "JNJ",
+    "shares": 214.0,
+    "avg_cost": 205.193,
+    "last_price": 258.48,
+    "market_value": 55314.72,
+    "unrealised_pnl_abs": 11403.42,
+    "unrealised_pnl_pct": 0.259692,
+    "entry_date": "2026-12-03",
+    "entry_price": 266.739990234375,
+    "last_signal_id": "S-JNJ-ensemble_majority-20261202-79d126"
+  },
+  {
+    "ticker": "UNH",
+    "shares": 52.0,
+    "avg_cost": 369.0456,
+    "last_price": 341.69,
+    "market_value": 17767.88,
+    "unrealised_pnl_abs": -1422.49,
+    "unrealised_pnl_pct": -0.074125,
+    "entry_date": "2026-09-28",
+    "entry_price": 376.3599853515625,
+    "last_signal_id": "S-UNH-ensemble_majority-20260925-070139"
+  },
+  {
+    "ticker": "PG",
+    "shares": 21.0,
+    "avg_cost": 159.6814,
+    "last_price": 173.06,
+    "market_value": 3634.26,
+    "unrealised_pnl_abs": 280.95,
+    "unrealised_pnl_pct": 0.083783,
+    "entry_date": "2026-12-10",
+    "entry_price": 175.6699981689453,
+    "last_signal_id": "S-PG-ensemble_majority-20261209-cec0f2"
+  },
+  {
+    "ticker": "KO",
+    "shares": 239.0,
+    "avg_cost": 75.1579,
+    "last_price": 94.18,
+    "market_value": 22509.02,
+    "unrealised_pnl_abs": 4546.28,
+    "unrealised_pnl_pct": 0.253095,
+    "entry_date": "2026-12-10",
+    "entry_price": 95.86000061035156,
+    "last_signal_id": "S-KO-ensemble_majority-20261209-d8ccb2"
+  },
+  {
+    "ticker": "WMT",
+    "shares": 182.0,
+    "avg_cost": 98.3582,
+    "last_price": 124.17,
+    "market_value": 22598.94,
+    "unrealised_pnl_abs": 4697.76,
+    "unrealised_pnl_pct": 0.262427,
+    "entry_date": "2026-12-08",
+    "entry_price": 125.2699966430664,
+    "last_signal_id": "S-WMT-ensemble_majority-20261207-00f273"
+  },
+  {
+    "ticker": "NEE",
+    "shares": 143.0,
+    "avg_cost": 82.0592,
+    "last_price": 80.04,
+    "market_value": 11445.72,
+    "unrealised_pnl_abs": -288.74,
+    "unrealised_pnl_pct": -0.024606,
+    "entry_date": "2026-12-10",
+    "entry_price": 84.01000213623047,
+    "last_signal_id": "S-NEE-ensemble_majority-20261209-5a3915"
+  }
+]

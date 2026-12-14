@@ -1,0 +1,123 @@
+[
+  {
+    "ticker": "AAPL",
+    "price": 338.65,
+    "change_pct": -0.81,
+    "rsi": 40.61,
+    "macd": -0.2705,
+    "macd_signal_value": 1.3471,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "MSFT",
+    "price": 439.91,
+    "change_pct": -0.38,
+    "rsi": 31.81,
+    "macd": -18.3486,
+    "macd_signal_value": -14.5851,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "JPM",
+    "price": 302.9,
+    "change_pct": -0.09,
+    "rsi": 30.04,
+    "macd": -7.1152,
+    "macd_signal_value": -5.6158,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "XOM",
+    "price": 152.54,
+    "change_pct": -5.26,
+    "rsi": 30.54,
+    "macd": -2.5322,
+    "macd_signal_value": -2.4185,
+    "signal": "SELL",
+    "score": 2.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "JNJ",
+    "price": 258.48,
+    "change_pct": 0.5,
+    "rsi": 38.03,
+    "macd": -2.5759,
+    "macd_signal_value": -0.891,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "UNH",
+    "price": 341.69,
+    "change_pct": -1.25,
+    "rsi": 35.7,
+    "macd": -9.6461,
+    "macd_signal_value": -9.9633,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "PG",
+    "price": 173.06,
+    "change_pct": -0.39,
+    "rsi": 56.79,
+    "macd": 3.0125,
+    "macd_signal_value": 3.4939,
+    "signal": "BUY",
+    "score": 1.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "KO",
+    "price": 94.18,
+    "change_pct": -1.05,
+    "rsi": 44.1,
+    "macd": 0.1444,
+    "macd_signal_value": 0.5216,
+    "signal": "BUY",
+    "score": 0.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "WMT",
+    "price": 124.17,
+    "change_pct": -0.36,
+    "rsi": 44.81,
+    "macd": 0.5475,
+    "macd_signal_value": 1.5274,
+    "signal": "BUY",
+    "score": 0.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "NEE",
+    "price": 80.04,
+    "change_pct": -2.9,
+    "rsi": 31.81,
+    "macd": -0.004,
+    "macd_signal_value": 0.6585,
+    "signal": "BUY",
+    "score": 2.0,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "SPY",
+    "price": 705.29,
+    "change_pct": 0.25,
+    "rsi": 36.79,
+    "macd": -9.187,
+    "macd_signal_value": -8.0884,
+    "signal": "SELL",
+    "score": 1.0,
+    "date": "2026-12-11"
+  }
+]
