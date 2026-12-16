@@ -1,26 +1,14 @@
 [
   {
-    "ticker": "XOM",
-    "shares": 2.0,
-    "avg_cost": 174.8452,
-    "last_price": 148.8251,
-    "market_value": 297.65,
-    "unrealised_pnl_abs": -52.04,
-    "unrealised_pnl_pct": -0.148818,
-    "entry_date": "2026-11-17",
-    "entry_price": 167.4600067138672,
-    "last_signal_id": "S-XOM-arima-20261116-9762c6"
-  },
-  {
     "ticker": "NEE",
     "shares": 1.0,
     "avg_cost": 81.735,
-    "last_price": 79.85,
-    "market_value": 79.85,
-    "unrealised_pnl_abs": -1.89,
-    "unrealised_pnl_pct": -0.023062,
+    "last_price": 0.0,
+    "market_value": 0.0,
+    "unrealised_pnl_abs": -81.74,
+    "unrealised_pnl_pct": -1.0,
     "entry_date": "2026-12-14",
     "entry_price": 80.55000305175781,
-    "last_signal_id": "S-NEE-arima-20261211-b87955"
+    "last_signal_id": "S-NEE-arima-20261211-2a2123"
   }
 ]

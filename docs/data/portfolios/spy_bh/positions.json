@@ -2,13 +2,13 @@
   {
     "ticker": "SPY",
     "shares": 212.0,
-    "avg_cost": 469.49,
-    "last_price": 695.7121,
-    "market_value": 147490.96,
-    "unrealised_pnl_abs": 47959.09,
-    "unrealised_pnl_pct": 0.481846,
-    "entry_date": "2023-12-15",
-    "entry_price": 469.489990234375,
-    "last_signal_id": "S-SPY-buy_and_hold-20231215-ae0c9e"
+    "avg_cost": 470.98,
+    "last_price": 0.0,
+    "market_value": 0.0,
+    "unrealised_pnl_abs": -99847.76,
+    "unrealised_pnl_pct": -1.0,
+    "entry_date": "2023-12-18",
+    "entry_price": 470.9800109863281,
+    "last_signal_id": "S-SPY-buy_and_hold-20231218-1aae1a"
   }
 ]
