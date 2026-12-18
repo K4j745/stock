@@ -1,123 +1,123 @@
 [
   {
     "ticker": "AAPL",
-    "price": 326.57,
-    "change_pct": -0.34,
+    "price": null,
+    "change_pct": null,
     "rsi": 32.41,
     "macd": -3.8641,
-    "macd_signal_value": -0.7145,
+    "macd_signal_value": -1.3444,
     "signal": "BUY",
-    "score": 2.0,
-    "date": "2026-12-16"
+    "score": 1.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "MSFT",
-    "price": 422.29,
-    "change_pct": 0.0,
+    "price": null,
+    "change_pct": null,
     "rsi": 27.77,
     "macd": -22.4937,
-    "macd_signal_value": -17.9719,
-    "signal": "SELL",
+    "macd_signal_value": -18.8763,
+    "signal": "BUY",
     "score": 1.0,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "ticker": "JPM",
-    "price": 292.01,
-    "change_pct": 0.55,
+    "price": null,
+    "change_pct": null,
     "rsi": 25.97,
     "macd": -9.8759,
-    "macd_signal_value": -7.3864,
-    "signal": "SELL",
+    "macd_signal_value": -7.8843,
+    "signal": "BUY",
     "score": 1.0,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "ticker": "XOM",
-    "price": 146.9,
-    "change_pct": 0.18,
+    "price": null,
+    "change_pct": null,
     "rsi": 25.61,
     "macd": -4.4219,
-    "macd_signal_value": -3.1402,
+    "macd_signal_value": -3.3965,
     "signal": "BUY",
-    "score": 2.0,
-    "date": "2026-12-16"
+    "score": 1.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "JNJ",
-    "price": 253.5,
-    "change_pct": -0.85,
+    "price": null,
+    "change_pct": null,
     "rsi": 34.27,
     "macd": -3.9798,
-    "macd_signal_value": -2.1723,
+    "macd_signal_value": -2.5338,
     "signal": "BUY",
-    "score": 2.0,
-    "date": "2026-12-16"
+    "score": 1.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "UNH",
-    "price": 338.88,
-    "change_pct": 0.33,
+    "price": null,
+    "change_pct": null,
     "rsi": 35.0,
     "macd": -10.7936,
-    "macd_signal_value": -10.2651,
-    "signal": "SELL",
+    "macd_signal_value": -10.3708,
+    "signal": "BUY",
     "score": 1.0,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "ticker": "PG",
-    "price": 172.78,
-    "change_pct": 0.55,
+    "price": null,
+    "change_pct": null,
     "rsi": 55.46,
     "macd": 2.1044,
-    "macd_signal_value": 2.9273,
-    "signal": "BUY",
+    "macd_signal_value": 2.7627,
+    "signal": "SELL",
     "score": 0.0,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "ticker": "KO",
-    "price": 93.14,
-    "change_pct": -0.2,
+    "price": null,
+    "change_pct": null,
     "rsi": 40.3,
     "macd": -0.3449,
-    "macd_signal_value": 0.1586,
+    "macd_signal_value": 0.0579,
     "signal": "SELL",
-    "score": 1.0,
-    "date": "2026-12-16"
+    "score": 0.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "WMT",
-    "price": 119.43,
-    "change_pct": -0.77,
+    "price": null,
+    "change_pct": null,
     "rsi": 33.75,
     "macd": -0.6765,
-    "macd_signal_value": 0.6324,
+    "macd_signal_value": 0.3706,
     "signal": "BUY",
-    "score": 2.0,
-    "date": "2026-12-16"
+    "score": 1.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "NEE",
-    "price": 80.09,
-    "change_pct": 1.12,
+    "price": null,
+    "change_pct": null,
     "rsi": 35.23,
     "macd": -0.8748,
-    "macd_signal_value": 0.0094,
+    "macd_signal_value": -0.1674,
     "signal": "SELL",
-    "score": 1.0,
-    "date": "2026-12-16"
+    "score": 0.0,
+    "date": "2026-12-17"
   },
   {
     "ticker": "SPY",
-    "price": 696.15,
-    "change_pct": 1.1,
+    "price": null,
+    "change_pct": null,
     "rsi": 36.12,
     "macd": -12.5341,
-    "macd_signal_value": -9.9123,
+    "macd_signal_value": -10.4366,
     "signal": "SELL",
-    "score": 1.0,
-    "date": "2026-12-16"
+    "score": 0.0,
+    "date": "2026-12-17"
   }
 ]

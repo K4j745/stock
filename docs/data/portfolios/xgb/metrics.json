@@ -1,12 +1,12 @@
 {
   "performance": {
-    "total_return": 0.132474,
-    "cagr": 0.042628,
-    "volatility_annualised": 0.200702,
-    "sharpe_ratio": 0.310389,
-    "max_drawdown": -0.329273,
-    "calmar_ratio": 0.129461,
-    "n_observations": 751,
+    "total_return": -0.999866,
+    "cagr": -0.94961,
+    "volatility_annualised": 0.612716,
+    "sharpe_ratio": -0.445319,
+    "max_drawdown": -0.999896,
+    "calmar_ratio": -0.949708,
+    "n_observations": 752,
     "trade_n_trades": 2335,
     "trade_n_wins": 1699,
     "trade_n_losses": 636,
@@ -19,11 +19,11 @@
   },
   "benchmark": {
     "total_return": 0.474988,
-    "cagr": 0.139298,
-    "volatility_annualised": 0.161004,
-    "sharpe_ratio": 0.89023,
+    "cagr": 0.139101,
+    "volatility_annualised": 0.160897,
+    "sharpe_ratio": 0.889636,
     "max_drawdown": -0.189989,
-    "calmar_ratio": 0.733191,
-    "n_observations": 751
+    "calmar_ratio": 0.732151,
+    "n_observations": 752
   }
 }

@@ -16542,5 +16542,27 @@
     "return_5d": -0.066136,
     "return_20d": -0.115014,
     "volume": 11018400
+  },
+  {
+    "date": "2026-12-17",
+    "open": 295.06,
+    "high": 301.555,
+    "low": 293.9,
+    "close": null,
+    "rsi": 25.97,
+    "macd": -9.8759,
+    "macd_signal": -7.8843,
+    "macd_hist": -1.9916,
+    "bb_upper": null,
+    "bb_lower": null,
+    "bb_middle": null,
+    "sma20": null,
+    "sma50": null,
+    "ema12": 305.6488,
+    "ema26": 315.5247,
+    "return_1d": 0.0,
+    "return_5d": -0.036843,
+    "return_20d": -0.09904,
+    "volume": 9122970
   }
 ]

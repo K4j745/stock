@@ -3,10 +3,10 @@
   "portfolio_name": "Zesp\u00f3\u0142 (g\u0142osowanie wi\u0119kszo\u015bciowe)",
   "description": "Sygna\u0142 wykonywany gdy min. 2 modele g\u0142osuj\u0105 zgodnie.",
   "initial_capital": 100000.0,
-  "final_value": 139101.65,
+  "final_value": 22.11,
   "cash": 22.11322021484375,
   "metadata": {
-    "generated_at_utc": "2026-12-17T02:47:16Z",
+    "generated_at_utc": "2026-12-18T01:44:34Z",
     "data_version": "2026-05-15",
     "strategy_version": "1.0",
     "signal_source": "ensemble_majority",
@@ -21,21 +21,21 @@
       "trade_mode": "incremental",
       "trade_size": 1
     },
-    "n_decisions": 7520,
+    "n_decisions": 7530,
     "n_transactions": 4915,
     "first_date": "2023-12-18",
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "label_mode": "binary",
     "label_version": "binary-2026-08"
   },
   "metrics": {
-    "total_return": 0.390647,
-    "cagr": 0.117009,
-    "volatility_annualised": 0.143475,
-    "sharpe_ratio": 0.843396,
-    "max_drawdown": -0.171873,
-    "calmar_ratio": 0.680788,
-    "n_observations": 751,
+    "total_return": -0.999779,
+    "cagr": -0.940432,
+    "volatility_annualised": 0.596556,
+    "sharpe_ratio": -0.359074,
+    "max_drawdown": -0.999857,
+    "calmar_ratio": -0.940567,
+    "n_observations": 752,
     "trade_n_trades": 2045,
     "trade_n_wins": 1574,
     "trade_n_losses": 470,
@@ -48,11 +48,11 @@
   },
   "benchmark_metrics": {
     "total_return": 0.474988,
-    "cagr": 0.139298,
-    "volatility_annualised": 0.161004,
-    "sharpe_ratio": 0.89023,
+    "cagr": 0.139101,
+    "volatility_annualised": 0.160897,
+    "sharpe_ratio": 0.889636,
     "max_drawdown": -0.189989,
-    "calmar_ratio": 0.733191,
-    "n_observations": 751
+    "calmar_ratio": 0.732151,
+    "n_observations": 752
   }
 }
