@@ -1,86 +1,86 @@
 [
   {
     "ticker": "XOM",
-    "shares": 74.0,
-    "avg_cost": 148.7255,
+    "shares": 84.0,
+    "avg_cost": 147.5203,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -11005.69,
+    "unrealised_pnl_abs": -12391.71,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-09",
-    "entry_price": 162.88999938964844,
-    "last_signal_id": "S-XOM-ensemble_majority-20261208-dff8ff"
+    "entry_date": "2026-12-11",
+    "entry_price": 154.5,
+    "last_signal_id": "S-XOM-ensemble_majority-20261210-63172f"
   },
   {
     "ticker": "JNJ",
-    "shares": 199.0,
-    "avg_cost": 203.2125,
+    "shares": 194.0,
+    "avg_cost": 203.5672,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -40439.3,
+    "unrealised_pnl_abs": -39492.03,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-03",
-    "entry_price": 266.739990234375,
-    "last_signal_id": "S-JNJ-ensemble_majority-20261202-e80a87"
+    "entry_date": "2026-12-09",
+    "entry_price": 267.2699890136719,
+    "last_signal_id": "S-JNJ-ensemble_majority-20261208-bde97a"
   },
   {
     "ticker": "UNH",
-    "shares": 52.0,
-    "avg_cost": 371.0157,
+    "shares": 53.0,
+    "avg_cost": 371.1239,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -19292.81,
+    "unrealised_pnl_abs": -19669.56,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-11-03",
-    "entry_price": 399.1700134277344,
-    "last_signal_id": "S-UNH-ensemble_majority-20261102-7db76e"
+    "entry_date": "2026-12-03",
+    "entry_price": 360.2699890136719,
+    "last_signal_id": "S-UNH-ensemble_majority-20261202-d1a922"
   },
   {
     "ticker": "PG",
-    "shares": 28.0,
-    "avg_cost": 161.4198,
+    "shares": 27.0,
+    "avg_cost": 162.9571,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -4519.75,
+    "unrealised_pnl_abs": -4399.84,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-10",
-    "entry_price": 175.6699981689453,
-    "last_signal_id": "S-PG-ensemble_majority-20261209-22aa3c"
+    "entry_date": "2026-12-11",
+    "entry_price": 174.05999755859375,
+    "last_signal_id": "S-PG-ensemble_majority-20261210-ad3c36"
   },
   {
     "ticker": "KO",
-    "shares": 234.0,
-    "avg_cost": 75.3154,
+    "shares": 237.0,
+    "avg_cost": 75.1745,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -17623.8,
+    "unrealised_pnl_abs": -17816.36,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-10",
-    "entry_price": 95.86000061035156,
-    "last_signal_id": "S-KO-ensemble_majority-20261209-1e34c1"
+    "entry_date": "2026-12-18",
+    "entry_price": 92.94999694824219,
+    "last_signal_id": "S-KO-ensemble_majority-20261217-e7dd58"
   },
   {
     "ticker": "WMT",
-    "shares": 184.0,
-    "avg_cost": 98.7825,
+    "shares": 174.0,
+    "avg_cost": 98.6602,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -18175.97,
+    "unrealised_pnl_abs": -17166.87,
     "unrealised_pnl_pct": -1.0,
     "entry_date": "2026-12-10",
     "entry_price": 124.83000183105469,
-    "last_signal_id": "S-WMT-ensemble_majority-20261209-c72b83"
+    "last_signal_id": "S-WMT-ensemble_majority-20261209-3a8022"
   },
   {
     "ticker": "NEE",
-    "shares": 144.0,
-    "avg_cost": 82.245,
+    "shares": 138.0,
+    "avg_cost": 82.1097,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -11843.28,
+    "unrealised_pnl_abs": -11331.14,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-14",
-    "entry_price": 80.55000305175781,
-    "last_signal_id": "S-NEE-ensemble_majority-20261211-58d0e4"
+    "entry_date": "2026-12-18",
+    "entry_price": 81.30000305175781,
+    "last_signal_id": "S-NEE-ensemble_majority-20261217-6449c7"
   }
 ]

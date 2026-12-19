@@ -1,98 +1,98 @@
 [
   {
     "ticker": "MSFT",
-    "shares": 61.0,
-    "avg_cost": 407.0018,
+    "shares": 60.0,
+    "avg_cost": 407.2707,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -24827.11,
+    "unrealised_pnl_abs": -24436.24,
     "unrealised_pnl_pct": -1.0,
     "entry_date": "2024-05-13",
     "entry_price": 418.010009765625,
-    "last_signal_id": "S-MSFT-logistic_regression-20240510-45b6b5"
+    "last_signal_id": "S-MSFT-logistic_regression-20240510-e259e8"
   },
   {
     "ticker": "XOM",
-    "shares": 76.0,
-    "avg_cost": 112.0752,
+    "shares": 81.0,
+    "avg_cost": 112.513,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -8517.71,
+    "unrealised_pnl_abs": -9113.55,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2025-10-16",
-    "entry_price": 111.87999725341797,
-    "last_signal_id": "S-XOM-logistic_regression-20251015-53fc69"
+    "entry_date": "2025-12-09",
+    "entry_price": 116.9000015258789,
+    "last_signal_id": "S-XOM-logistic_regression-20251208-26f36f"
   },
   {
     "ticker": "JNJ",
     "shares": 117.0,
-    "avg_cost": 157.3117,
+    "avg_cost": 158.6642,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -18405.47,
+    "unrealised_pnl_abs": -18563.71,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2025-10-16",
-    "entry_price": 191.33999633789062,
-    "last_signal_id": "S-JNJ-logistic_regression-20251015-e57844"
+    "entry_date": "2025-12-09",
+    "entry_price": 202.9199981689453,
+    "last_signal_id": "S-JNJ-logistic_regression-20251208-114825"
   },
   {
     "ticker": "UNH",
-    "shares": 61.0,
-    "avg_cost": 486.8448,
+    "shares": 60.0,
+    "avg_cost": 489.5875,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -29697.53,
+    "unrealised_pnl_abs": -29375.25,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2025-07-15",
-    "entry_price": 299.7099914550781,
-    "last_signal_id": "S-UNH-logistic_regression-20250714-1e3cd3"
+    "entry_date": "2024-05-13",
+    "entry_price": 512.0499877929688,
+    "last_signal_id": "S-UNH-logistic_regression-20240510-87098f"
   },
   {
     "ticker": "PG",
-    "shares": 72.0,
-    "avg_cost": 157.6983,
+    "shares": 70.0,
+    "avg_cost": 157.9479,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -11354.28,
+    "unrealised_pnl_abs": -11056.35,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-03-12",
-    "entry_price": 152.2100067138672,
-    "last_signal_id": "S-PG-logistic_regression-20260311-2a3c12"
+    "entry_date": "2026-03-10",
+    "entry_price": 155.49000549316406,
+    "last_signal_id": "S-PG-logistic_regression-20260309-cf38e2"
   },
   {
     "ticker": "KO",
-    "shares": 80.0,
-    "avg_cost": 62.3891,
+    "shares": 85.0,
+    "avg_cost": 62.8165,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -4991.13,
+    "unrealised_pnl_abs": -5339.4,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2025-09-30",
-    "entry_price": 66.06999969482422,
-    "last_signal_id": "S-KO-logistic_regression-20250929-9c094e"
+    "entry_date": "2026-03-03",
+    "entry_price": 79.86000061035156,
+    "last_signal_id": "S-KO-logistic_regression-20260302-1e5274"
   },
   {
     "ticker": "WMT",
     "shares": 60.0,
-    "avg_cost": 58.6464,
+    "avg_cost": 58.7596,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -3518.79,
+    "unrealised_pnl_abs": -3525.57,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2024-05-10",
-    "entry_price": 60.40999984741211,
-    "last_signal_id": "S-WMT-logistic_regression-20240509-ce0cc0"
+    "entry_date": "2024-05-13",
+    "entry_price": 60.619998931884766,
+    "last_signal_id": "S-WMT-logistic_regression-20240510-f01df9"
   },
   {
     "ticker": "NEE",
-    "shares": 64.0,
-    "avg_cost": 63.258,
+    "shares": 63.0,
+    "avg_cost": 63.691,
     "last_price": 0.0,
     "market_value": 0.0,
-    "unrealised_pnl_abs": -4048.51,
+    "unrealised_pnl_abs": -4012.53,
     "unrealised_pnl_pct": -1.0,
-    "entry_date": "2025-05-02",
-    "entry_price": 66.0999984741211,
-    "last_signal_id": "S-NEE-logistic_regression-20250501-455229"
+    "entry_date": "2025-03-06",
+    "entry_price": 70.0199966430664,
+    "last_signal_id": "S-NEE-logistic_regression-20250305-63a814"
   }
 ]

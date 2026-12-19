@@ -3,10 +3,10 @@
   "portfolio_name": "SPY \u2014 kup i trzymaj",
   "description": "Kupno samego indeksu SPY 500 za ca\u0142y kapita\u0142. Odniesienie rynkowe.",
   "initial_capital": 100000.0,
-  "final_value": 152.24,
-  "cash": 152.2376708984375,
+  "final_value": 296.17,
+  "cash": 296.1702575683594,
   "metadata": {
-    "generated_at_utc": "2026-12-18T01:44:07Z",
+    "generated_at_utc": "2026-12-19T01:37:18Z",
     "data_version": "2026-05-15",
     "strategy_version": "1.0",
     "signal_source": "buy_and_hold",
@@ -21,18 +21,18 @@
     },
     "n_decisions": 753,
     "n_transactions": 1,
-    "first_date": "2023-12-18",
-    "last_date": "2026-12-17",
+    "first_date": "2023-12-19",
+    "last_date": "2026-12-18",
     "label_mode": "binary",
     "label_version": "binary-2026-08"
   },
   "metrics": {
-    "total_return": -0.998481,
-    "cagr": -0.886357,
-    "volatility_annualised": 0.600518,
-    "sharpe_ratio": -0.319418,
-    "max_drawdown": -0.999079,
-    "calmar_ratio": -0.887174,
+    "total_return": -0.997053,
+    "cagr": -0.858098,
+    "volatility_annualised": 0.60026,
+    "sharpe_ratio": -0.304337,
+    "max_drawdown": -0.998202,
+    "calmar_ratio": -0.859644,
     "n_observations": 752,
     "trade_n_trades": 0,
     "trade_n_wins": 0,
@@ -45,12 +45,12 @@
     "trade_expectancy": null
   },
   "benchmark_metrics": {
-    "total_return": 0.474988,
-    "cagr": 0.139101,
-    "volatility_annualised": 0.160897,
-    "sharpe_ratio": 0.889636,
+    "total_return": 0.514489,
+    "cagr": 0.149234,
+    "volatility_annualised": 0.16196,
+    "sharpe_ratio": 0.93955,
     "max_drawdown": -0.189989,
-    "calmar_ratio": 0.732151,
+    "calmar_ratio": 0.785486,
     "n_observations": 752
   }
 }
