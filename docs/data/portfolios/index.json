@@ -9,11 +9,11 @@
     "trade_mode": "all_in",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 296.17,
-    "total_return": -0.997053,
-    "sharpe": -0.304337,
-    "max_drawdown": -0.998202,
-    "n_decisions": 753,
+    "final_value": 154357.82,
+    "total_return": 0.544262,
+    "sharpe": 0.982035,
+    "max_drawdown": -0.189966,
+    "n_decisions": 751,
     "n_transactions": 1
   },
   {
@@ -26,11 +26,11 @@
     "trade_mode": "all_in",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 892.6,
-    "total_return": -0.991116,
-    "sharpe": -0.334976,
-    "max_drawdown": -0.994518,
-    "n_decisions": 7530,
+    "final_value": 151200.58,
+    "total_return": 0.511252,
+    "sharpe": 1.270938,
+    "max_drawdown": -0.123068,
+    "n_decisions": 7510,
     "n_transactions": 10
   },
   {
@@ -43,12 +43,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 4767.08,
-    "total_return": -0.952364,
-    "sharpe": -0.448331,
-    "max_drawdown": -0.964087,
-    "n_decisions": 7530,
-    "n_transactions": 5625
+    "final_value": 120745.88,
+    "total_return": 0.207383,
+    "sharpe": 0.570865,
+    "max_drawdown": -0.165315,
+    "n_decisions": 7510,
+    "n_transactions": 5602
   },
   {
     "portfolio_id": "lr",
@@ -60,12 +60,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 54.65,
-    "total_return": -0.999454,
-    "sharpe": -0.440556,
-    "max_drawdown": -0.999602,
-    "n_decisions": 7530,
-    "n_transactions": 704
+    "final_value": 123292.12,
+    "total_return": 0.232844,
+    "sharpe": 0.601249,
+    "max_drawdown": -0.161606,
+    "n_decisions": 7510,
+    "n_transactions": 698
   },
   {
     "portfolio_id": "rf",
@@ -77,12 +77,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 3.22,
-    "total_return": -0.999968,
-    "sharpe": -0.315883,
-    "max_drawdown": -0.999981,
-    "n_decisions": 7530,
-    "n_transactions": 5098
+    "final_value": 151626.52,
+    "total_return": 0.51617,
+    "sharpe": 1.144983,
+    "max_drawdown": -0.121536,
+    "n_decisions": 7510,
+    "n_transactions": 5096
   },
   {
     "portfolio_id": "xgb",
@@ -94,12 +94,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 24.83,
-    "total_return": -0.999752,
-    "sharpe": -0.443275,
-    "max_drawdown": -0.999807,
-    "n_decisions": 7530,
-    "n_transactions": 5080
+    "final_value": 113821.86,
+    "total_return": 0.138147,
+    "sharpe": 0.318328,
+    "max_drawdown": -0.333159,
+    "n_decisions": 7510,
+    "n_transactions": 5066
   },
   {
     "portfolio_id": "lgbm",
@@ -111,12 +111,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 146.81,
-    "total_return": -0.998533,
-    "sharpe": -0.410723,
-    "max_drawdown": -0.998943,
-    "n_decisions": 7530,
-    "n_transactions": 5039
+    "final_value": 125749.05,
+    "total_return": 0.257411,
+    "sharpe": 0.572199,
+    "max_drawdown": -0.244249,
+    "n_decisions": 7510,
+    "n_transactions": 5030
   },
   {
     "portfolio_id": "candle",
@@ -128,12 +128,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 7714.56,
-    "total_return": -0.922911,
-    "sharpe": -0.418792,
-    "max_drawdown": -0.944989,
-    "n_decisions": 7530,
-    "n_transactions": 6533
+    "final_value": 128348.45,
+    "total_return": 0.283404,
+    "sharpe": 0.903843,
+    "max_drawdown": -0.10515,
+    "n_decisions": 7510,
+    "n_transactions": 6524
   },
   {
     "portfolio_id": "ensemble",
@@ -145,12 +145,12 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 24.88,
-    "total_return": -0.999751,
-    "sharpe": -0.360036,
-    "max_drawdown": -0.999838,
-    "n_decisions": 7530,
-    "n_transactions": 4897
+    "final_value": 139729.45,
+    "total_return": 0.397206,
+    "sharpe": 0.848752,
+    "max_drawdown": -0.178375,
+    "n_decisions": 7510,
+    "n_transactions": 4873
   },
   {
     "portfolio_id": "arima",
@@ -162,11 +162,11 @@
     "trade_mode": "incremental",
     "trade_size": 1,
     "initial_capital": 100000.0,
-    "final_value": 105134.03,
-    "total_return": 0.050566,
-    "sharpe": 0.710597,
-    "max_drawdown": -0.045392,
-    "n_decisions": 7530,
-    "n_transactions": 688
+    "final_value": 104272.24,
+    "total_return": 0.042657,
+    "sharpe": 0.648404,
+    "max_drawdown": -0.042877,
+    "n_decisions": 7510,
+    "n_transactions": 792
   }
 ]
