@@ -3,10 +3,10 @@
   "portfolio_name": "Koszyk 10 \u2014 kup i trzymaj",
   "description": "Kup i trzymaj r\u00f3wnowa\u017cony koszyk 10 sp\u00f3\u0142ek za ca\u0142y kapita\u0142. Baseline pasywny.",
   "initial_capital": 100000.0,
-  "final_value": 151200.58,
-  "cash": 840.5512390136719,
+  "final_value": 939.87,
+  "cash": 939.8662185668945,
   "metadata": {
-    "generated_at_utc": "2026-12-22T03:31:16Z",
+    "generated_at_utc": "2026-12-23T02:52:35Z",
     "data_version": "2026-05-15",
     "strategy_version": "1.0",
     "signal_source": "buy_and_hold",
@@ -21,18 +21,18 @@
     },
     "n_decisions": 7510,
     "n_transactions": 10,
-    "first_date": "2023-12-22",
-    "last_date": "2026-12-21",
+    "first_date": "2023-12-26",
+    "last_date": "2026-12-22",
     "label_mode": "binary",
     "label_version": "binary-2026-08"
   },
   "metrics": {
-    "total_return": 0.511252,
-    "cagr": 0.148834,
-    "volatility_annualised": 0.114329,
-    "sharpe_ratio": 1.270938,
-    "max_drawdown": -0.123068,
-    "calmar_ratio": 1.209358,
+    "total_return": -0.990625,
+    "cagr": -0.791751,
+    "volatility_annualised": 0.587594,
+    "sharpe_ratio": -0.322579,
+    "max_drawdown": -0.99424,
+    "calmar_ratio": -0.796338,
     "n_observations": 750,
     "trade_n_trades": 0,
     "trade_n_wins": 0,
@@ -45,12 +45,12 @@
     "trade_expectancy": null
   },
   "benchmark_metrics": {
-    "total_return": 0.544347,
-    "cagr": 0.157226,
-    "volatility_annualised": 0.162023,
-    "sharpe_ratio": 0.982046,
+    "total_return": 0.537853,
+    "cagr": 0.155589,
+    "volatility_annualised": 0.16201,
+    "sharpe_ratio": 0.973367,
     "max_drawdown": -0.189989,
-    "calmar_ratio": 0.827554,
+    "calmar_ratio": 0.818937,
     "n_observations": 750
   }
 }
