@@ -1,62 +1,62 @@
 [
   {
     "ticker": "XOM",
-    "shares": 89.0,
-    "avg_cost": 144.9092,
-    "last_price": 0.0,
-    "market_value": 0.0,
-    "unrealised_pnl_abs": -12896.92,
-    "unrealised_pnl_pct": -1.0,
-    "entry_date": "2026-12-09",
-    "entry_price": 162.88999938964844,
-    "last_signal_id": "S-XOM-random_forest-20261208-4d7a51"
+    "shares": 90.0,
+    "avg_cost": 145.0526,
+    "last_price": 159.18,
+    "market_value": 14326.2,
+    "unrealised_pnl_abs": 1271.46,
+    "unrealised_pnl_pct": 0.097395,
+    "entry_date": "2026-12-23",
+    "entry_price": 157.82000732421875,
+    "last_signal_id": "S-XOM-random_forest-20261222-292bca"
   },
   {
     "ticker": "JNJ",
     "shares": 227.0,
     "avg_cost": 217.786,
-    "last_price": 0.0,
-    "market_value": 0.0,
-    "unrealised_pnl_abs": -49437.41,
-    "unrealised_pnl_pct": -1.0,
+    "last_price": 256.17,
+    "market_value": 58150.59,
+    "unrealised_pnl_abs": 8713.18,
+    "unrealised_pnl_pct": 0.176247,
     "entry_date": "2026-12-01",
     "entry_price": 271.6000061035156,
-    "last_signal_id": "S-JNJ-random_forest-20261130-1c1f07"
+    "last_signal_id": "S-JNJ-random_forest-20261130-0b8a7c"
   },
   {
     "ticker": "KO",
     "shares": 426.0,
     "avg_cost": 74.2579,
-    "last_price": 0.0,
-    "market_value": 0.0,
-    "unrealised_pnl_abs": -31633.88,
-    "unrealised_pnl_pct": -1.0,
+    "last_price": 93.59,
+    "market_value": 39869.34,
+    "unrealised_pnl_abs": 8235.46,
+    "unrealised_pnl_pct": 0.260337,
     "entry_date": "2026-12-21",
     "entry_price": 93.0,
-    "last_signal_id": "S-KO-random_forest-20261218-dc10f4"
+    "last_signal_id": "S-KO-random_forest-20261218-f48086"
   },
   {
     "ticker": "WMT",
     "shares": 216.0,
     "avg_cost": 102.7929,
-    "last_price": 0.0,
-    "market_value": 0.0,
-    "unrealised_pnl_abs": -22203.27,
-    "unrealised_pnl_pct": -1.0,
+    "last_price": 123.35,
+    "market_value": 26643.6,
+    "unrealised_pnl_abs": 4440.33,
+    "unrealised_pnl_pct": 0.199985,
     "entry_date": "2026-12-04",
     "entry_price": 127.98999786376953,
-    "last_signal_id": "S-WMT-random_forest-20261203-585376"
+    "last_signal_id": "S-WMT-random_forest-20261203-b2bab0"
   },
   {
     "ticker": "NEE",
-    "shares": 165.0,
+    "shares": 164.0,
     "avg_cost": 83.8858,
-    "last_price": 0.0,
-    "market_value": 0.0,
-    "unrealised_pnl_abs": -13841.16,
-    "unrealised_pnl_pct": -1.0,
+    "last_price": 83.53,
+    "market_value": 13698.92,
+    "unrealised_pnl_abs": -58.36,
+    "unrealised_pnl_pct": -0.004242,
     "entry_date": "2026-11-27",
     "entry_price": 84.33000183105469,
-    "last_signal_id": "S-NEE-random_forest-20261125-e6c1c1"
+    "last_signal_id": "S-NEE-random_forest-20261125-dc070a"
   }
 ]

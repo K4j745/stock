@@ -6001,10 +6001,18 @@
   },
   {
     "date": "2026-12-22",
-    "portfolio_value": 141.34,
+    "portfolio_value": 139672.88,
     "cash": 141.34,
-    "invested": 0.0,
+    "invested": 139531.54,
     "peak": 152694.52,
-    "drawdown": -0.999074
+    "drawdown": -0.085279
+  },
+  {
+    "date": "2026-12-23",
+    "portfolio_value": 140409.17,
+    "cash": 131.21,
+    "invested": 140277.96,
+    "peak": 152694.52,
+    "drawdown": -0.080457
   }
 ]
