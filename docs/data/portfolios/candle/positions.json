@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.010855,
     "entry_date": "2026-12-24",
     "entry_price": 343.5799865722656,
-    "last_signal_id": "S-AAPL-candle-20261223-513095"
+    "last_signal_id": "S-AAPL-candle-20261223-20d81f"
   },
   {
     "ticker": "MSFT",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.002901,
     "entry_date": "2026-12-24",
     "entry_price": 465.2799987792969,
-    "last_signal_id": "S-MSFT-candle-20261223-e05daf"
+    "last_signal_id": "S-MSFT-candle-20261223-4eae67"
   },
   {
     "ticker": "JPM",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": -0.017895,
     "entry_date": "2026-12-24",
     "entry_price": 310.5799865722656,
-    "last_signal_id": "S-JPM-candle-20261223-50ec65"
+    "last_signal_id": "S-JPM-candle-20261223-8b31f3"
   },
   {
     "ticker": "XOM",
@@ -45,7 +45,7 @@
     "unrealised_pnl_pct": 0.065058,
     "entry_date": "2026-12-24",
     "entry_price": 159.52000427246094,
-    "last_signal_id": "S-XOM-candle-20261223-70aa2d"
+    "last_signal_id": "S-XOM-candle-20261223-a76d2a"
   },
   {
     "ticker": "JNJ",
@@ -57,7 +57,7 @@
     "unrealised_pnl_pct": 0.143318,
     "entry_date": "2026-12-24",
     "entry_price": 257.0,
-    "last_signal_id": "S-JNJ-candle-20261223-af27bd"
+    "last_signal_id": "S-JNJ-candle-20261223-dad837"
   },
   {
     "ticker": "PG",
@@ -69,7 +69,7 @@
     "unrealised_pnl_pct": 0.14338,
     "entry_date": "2026-12-22",
     "entry_price": 174.8800048828125,
-    "last_signal_id": "S-PG-candle-20261221-71f01b"
+    "last_signal_id": "S-PG-candle-20261221-ff02c9"
   },
   {
     "ticker": "KO",
@@ -81,7 +81,7 @@
     "unrealised_pnl_pct": 0.048158,
     "entry_date": "2026-12-23",
     "entry_price": 93.55000305175781,
-    "last_signal_id": "S-KO-candle-20261222-305a37"
+    "last_signal_id": "S-KO-candle-20261222-5c3d4d"
   },
   {
     "ticker": "WMT",
@@ -93,7 +93,7 @@
     "unrealised_pnl_pct": 0.015636,
     "entry_date": "2026-12-23",
     "entry_price": 123.45999908447266,
-    "last_signal_id": "S-WMT-candle-20261222-eb9393"
+    "last_signal_id": "S-WMT-candle-20261222-12672d"
   },
   {
     "ticker": "NEE",
@@ -105,6 +105,6 @@
     "unrealised_pnl_pct": 0.015734,
     "entry_date": "2026-12-16",
     "entry_price": 78.63999938964844,
-    "last_signal_id": "S-NEE-candle-20261215-5a7cdc"
+    "last_signal_id": "S-NEE-candle-20261215-d89ec2"
   }
 ]

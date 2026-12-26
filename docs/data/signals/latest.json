@@ -1,7 +1,7 @@
 [
   {
-    "signal_id": "S-AAPL-technical_rule_based-20261224-709358",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-technical_rule_based-20261224-12aff7",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -44,8 +44,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-logistic_regression-20261224-4a02b6",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-logistic_regression-20261224-794408",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -88,8 +88,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-random_forest-20261224-22707a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-random_forest-20261224-445f25",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -132,8 +132,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-xgboost-20261224-23df0b",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-xgboost-20261224-656ea0",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -176,8 +176,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-lightgbm-20261224-ed73e0",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-lightgbm-20261224-cd29e8",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -220,8 +220,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-candle-20261224-8768a3",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-candle-20261224-6adb41",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -264,8 +264,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-ensemble_majority-20261224-9757b5",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-ensemble_majority-20261224-d65027",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -308,8 +308,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-arima-20261224-606e54",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-arima-20261224-a867d4",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -352,8 +352,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-AAPL-buy_and_hold-20261224-dd14ff",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-AAPL-buy_and_hold-20261224-a8247c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "AAPL",
     "company_name": "Apple Inc.",
@@ -396,8 +396,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-technical_rule_based-20261224-cd42cc",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-technical_rule_based-20261224-0f75f0",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -440,8 +440,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-logistic_regression-20261224-1a30d6",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-logistic_regression-20261224-ddc939",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -484,8 +484,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-random_forest-20261224-710aba",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-random_forest-20261224-82426c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -528,8 +528,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-xgboost-20261224-3814d1",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-xgboost-20261224-6b36a3",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -572,8 +572,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-lightgbm-20261224-eb3940",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-lightgbm-20261224-4a0d4b",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -616,8 +616,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-candle-20261224-1b0958",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-candle-20261224-c9c00b",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -660,8 +660,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-ensemble_majority-20261224-d0bc68",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-ensemble_majority-20261224-0c8205",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -704,8 +704,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-arima-20261224-3a30b3",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-arima-20261224-31cb5e",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -748,8 +748,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-MSFT-buy_and_hold-20261224-90242a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-MSFT-buy_and_hold-20261224-f083b8",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "MSFT",
     "company_name": "Microsoft Corp.",
@@ -792,8 +792,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-technical_rule_based-20261224-0784ce",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-technical_rule_based-20261224-8ca485",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -836,8 +836,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-logistic_regression-20261224-f3b495",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-logistic_regression-20261224-c5717c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -880,8 +880,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-random_forest-20261224-a3d22a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-random_forest-20261224-6347b0",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -924,8 +924,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-xgboost-20261224-4ed2e2",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-xgboost-20261224-9369dd",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -968,8 +968,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-lightgbm-20261224-e457b0",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-lightgbm-20261224-18292e",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -1012,8 +1012,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-candle-20261224-e6f6c9",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-candle-20261224-4845d1",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -1056,8 +1056,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-ensemble_majority-20261224-9d2687",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-ensemble_majority-20261224-f75c0f",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -1100,8 +1100,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-arima-20261224-dd3b29",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-arima-20261224-6db7d5",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -1144,8 +1144,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JPM-buy_and_hold-20261224-8cfd97",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JPM-buy_and_hold-20261224-a572be",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JPM",
     "company_name": "JPMorgan Chase",
@@ -1188,8 +1188,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-technical_rule_based-20261224-22caaa",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-technical_rule_based-20261224-798aff",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1232,8 +1232,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-logistic_regression-20261224-c014e7",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-logistic_regression-20261224-338e41",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1276,8 +1276,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-random_forest-20261224-e683a1",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-random_forest-20261224-ede8f7",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1320,8 +1320,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-xgboost-20261224-810f93",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-xgboost-20261224-5ef842",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1364,8 +1364,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-lightgbm-20261224-420ca0",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-lightgbm-20261224-3e4095",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1408,8 +1408,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-candle-20261224-86c8d6",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-candle-20261224-0e7122",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1452,8 +1452,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-ensemble_majority-20261224-2e30ae",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-ensemble_majority-20261224-6f81ab",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1496,8 +1496,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-arima-20261224-4b15ba",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-arima-20261224-34d620",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1540,8 +1540,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-XOM-buy_and_hold-20261224-f46c4a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-XOM-buy_and_hold-20261224-d72917",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "XOM",
     "company_name": "Exxon Mobil",
@@ -1584,8 +1584,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-technical_rule_based-20261224-518e1b",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-technical_rule_based-20261224-b2f35e",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1628,8 +1628,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-logistic_regression-20261224-72f7c1",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-logistic_regression-20261224-cd735b",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1672,8 +1672,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-random_forest-20261224-83a8eb",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-random_forest-20261224-0ea899",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1716,8 +1716,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-xgboost-20261224-64163d",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-xgboost-20261224-512301",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1760,8 +1760,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-lightgbm-20261224-b961be",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-lightgbm-20261224-38f6bf",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1804,8 +1804,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-candle-20261224-ab09b5",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-candle-20261224-1cecb2",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1848,8 +1848,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-ensemble_majority-20261224-807d86",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-ensemble_majority-20261224-adbc24",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1892,8 +1892,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-arima-20261224-cd64cf",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-arima-20261224-207f5c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1936,8 +1936,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-JNJ-buy_and_hold-20261224-ab28c9",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-JNJ-buy_and_hold-20261224-5636c6",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "JNJ",
     "company_name": "Johnson & Johnson",
@@ -1980,8 +1980,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-technical_rule_based-20261224-2fb773",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-technical_rule_based-20261224-a9ed24",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2024,8 +2024,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-logistic_regression-20261224-5a2f3e",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-logistic_regression-20261224-50b2f4",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2068,8 +2068,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-random_forest-20261224-14ce34",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-random_forest-20261224-5d4aa1",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2112,8 +2112,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-xgboost-20261224-5afeb2",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-xgboost-20261224-0bc68c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2156,8 +2156,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-lightgbm-20261224-377c72",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-lightgbm-20261224-d57db8",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2200,8 +2200,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-candle-20261224-005689",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-candle-20261224-738666",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2244,8 +2244,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-ensemble_majority-20261224-e77584",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-ensemble_majority-20261224-e8c6e6",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2288,8 +2288,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-arima-20261224-b86c7e",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-arima-20261224-9eee39",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2332,8 +2332,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-UNH-buy_and_hold-20261224-ffdcfe",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-UNH-buy_and_hold-20261224-36f2fb",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "UNH",
     "company_name": "UnitedHealth Group",
@@ -2376,8 +2376,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-technical_rule_based-20261224-775202",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-technical_rule_based-20261224-83684a",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2420,8 +2420,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-logistic_regression-20261224-4192ab",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-logistic_regression-20261224-43588c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2464,8 +2464,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-random_forest-20261224-b235d0",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-random_forest-20261224-28768c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2508,8 +2508,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-xgboost-20261224-b13bb1",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-xgboost-20261224-38dc80",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2552,8 +2552,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-lightgbm-20261224-c663cb",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-lightgbm-20261224-55deea",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2596,8 +2596,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-candle-20261224-941159",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-candle-20261224-18ac3a",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2640,8 +2640,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-ensemble_majority-20261224-5a3a8f",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-ensemble_majority-20261224-13f05b",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2684,8 +2684,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-arima-20261224-3a5287",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-arima-20261224-b358fc",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2728,8 +2728,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-PG-buy_and_hold-20261224-ad8f0a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-PG-buy_and_hold-20261224-68d5f0",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "PG",
     "company_name": "Procter & Gamble",
@@ -2772,8 +2772,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-technical_rule_based-20261224-f43f16",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-technical_rule_based-20261224-a44295",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -2816,8 +2816,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-logistic_regression-20261224-9a60fc",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-logistic_regression-20261224-6af545",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -2860,8 +2860,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-random_forest-20261224-3b6c1a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-random_forest-20261224-3ae5b6",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -2904,8 +2904,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-xgboost-20261224-6a08ca",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-xgboost-20261224-3037c5",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -2948,8 +2948,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-lightgbm-20261224-59183b",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-lightgbm-20261224-6709c5",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -2992,8 +2992,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-candle-20261224-953909",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-candle-20261224-a67c05",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -3036,8 +3036,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-ensemble_majority-20261224-2e81bc",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-ensemble_majority-20261224-1ab689",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -3080,8 +3080,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-arima-20261224-27db72",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-arima-20261224-d07269",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -3124,8 +3124,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-KO-buy_and_hold-20261224-505b97",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-KO-buy_and_hold-20261224-697cbe",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "KO",
     "company_name": "Coca-Cola Co.",
@@ -3168,8 +3168,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-technical_rule_based-20261224-6b834e",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-technical_rule_based-20261224-1a7ab5",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3212,8 +3212,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-logistic_regression-20261224-d85548",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-logistic_regression-20261224-5d2037",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3256,8 +3256,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-random_forest-20261224-ca8944",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-random_forest-20261224-2bb73c",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3300,8 +3300,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-xgboost-20261224-940467",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-xgboost-20261224-57e321",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3344,8 +3344,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-lightgbm-20261224-4f9e93",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-lightgbm-20261224-6f05da",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3388,8 +3388,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-candle-20261224-230431",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-candle-20261224-a8b6fb",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3432,8 +3432,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-ensemble_majority-20261224-4f482a",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-ensemble_majority-20261224-681a49",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3476,8 +3476,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-arima-20261224-65afc5",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-arima-20261224-f26da1",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3520,8 +3520,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-WMT-buy_and_hold-20261224-05cb95",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-WMT-buy_and_hold-20261224-035f65",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "WMT",
     "company_name": "Walmart Inc.",
@@ -3564,8 +3564,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-technical_rule_based-20261224-683b44",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-technical_rule_based-20261224-8cac15",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3608,8 +3608,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-logistic_regression-20261224-aba3df",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-logistic_regression-20261224-183856",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3652,8 +3652,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-random_forest-20261224-e29aa1",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-random_forest-20261224-5f7d69",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3696,8 +3696,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-xgboost-20261224-1fa67d",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-xgboost-20261224-00c786",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3740,8 +3740,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-lightgbm-20261224-57fac8",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-lightgbm-20261224-9d94e9",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3784,8 +3784,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-candle-20261224-df8c1c",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-candle-20261224-5511ab",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3828,8 +3828,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-ensemble_majority-20261224-f6d528",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-ensemble_majority-20261224-0d979f",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3872,8 +3872,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-arima-20261224-124011",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-arima-20261224-032813",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3916,8 +3916,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-NEE-buy_and_hold-20261224-bf6188",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-NEE-buy_and_hold-20261224-484b54",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "NEE",
     "company_name": "NextEra Energy",
@@ -3960,8 +3960,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-SPY-technical_rule_based-20261224-92f49c",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-SPY-technical_rule_based-20261224-256868",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "SPY",
     "company_name": "SPY",
@@ -4004,8 +4004,8 @@
     "data_version": "2026-05-15"
   },
   {
-    "signal_id": "S-SPY-buy_and_hold-20261224-929b31",
-    "generated_at_utc": "2026-12-25T02:45:36Z",
+    "signal_id": "S-SPY-buy_and_hold-20261224-f1b4f2",
+    "generated_at_utc": "2026-12-26T02:36:03Z",
     "signal_date": "2026-12-24",
     "ticker": "SPY",
     "company_name": "SPY",
