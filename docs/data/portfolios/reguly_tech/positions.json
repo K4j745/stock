@@ -1,0 +1,98 @@
+[
+  {
+    "ticker": "AAPL",
+    "shares": 46.0,
+    "avg_cost": 329.5085,
+    "last_price": 345.67,
+    "market_value": 15900.82,
+    "unrealised_pnl_abs": 743.43,
+    "unrealised_pnl_pct": 0.049047,
+    "entry_date": "2026-12-17",
+    "entry_price": 326.04998779296875,
+    "last_signal_id": "S-AAPL-technical_rule_based-20261216-bcf9b4"
+  },
+  {
+    "ticker": "JPM",
+    "shares": 96.0,
+    "avg_cost": 277.5312,
+    "last_price": 311.5,
+    "market_value": 29904.0,
+    "unrealised_pnl_abs": 3261.0,
+    "unrealised_pnl_pct": 0.122396,
+    "entry_date": "2026-12-16",
+    "entry_price": 290.010009765625,
+    "last_signal_id": "S-JPM-technical_rule_based-20261215-b40b5d"
+  },
+  {
+    "ticker": "XOM",
+    "shares": 69.0,
+    "avg_cost": 149.8082,
+    "last_price": 160.16,
+    "market_value": 11051.04,
+    "unrealised_pnl_abs": 714.28,
+    "unrealised_pnl_pct": 0.069101,
+    "entry_date": "2026-12-23",
+    "entry_price": 157.82000732421875,
+    "last_signal_id": "S-XOM-technical_rule_based-20261222-5b0e79"
+  },
+  {
+    "ticker": "JNJ",
+    "shares": 72.0,
+    "avg_cost": 231.7343,
+    "last_price": 257.76,
+    "market_value": 18558.72,
+    "unrealised_pnl_abs": 1873.85,
+    "unrealised_pnl_pct": 0.112309,
+    "entry_date": "2026-12-17",
+    "entry_price": 252.52000427246094,
+    "last_signal_id": "S-JNJ-technical_rule_based-20261216-7bcd7e"
+  },
+  {
+    "ticker": "PG",
+    "shares": 34.0,
+    "avg_cost": 169.1474,
+    "last_price": 176.49,
+    "market_value": 6000.66,
+    "unrealised_pnl_abs": 249.65,
+    "unrealised_pnl_pct": 0.04341,
+    "entry_date": "2026-12-24",
+    "entry_price": 175.16000366210938,
+    "last_signal_id": "S-PG-technical_rule_based-20261223-301db2"
+  },
+  {
+    "ticker": "KO",
+    "shares": 116.0,
+    "avg_cost": 83.7426,
+    "last_price": 94.07,
+    "market_value": 10912.12,
+    "unrealised_pnl_abs": 1197.98,
+    "unrealised_pnl_pct": 0.123323,
+    "entry_date": "2026-12-14",
+    "entry_price": 94.4000015258789,
+    "last_signal_id": "S-KO-technical_rule_based-20261211-74880f"
+  },
+  {
+    "ticker": "WMT",
+    "shares": 145.0,
+    "avg_cost": 101.1088,
+    "last_price": 124.71,
+    "market_value": 18082.95,
+    "unrealised_pnl_abs": 3422.17,
+    "unrealised_pnl_pct": 0.233424,
+    "entry_date": "2026-12-17",
+    "entry_price": 118.29000091552734,
+    "last_signal_id": "S-WMT-technical_rule_based-20261216-1deb45"
+  },
+  {
+    "ticker": "NEE",
+    "shares": 12.0,
+    "avg_cost": 84.3776,
+    "last_price": 83.95,
+    "market_value": 1007.4,
+    "unrealised_pnl_abs": -5.13,
+    "unrealised_pnl_pct": -0.005068,
+    "entry_date": "2026-12-24",
+    "entry_price": 83.79000091552734,
+    "last_signal_id": "S-NEE-technical_rule_based-20261223-bb049d"
+  }
+]

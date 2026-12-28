@@ -1,0 +1,86 @@
+[
+  {
+    "ticker": "XOM",
+    "shares": 39.0,
+    "avg_cost": 145.4559,
+    "last_price": 160.16,
+    "market_value": 6246.24,
+    "unrealised_pnl_abs": 573.46,
+    "unrealised_pnl_pct": 0.10109,
+    "entry_date": "2026-12-24",
+    "entry_price": 159.52000427246094,
+    "last_signal_id": "S-XOM-lightgbm-20261223-8dea84"
+  },
+  {
+    "ticker": "JNJ",
+    "shares": 181.0,
+    "avg_cost": 193.4109,
+    "last_price": 257.76,
+    "market_value": 46654.56,
+    "unrealised_pnl_abs": 11647.2,
+    "unrealised_pnl_pct": 0.332707,
+    "entry_date": "2026-12-23",
+    "entry_price": 256.07000732421875,
+    "last_signal_id": "S-JNJ-lightgbm-20261222-d2e040"
+  },
+  {
+    "ticker": "UNH",
+    "shares": 65.0,
+    "avg_cost": 389.1841,
+    "last_price": 350.35,
+    "market_value": 22772.75,
+    "unrealised_pnl_abs": -2524.21,
+    "unrealised_pnl_pct": -0.099783,
+    "entry_date": "2026-12-11",
+    "entry_price": 345.5,
+    "last_signal_id": "S-UNH-lightgbm-20261210-63000b"
+  },
+  {
+    "ticker": "PG",
+    "shares": 52.0,
+    "avg_cost": 155.1973,
+    "last_price": 176.49,
+    "market_value": 9177.48,
+    "unrealised_pnl_abs": 1107.22,
+    "unrealised_pnl_pct": 0.137198,
+    "entry_date": "2026-12-11",
+    "entry_price": 174.05999755859375,
+    "last_signal_id": "S-PG-lightgbm-20261210-78922e"
+  },
+  {
+    "ticker": "KO",
+    "shares": 171.0,
+    "avg_cost": 76.5658,
+    "last_price": 94.07,
+    "market_value": 16085.97,
+    "unrealised_pnl_abs": 2993.22,
+    "unrealised_pnl_pct": 0.228617,
+    "entry_date": "2026-12-22",
+    "entry_price": 94.08999633789062,
+    "last_signal_id": "S-KO-lightgbm-20261221-606d7d"
+  },
+  {
+    "ticker": "WMT",
+    "shares": 69.0,
+    "avg_cost": 106.1206,
+    "last_price": 124.71,
+    "market_value": 8604.99,
+    "unrealised_pnl_abs": 1282.67,
+    "unrealised_pnl_pct": 0.175173,
+    "entry_date": "2026-12-11",
+    "entry_price": 124.80999755859375,
+    "last_signal_id": "S-WMT-lightgbm-20261210-e9b99b"
+  },
+  {
+    "ticker": "NEE",
+    "shares": 210.0,
+    "avg_cost": 80.4799,
+    "last_price": 83.95,
+    "market_value": 17629.5,
+    "unrealised_pnl_abs": 728.72,
+    "unrealised_pnl_pct": 0.043118,
+    "entry_date": "2026-12-24",
+    "entry_price": 83.79000091552734,
+    "last_signal_id": "S-NEE-lightgbm-20261223-49ef5e"
+  }
+]
