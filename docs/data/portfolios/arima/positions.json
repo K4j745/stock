@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "ticker": "XOM",
+    "shares": 3.0,
+    "avg_cost": 165.9524,
+    "last_price": 161.4,
+    "market_value": 484.2,
+    "unrealised_pnl_abs": -13.66,
+    "unrealised_pnl_pct": -0.027432,
+    "entry_date": "2026-12-01",
+    "entry_price": 164.49000549316406,
+    "last_signal_id": "S-XOM-arima-20261130-2be118"
+  }
+]
