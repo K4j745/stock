@@ -3,10 +3,10 @@
   "portfolio_name": "Regresja logistyczna",
   "description": "Portfel sterowany modelem logistic_regression.",
   "initial_capital": 100000.0,
-  "final_value": 124111.79,
+  "final_value": 123716.75,
   "cash": 12.053382873535156,
   "metadata": {
-    "generated_at_utc": "2026-12-31T03:01:42Z",
+    "generated_at_utc": "2027-01-01T03:09:29Z",
     "data_version": "2026-05-15",
     "strategy_version": "1.0",
     "signal_source": "logistic_regression",
@@ -21,21 +21,21 @@
       "trade_mode": "incremental",
       "trade_size": 1
     },
-    "n_decisions": 7520,
+    "n_decisions": 7530,
     "n_transactions": 693,
     "first_date": "2024-01-02",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "label_mode": "binary",
     "label_version": "binary-2026-08"
   },
   "metrics": {
-    "total_return": 0.23857,
-    "cagr": 0.074434,
-    "volatility_annualised": 0.131638,
-    "sharpe_ratio": 0.611466,
+    "total_return": 0.234628,
+    "cagr": 0.073184,
+    "volatility_annualised": 0.131566,
+    "sharpe_ratio": 0.60288,
     "max_drawdown": -0.162465,
-    "calmar_ratio": 0.458154,
-    "n_observations": 751,
+    "calmar_ratio": 0.450461,
+    "n_observations": 752,
     "trade_n_trades": 94,
     "trade_n_wins": 77,
     "trade_n_losses": 17,
@@ -47,12 +47,12 @@
     "trade_expectancy": 58.664598
   },
   "benchmark_metrics": {
-    "total_return": 0.543658,
-    "cagr": 0.156828,
-    "volatility_annualised": 0.162096,
-    "sharpe_ratio": 0.97955,
+    "total_return": 0.530541,
+    "cagr": 0.153301,
+    "volatility_annualised": 0.162074,
+    "sharpe_ratio": 0.960809,
     "max_drawdown": -0.189989,
-    "calmar_ratio": 0.825458,
-    "n_observations": 751
+    "calmar_ratio": 0.806894,
+    "n_observations": 752
   }
 }
