@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.037054,
     "entry_date": "2026-12-28",
     "entry_price": 346.9200134277344,
-    "last_signal_id": "S-AAPL-technical_rule_based-20261224-297224"
+    "last_signal_id": "S-AAPL-technical_rule_based-20261224-d52c56"
   },
   {
     "ticker": "JPM",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.095155,
     "entry_date": "2026-12-16",
     "entry_price": 290.010009765625,
-    "last_signal_id": "S-JPM-technical_rule_based-20261215-15ebb8"
+    "last_signal_id": "S-JPM-technical_rule_based-20261215-072dbc"
   },
   {
     "ticker": "XOM",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": 0.089076,
     "entry_date": "2026-12-23",
     "entry_price": 157.82000732421875,
-    "last_signal_id": "S-XOM-technical_rule_based-20261222-043fb9"
+    "last_signal_id": "S-XOM-technical_rule_based-20261222-d97cd8"
   },
   {
     "ticker": "JNJ",
@@ -45,7 +45,7 @@
     "unrealised_pnl_pct": 0.099904,
     "entry_date": "2026-12-17",
     "entry_price": 252.52000427246094,
-    "last_signal_id": "S-JNJ-technical_rule_based-20261216-10fe84"
+    "last_signal_id": "S-JNJ-technical_rule_based-20261216-da0751"
   },
   {
     "ticker": "PG",
@@ -57,7 +57,7 @@
     "unrealised_pnl_pct": 0.019364,
     "entry_date": "2026-12-31",
     "entry_price": 173.41000366210938,
-    "last_signal_id": "S-PG-technical_rule_based-20261230-b20290"
+    "last_signal_id": "S-PG-technical_rule_based-20261230-6ad18f"
   },
   {
     "ticker": "KO",
@@ -69,7 +69,7 @@
     "unrealised_pnl_pct": 0.125497,
     "entry_date": "2026-12-30",
     "entry_price": 94.55000305175781,
-    "last_signal_id": "S-KO-technical_rule_based-20261229-cca3ed"
+    "last_signal_id": "S-KO-technical_rule_based-20261229-a03b03"
   },
   {
     "ticker": "WMT",
@@ -81,7 +81,7 @@
     "unrealised_pnl_pct": 0.207637,
     "entry_date": "2026-12-30",
     "entry_price": 124.20999908447266,
-    "last_signal_id": "S-WMT-technical_rule_based-20261229-d83cbe"
+    "last_signal_id": "S-WMT-technical_rule_based-20261229-664b56"
   },
   {
     "ticker": "NEE",
@@ -93,6 +93,6 @@
     "unrealised_pnl_pct": -0.023575,
     "entry_date": "2026-12-30",
     "entry_price": 83.98999786376953,
-    "last_signal_id": "S-NEE-technical_rule_based-20261229-7921c9"
+    "last_signal_id": "S-NEE-technical_rule_based-20261229-91a6a9"
   }
 ]

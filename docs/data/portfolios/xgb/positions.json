@@ -9,7 +9,7 @@
     "unrealised_pnl_pct": 0.022264,
     "entry_date": "2026-12-31",
     "entry_price": 163.58999633789062,
-    "last_signal_id": "S-XOM-xgboost-20261230-f89f5d"
+    "last_signal_id": "S-XOM-xgboost-20261230-875c3d"
   },
   {
     "ticker": "JNJ",
@@ -21,7 +21,7 @@
     "unrealised_pnl_pct": 0.311354,
     "entry_date": "2026-12-03",
     "entry_price": 266.739990234375,
-    "last_signal_id": "S-JNJ-xgboost-20261202-7b039d"
+    "last_signal_id": "S-JNJ-xgboost-20261202-aa0a8f"
   },
   {
     "ticker": "UNH",
@@ -33,7 +33,7 @@
     "unrealised_pnl_pct": -0.145076,
     "entry_date": "2026-12-31",
     "entry_price": 348.5,
-    "last_signal_id": "S-UNH-xgboost-20261230-9bdcd3"
+    "last_signal_id": "S-UNH-xgboost-20261230-79868e"
   },
   {
     "ticker": "PG",
@@ -45,7 +45,7 @@
     "unrealised_pnl_pct": 0.008003,
     "entry_date": "2026-12-23",
     "entry_price": 174.8800048828125,
-    "last_signal_id": "S-PG-xgboost-20261222-1eaf5b"
+    "last_signal_id": "S-PG-xgboost-20261222-ebc98e"
   },
   {
     "ticker": "KO",
@@ -57,7 +57,7 @@
     "unrealised_pnl_pct": 0.128963,
     "entry_date": "2026-12-31",
     "entry_price": 94.05000305175781,
-    "last_signal_id": "S-KO-xgboost-20261230-c01188"
+    "last_signal_id": "S-KO-xgboost-20261230-1cf911"
   },
   {
     "ticker": "WMT",
@@ -69,6 +69,6 @@
     "unrealised_pnl_pct": 0.141584,
     "entry_date": "2026-12-30",
     "entry_price": 124.20999908447266,
-    "last_signal_id": "S-WMT-xgboost-20261229-686f1b"
+    "last_signal_id": "S-WMT-xgboost-20261229-14e781"
   }
 ]
